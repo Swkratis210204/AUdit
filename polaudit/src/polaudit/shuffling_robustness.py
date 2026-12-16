@@ -6,8 +6,8 @@ everything but the link between a rating and the group of its rater:
 
 * the texts are the polarized texts with at least four ratings (``attribution_bootstrap.attribution_table``);
 * for every such text **every** assignment of the text's raters to the **retained groups** of the characteristic (the groups left after the removal of thin groups,
-  Appendix D.2) with the observed group sizes is considered, once each, and by default **the observed assignment is left out**. A text whose groups have sizes
-  n1, n2, ... (N ratings in all) has N! / (n1! n2! ...) assignments: 2 + 2 ratings give 6, so 5 besides the observed one. Nothing is drawn at random;
+  Appendix D.2) with the observed group sizes is considered, once each, and by default **the observed assignment is included** (as in a standard permutation test; ``exclude_observed=True`` leaves it out).
+  A text whose groups have sizes n1, n2, ... (N ratings in all) has N! / (n1! n2! ...) assignments: 2 + 2 ratings give 6, one of them the observed one. Nothing is drawn at random;
 * the AU test is run on every assignment with the rules of ``Unimodality.analyse_text`` (a group needs at least two ratings, at least two such groups, every such
   group has DFU = 0; the text is polarized overall by construction). The removal rule is not run again. The group sizes do not change, so every assignment of a
   testable text is testable;
@@ -221,10 +221,10 @@ def _poisson_binomial(q: np.ndarray) -> np.ndarray:
 
 # --- the tables --------------------------------------------------------------------------------------------------------------------------------
 def compute_null(results: Dict[str, DatasetResult], reps: int = 10_000, seed: int = 42, log=print, demographic: Sequence[str] = DEMOGRAPHIC,
-                 min_text_ratings: Optional[int] = None, exclude_observed: bool = True) -> Dict[str, pd.DataFrame]:
+                 min_text_ratings: Optional[int] = None, exclude_observed: bool = False) -> Dict[str, pd.DataFrame]:
     """``per_characteristic``, ``gap``, ``per_pair``, ``correlation`` and ``checks``. Reproduces the observed rates and gap of ``attribution_gap`` first and stops when
-    they differ. The null is exact (every assignment of the raters to the groups, once each); ``exclude_observed`` (default True) leaves the observed assignment
-    out. ``reps`` and ``seed`` are those of the bootstrap of the gap (as Table 3); nothing else is random."""
+    they differ. The null is exact (every assignment of the raters to the groups, once each); ``exclude_observed`` (default False: the observed assignment is one of
+    the assignments) leaves the observed assignment out. ``reps`` and ``seed`` are those of the bootstrap of the gap (as Table 3); nothing else is random."""
     reference_gap = attribution_gap(results, reps=reps, seed=seed, demographic=demographic, min_text_ratings=min_text_ratings)
     label = "exact, observed excluded" if exclude_observed else "exact, observed included"
     per_char, pairs, gap_rows, checks = [], [], [], []
@@ -338,9 +338,10 @@ def summary_text(tables: Dict[str, pd.DataFrame], reps: int, seed: int) -> str:
     L += ["", "## Caveats", "",
           "- Chance is computed with the groups retained by the paper's 10-text removal rule; the rule is not rerun on the assignments.",
           "- An assignment keeps every group's size on every text, so a text with a group of one rating is never made testable or untestable; only which ratings fall in which group changes.",
-          "- A text with few ratings has few assignments (2 + 2 ratings: 5 besides the observed one), so its chance probability takes few values; it is exact, not noisy."
+          "- A text with few ratings has few assignments (2 + 2 ratings: 6 in all), so its chance probability takes few values; it is exact, not noisy."
           + (" Leaving the observed assignment out lowers the probability of an attributed text and raises that of a non-attributed one; the effect is largest for small "
-             "texts (`chance_probability_with_observed` in the per-pair file has the value with it included)." if excluded else ""),
+             "texts (`chance_probability_with_observed` in the per-pair file has the value with it included)." if excluded else
+             " The observed assignment is one of the assignments, so the probability of an attributed text is never zero (standard permutation test)."),
           "- Splits of the ratings with a share below 1e-30 of the assignments are skipped (texts with hundreds of ratings only); their total is far below the precision shown.",
           "- The bootstrap range of the excess gap treats the chance probabilities as fixed; they are exact, so there is no permutation noise to add.",
           f"- Characteristics with fewer than 15 testable texts (their chance range and p are coarse): {', '.join(f'{r.dataset}/{r.characteristic} ({r.testable})' for r in low.itertuples()) or 'none'}.",
