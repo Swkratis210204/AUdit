@@ -28,7 +28,8 @@ def _as_list(x):
 def load(root: Path, path: Optional[Path] = None) -> pd.DataFrame:
     """One row per rating. ``path`` (or ``POLAUDIT_ATTITUDES_FILE``) overrides the default location.
     NOTE: despite its .csv extension, the file is a pickled DataFrame."""
-    path = Path(path or os.environ.get("POLAUDIT_ATTITUDES_FILE") or os.environ.get("POLALIGN_ATTITUDES_FILE") or Path(root) / "Thesis" / "Code" / "attitudes_embedded.csv")
+    new, old = Path(root) / "datasets" / "attitudes" / "attitudes_embedded.csv", Path(root) / "Thesis" / "Code" / "attitudes_embedded.csv"      # the old place still works
+    path = Path(path or os.environ.get("POLAUDIT_ATTITUDES_FILE") or os.environ.get("POLALIGN_ATTITUDES_FILE") or (new if new.exists() or not old.exists() else old))
     raw = pd.read_pickle(path)
     lists = {name: raw[col].map(_as_list) for name, col in PARALLEL.items()}
     lengths = pd.DataFrame({name: s.map(len) for name, s in lists.items()})

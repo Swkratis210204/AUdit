@@ -110,7 +110,7 @@ cd paper && pytest                  # the paper's code
 
 ## Cite
 
-*Polarization Auditing Framework for LLMs: a Toxicity Detection Study.* (authors anonymous for review)
+*Polarization Auditing Framework for LLMs: a Toxicity Detection Study.*
 
 ## License
 

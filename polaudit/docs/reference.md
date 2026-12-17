@@ -68,7 +68,7 @@ working directory upwards, for a folder named `datasets`; set the environment va
 | POPQUORN | `<root>/datasets/popquorn/popquorn.csv` | the POPQUORN release |
 | Kumar et al. | `<root>/datasets/kumar/toxicity_ratings.json` (about 434 MB) | the Kumar et al. toxicity ratings release |
 | Measuring Hate Speech | `<root>/datasets/mhs/train.parquet` if it exists, **otherwise downloaded** from Hugging Face (`ucberkeley-dlab/measuring-hate-speech`) | Hugging Face |
-| Attitudes | `<root>/Thesis/Code/attitudes_embedded.csv`, or the path in `POLAUDIT_ATTITUDES_FILE` | the Attitudes data; **note:** despite the `.csv` name the file is a pickled `DataFrame`, and it is read with `pandas.read_pickle` |
+| Attitudes | `<root>/datasets/attitudes/attitudes_embedded.csv` (the older `<root>/Thesis/Code/attitudes_embedded.csv` still works), or the path in `POLAUDIT_ATTITUDES_FILE` | the Attitudes data; **note:** despite the `.csv` name the file is a pickled `DataFrame`, and it is read with `pandas.read_pickle` |
 
 Only read pickles from sources you trust. The stage that annotates texts with models does **not** need any raw dataset: it reads the
 table written by the AU stage (`new_results/aposteriori_for_models.csv`).

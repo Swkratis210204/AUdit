@@ -66,4 +66,4 @@ that reproduces the paper:
 
 ## The paper
 
-This package is the code of *Polarization Auditing Framework for LLMs: a Toxicity Detection Study* (authors anonymous for review) and follows the current version of the paper.
+This package is the code of *Polarization Auditing Framework for LLMs: a Toxicity Detection Study* and follows the current version of the paper.
