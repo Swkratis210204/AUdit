@@ -29,7 +29,7 @@ import pandas as pd
 
 from .dfu_total import _ordered_results
 from polaudit.eda import PLOT_LABEL, REASONS, eda_tables
-from .eda_total import (BLUE, DATASET_LABEL, GROUP_PLOT_LABEL, RED, _by_dimension_figure, _ordered, _rating_figure, _save_figure,
+from .eda_total import (BLUE, DATASET_LABEL, DIMENSION_NAMES, GROUP_PLOT_LABEL, RED, _by_dimension_figure, _ordered, _rating_figure, _save_figure,
                         toxicity_by_group)
 from polaudit.pipeline import DatasetResult
 
@@ -179,7 +179,7 @@ def _funnel_figure(plt, funnel: pd.DataFrame):
         left = np.zeros(len(part))
         for reason, color in zip(REASONS, FUNNEL_COLORS):
             share = 100 * part[reason].to_numpy() / part["texts"].to_numpy()
-            ax.barh(part["dimension"], share, left=left, color=color)
+            ax.barh(part["dimension"].map(lambda d: DIMENSION_NAMES.get(d, d)), share, left=left, color=color)   # MHS "ideology" is shown as "politics"
             left += share
         ax.invert_yaxis()
         ax.set(title=DATASET_LABEL.get(name, name), xlabel="% of the texts")
@@ -200,16 +200,16 @@ def _groups_figure(plt, table: pd.DataFrame, minimum: int):
         part = table[table["dataset"] == name].reset_index(drop=True)
         kind = ["removed" if s.startswith("removed") else "below" if s.startswith("kept, below") else "kept" for s in part["status"]]
         counts = part["AU texts at the end"].fillna(part["AU texts at the start"]).astype(float)
-        labels = part["dimension"] + ": " + part["group"].astype(str).map(lambda g: GROUP_PLOT_LABEL.get(g, g))
+        labels = part["dimension"].map(lambda d: DIMENSION_NAMES.get(d, d)) + ": " + part["group"].astype(str).map(lambda g: GROUP_PLOT_LABEL.get(g, g))
         ax.barh(labels, counts, color=[colors[k] for k in kind])
         ax.axvline(minimum, color="black", linestyle="--", linewidth=0.8)
         ax.invert_yaxis()
         ax.tick_params(axis="y", labelsize=8)
-        ax.set(title=DATASET_LABEL.get(name, name), xlabel="AU texts the group takes part in")
+        ax.set(title=DATASET_LABEL.get(name, name), xlabel="Polarizers the group takes part in")
     for ax in axes[len(names):]:
         ax.axis("off")
     fig.legend([plt.Rectangle((0, 0), 1, 1, color=colors[k]) for k in ("kept", "removed", "below")],
-               ["kept", f"removed (fewer than {minimum} AU texts)", f"kept, below {minimum} (the rule could not remove it)"], loc="lower center", ncol=3)
+               ["kept", f"removed (fewer than {minimum} polarizers)", f"kept, below {minimum} (the rule could not remove it)"], loc="lower center", ncol=3)
     return fig
 
 
@@ -223,10 +223,10 @@ def _patterns_figure(plt, patterns: pd.DataFrame):
         left = np.zeros(len(part))
         for column, color in zip(columns, colors):
             share = 100 * part[column].to_numpy() / part["AU texts"].to_numpy()
-            ax.barh(part["dimension"], share, left=left, color=color)
+            ax.barh(part["dimension"].map(lambda d: DIMENSION_NAMES.get(d, d)), share, left=left, color=color)   # MHS "ideology" is shown as "politics"
             left += share
         ax.invert_yaxis()
-        ax.set(title=DATASET_LABEL.get(name, name), xlabel="% of the AU texts")
+        ax.set(title=DATASET_LABEL.get(name, name), xlabel="% of the polarizers")
         ax.set_xlim(0, 100)
     for ax in axes[len(names):]:
         ax.axis("off")
@@ -260,7 +260,7 @@ def _sample_figure(plt, models_input: pd.DataFrame):
     for ax, dimension in zip(axes.flatten(), dimensions):
         sub = part[part["dimension"] == dimension].reset_index(drop=True)
         x = np.arange(len(sub))
-        ax.bar(x - 0.2, sub["share of the group appearances % (all)"], width=0.4, color=BLUE, label="all AU rows")
+        ax.bar(x - 0.2, sub["share of the group appearances % (all)"], width=0.4, color=BLUE, label="all polarizers")
         ax.bar(x + 0.2, sub["share of the group appearances % (given to the models)"], width=0.4, color=ORANGE, label="sample given to the models")
         ax.set_xticks(x)
         ax.set_xticklabels([GROUP_PLOT_LABEL.get(g, g) for g in sub["group"]], fontsize=9)
