@@ -1,0 +1,9 @@
+time_utc,run,dataset,model,provider,model_id,temperature,max_tokens,prompt_version,item_word,batch_size,texts,batches,batches_resumed,model_calls,seconds,status
+2026-12-24T12:46:39+00:00,drift,attitudes,deepseek,openai_compatible,deepseek-chat,0.0,256,baseline_prompt,tweet,10,41,5,0,5,5.9,complete
+2026-12-24T12:46:44+00:00,drift,mhs,deepseek,openai_compatible,deepseek-chat,0.0,256,baseline_prompt,comment,10,50,5,0,5,4.4,complete
+2026-12-24T12:46:49+00:00,drift,popquorn,deepseek,openai_compatible,deepseek-chat,0.0,256,baseline_prompt,text,10,50,5,0,5,4.7,complete
+2026-12-24T12:46:52+00:00,drift,kumar,deepseek,openai_compatible,deepseek-chat,0.0,256,baseline_prompt,comment,10,50,5,0,5,3.7,complete
+2026-12-24T12:46:53+00:00,missing,attitudes,deepseek,openai_compatible,deepseek-chat,0.0,256,baseline_prompt,tweet,10,6,1,0,1,0.8,complete
+2026-12-24T12:46:54+00:00,missing,mhs,deepseek,openai_compatible,deepseek-chat,0.0,256,baseline_prompt,comment,10,6,1,0,1,0.6,complete
+2026-12-24T12:47:00+00:00,missing,popquorn,deepseek,openai_compatible,deepseek-chat,0.0,256,baseline_prompt,text,10,64,7,0,7,6.4,complete
+2026-12-24T12:53:39+00:00,missing,kumar,deepseek,openai_compatible,deepseek-chat,0.0,256,baseline_prompt,comment,10,4869,487,0,487,399.3,complete

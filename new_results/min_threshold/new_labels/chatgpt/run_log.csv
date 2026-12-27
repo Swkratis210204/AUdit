@@ -1,0 +1,9 @@
+time_utc,run,dataset,model,provider,model_id,temperature,max_tokens,prompt_version,item_word,batch_size,texts,batches,batches_resumed,model_calls,seconds,status
+2026-12-24T12:46:51+00:00,drift,attitudes,chatgpt,openai_compatible,gpt-4o-mini,0.0,256,baseline_prompt,tweet,10,41,5,0,5,17.0,complete
+2026-12-24T12:47:04+00:00,drift,mhs,chatgpt,openai_compatible,gpt-4o-mini,0.0,256,baseline_prompt,comment,10,50,5,0,5,13.1,complete
+2026-12-24T12:47:16+00:00,drift,popquorn,chatgpt,openai_compatible,gpt-4o-mini,0.0,256,baseline_prompt,text,10,50,5,0,5,11.9,complete
+2026-12-24T12:47:27+00:00,drift,kumar,chatgpt,openai_compatible,gpt-4o-mini,0.0,256,baseline_prompt,comment,10,50,5,0,5,11.9,complete
+2026-12-24T12:47:29+00:00,missing,attitudes,chatgpt,openai_compatible,gpt-4o-mini,0.0,256,baseline_prompt,tweet,10,6,1,0,1,2.0,complete
+2026-12-24T12:47:31+00:00,missing,mhs,chatgpt,openai_compatible,gpt-4o-mini,0.0,256,baseline_prompt,comment,10,6,1,0,1,1.8,complete
+2026-12-24T12:47:48+00:00,missing,popquorn,chatgpt,openai_compatible,gpt-4o-mini,0.0,256,baseline_prompt,text,10,64,7,0,7,16.4,complete
+2026-12-24T13:07:50+00:00,missing,kumar,chatgpt,openai_compatible,gpt-4o-mini,0.0,256,baseline_prompt,comment,10,4869,487,0,487,1202.1,complete

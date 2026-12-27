@@ -1,0 +1,64 @@
+dataset,minimum,dimension,item_id,groups_compared,also_polarizer_at_10
+popquorn,20,education,1491,"College degree, High school diploma or equivalent",False
+popquorn,20,education,1266,"College degree, High school diploma or equivalent",False
+popquorn,20,education,371,"College degree, High school diploma or equivalent",False
+popquorn,20,education,510,"College degree, High school diploma or equivalent",False
+popquorn,20,education,1069,"College degree, High school diploma or equivalent",False
+popquorn,20,education,1428,"College degree, High school diploma or equivalent",False
+popquorn,20,education,362,"College degree, High school diploma or equivalent",False
+popquorn,20,education,1461,"College degree, High school diploma or equivalent",False
+popquorn,20,education,912,"College degree, High school diploma or equivalent",False
+popquorn,20,education,1384,"College degree, High school diploma or equivalent",False
+popquorn,20,education,1360,"College degree, High school diploma or equivalent",False
+popquorn,20,education,1118,"College degree, High school diploma or equivalent",False
+popquorn,20,education,494,"College degree, High school diploma or equivalent",False
+popquorn,20,education,897,"College degree, High school diploma or equivalent",False
+popquorn,20,education,441,"College degree, High school diploma or equivalent",False
+popquorn,20,education,632,"College degree, High school diploma or equivalent",False
+popquorn,20,education,987,"College degree, High school diploma or equivalent",False
+popquorn,20,education,272,"College degree, High school diploma or equivalent",False
+popquorn,20,education,1286,"College degree, High school diploma or equivalent",False
+popquorn,20,education,797,"College degree, High school diploma or equivalent",False
+popquorn,20,education,913,"College degree, High school diploma or equivalent",False
+popquorn,20,education,1215,"College degree, High school diploma or equivalent",False
+popquorn,20,education,1209,"College degree, High school diploma or equivalent",False
+popquorn,20,education,1393,"College degree, High school diploma or equivalent",False
+popquorn,20,education,539,"College degree, High school diploma or equivalent",False
+popquorn,20,education,321,"College degree, High school diploma or equivalent",False
+popquorn,20,education,1191,"College degree, High school diploma or equivalent",False
+popquorn,20,education,139,"College degree, High school diploma or equivalent",False
+popquorn,20,education,450,"College degree, High school diploma or equivalent",False
+popquorn,20,education,380,"College degree, High school diploma or equivalent",False
+popquorn,20,education,1262,"College degree, High school diploma or equivalent",False
+popquorn,20,education,348,"College degree, High school diploma or equivalent",False
+popquorn,20,education,755,"College degree, High school diploma or equivalent",False
+popquorn,20,education,718,"College degree, High school diploma or equivalent",False
+popquorn,20,education,1449,"College degree, High school diploma or equivalent",False
+popquorn,20,education,1480,"College degree, High school diploma or equivalent",False
+popquorn,20,education,795,"College degree, High school diploma or equivalent",False
+popquorn,20,education,245,"College degree, High school diploma or equivalent",False
+popquorn,20,education,374,"College degree, High school diploma or equivalent",False
+popquorn,20,education,1256,"College degree, High school diploma or equivalent",False
+popquorn,20,education,433,"College degree, High school diploma or equivalent",False
+popquorn,20,education,319,"College degree, High school diploma or equivalent",False
+popquorn,20,education,1119,"College degree, High school diploma or equivalent",False
+popquorn,20,education,361,"College degree, High school diploma or equivalent",False
+popquorn,20,education,1342,"College degree, High school diploma or equivalent",False
+popquorn,20,education,883,"College degree, High school diploma or equivalent",False
+popquorn,20,occupation,996,"Employed, Self-employed",False
+popquorn,20,occupation,982,"Employed, Self-employed",False
+popquorn,20,occupation,727,"Employed, Self-employed",False
+popquorn,20,occupation,576,"Employed, Self-employed",False
+popquorn,20,occupation,851,"Employed, Self-employed",False
+attitudes,5,politics,131,"center, left",False
+attitudes,5,politics,251,"center, left",False
+attitudes,5,politics,444,"center, left",False
+attitudes,5,politics,524,"center, left",False
+attitudes,5,politics,532,"center, left",False
+attitudes,5,politics,572,"center, left",False
+attitudes,20,politics,131,"center, left",False
+attitudes,20,politics,251,"center, left",False
+attitudes,20,politics,444,"center, left",False
+attitudes,20,politics,524,"center, left",False
+attitudes,20,politics,532,"center, left",False
+attitudes,20,politics,572,"center, left",False

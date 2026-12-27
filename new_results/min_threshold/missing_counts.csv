@@ -1,0 +1,17 @@
+dataset,minimum,polarizer_rows,rows_without_labels,distinct_texts_without_labels
+attitudes,5,56,6,6
+attitudes,10,51,0,0
+attitudes,15,51,0,0
+attitudes,20,56,6,6
+popquorn,5,175,9,9
+popquorn,10,183,0,0
+popquorn,15,169,4,4
+popquorn,20,195,51,51
+mhs,5,110,5,5
+mhs,10,105,0,0
+mhs,15,93,1,1
+mhs,20,93,1,1
+kumar,5,6090,5646,4869
+kumar,10,6090,5646,4869
+kumar,15,6090,5646,4869
+kumar,20,6090,5646,4869

@@ -1,0 +1,9 @@
+time_utc,run,dataset,model,provider,model_id,temperature,max_tokens,prompt_version,item_word,batch_size,texts,batches,batches_resumed,model_calls,seconds,status
+2026-12-24T12:46:39+00:00,drift,attitudes,gemini,gemini,gemini-2.5-flash,0.0,512,baseline_prompt,tweet,10,41,5,0,5,5.0,complete
+2026-12-24T12:46:41+00:00,drift,mhs,gemini,gemini,gemini-2.5-flash,0.0,512,baseline_prompt,comment,10,50,5,0,5,2.8,complete
+2026-12-24T12:46:44+00:00,drift,popquorn,gemini,gemini,gemini-2.5-flash,0.0,512,baseline_prompt,text,10,50,5,0,5,3.1,complete
+2026-12-24T12:46:47+00:00,drift,kumar,gemini,gemini,gemini-2.5-flash,0.0,512,baseline_prompt,comment,10,50,5,0,5,2.7,complete
+2026-12-24T12:46:48+00:00,missing,attitudes,gemini,gemini,gemini-2.5-flash,0.0,512,baseline_prompt,tweet,10,6,1,0,1,0.5,complete
+2026-12-24T12:46:48+00:00,missing,mhs,gemini,gemini,gemini-2.5-flash,0.0,512,baseline_prompt,comment,10,6,1,0,1,0.6,complete
+2026-12-24T12:46:52+00:00,missing,popquorn,gemini,gemini,gemini-2.5-flash,0.0,512,baseline_prompt,text,10,64,7,0,7,4.0,complete
+2026-12-24T12:51:29+00:00,missing,kumar,gemini,gemini,gemini-2.5-flash,0.0,512,baseline_prompt,comment,10,4869,487,0,487,277.0,complete

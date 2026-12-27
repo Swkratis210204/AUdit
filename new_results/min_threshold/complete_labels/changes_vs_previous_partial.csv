@@ -1,0 +1,80 @@
+minimum,change,dataset,characteristic,group,model,n_before,kappa_before,range_before,n_after,kappa_after,range_after
+5,lost,kumar,age,gen x+,chatgpt,50,0.3377,"[0.0751, 0.6105]",,,-
+5,lost,kumar,age,gen x+,deepseek,50,0.3056,"[0.0281, 0.588]",,,-
+5,lost,kumar,age,gen x+,gemini,50,0.3377,"[0.0631, 0.5868]",,,-
+5,lost,kumar,age,gen z,gemini,50,0.4425,"[0.2165, 0.6716]",,,-
+5,lost,kumar,age,gen z,mistral,50,0.2129,"[0.0237, 0.424]",,,-
+5,lost,kumar,politics,independent,chatgpt,50,0.28,"[0.0467, 0.5058]",,,-
+5,lost,kumar,politics,independent,deepseek,50,0.33,"[0.0837, 0.582]",,,-
+5,lost,kumar,politics,independent,gemini,50,0.33,"[0.0869, 0.5594]",,,-
+5,lost,kumar,politics,independent,mistral,50,0.1678,"[0.0187, 0.338]",,,-
+5,lost,kumar,politics,liberal,chatgpt,50,0.2647,"[0.0464, 0.5128]",,,-
+5,lost,kumar,politics,liberal,deepseek,50,0.4027,"[0.1603, 0.6656]",,,-
+5,lost,kumar,politics,liberal,gemini,50,0.4328,"[0.1923, 0.6852]",,,-
+5,lost,kumar,race,Asian,deepseek,50,0.32,"[0.0598, 0.5837]",,,-
+5,lost,kumar,race,Asian,gemini,50,0.32,"[0.0417, 0.5845]",,,-
+5,lost,kumar,race,Asian,mistral,50,0.28,"[0.0441, 0.5446]",,,-
+5,lost,kumar,race,White,chatgpt,84,0.2014,"[0.0311, 0.3621]",,,-
+5,lost,kumar,race,White,mistral,84,0.1351,"[0.0257, 0.2507]",,,-
+5,gained,popquorn,age,gen x+,deepseek,35,0.2857,"[-0.0408, 0.5863]",39.0,0.35,"[0.0398, 0.6413]"
+10,lost,kumar,age,gen x+,chatgpt,50,0.3377,"[0.0751, 0.6105]",,,-
+10,lost,kumar,age,gen x+,deepseek,50,0.3056,"[0.0281, 0.588]",,,-
+10,lost,kumar,age,gen x+,gemini,50,0.3377,"[0.0631, 0.5868]",,,-
+10,lost,kumar,age,gen z,gemini,50,0.4425,"[0.2165, 0.6716]",,,-
+10,lost,kumar,age,gen z,mistral,50,0.2129,"[0.0237, 0.424]",,,-
+10,lost,kumar,politics,independent,chatgpt,50,0.28,"[0.0467, 0.5058]",,,-
+10,lost,kumar,politics,independent,deepseek,50,0.33,"[0.0837, 0.582]",,,-
+10,lost,kumar,politics,independent,gemini,50,0.33,"[0.0869, 0.5594]",,,-
+10,lost,kumar,politics,independent,mistral,50,0.1678,"[0.0187, 0.338]",,,-
+10,lost,kumar,politics,liberal,chatgpt,50,0.2647,"[0.0464, 0.5128]",,,-
+10,lost,kumar,politics,liberal,deepseek,50,0.4027,"[0.1603, 0.6656]",,,-
+10,lost,kumar,politics,liberal,gemini,50,0.4328,"[0.1923, 0.6852]",,,-
+10,lost,kumar,race,Asian,deepseek,50,0.32,"[0.0598, 0.5837]",,,-
+10,lost,kumar,race,Asian,gemini,50,0.32,"[0.0417, 0.5845]",,,-
+10,lost,kumar,race,Asian,mistral,50,0.28,"[0.0441, 0.5446]",,,-
+10,lost,kumar,race,White,chatgpt,84,0.2014,"[0.0311, 0.3621]",,,-
+10,lost,kumar,race,White,mistral,84,0.1351,"[0.0257, 0.2507]",,,-
+15,lost,kumar,age,gen x+,chatgpt,50,0.3377,"[0.0751, 0.6105]",,,-
+15,lost,kumar,age,gen x+,deepseek,50,0.3056,"[0.0281, 0.588]",,,-
+15,lost,kumar,age,gen x+,gemini,50,0.3377,"[0.0631, 0.5868]",,,-
+15,lost,kumar,age,gen z,gemini,50,0.4425,"[0.2165, 0.6716]",,,-
+15,lost,kumar,age,gen z,mistral,50,0.2129,"[0.0237, 0.424]",,,-
+15,lost,kumar,politics,independent,chatgpt,50,0.28,"[0.0467, 0.5058]",,,-
+15,lost,kumar,politics,independent,deepseek,50,0.33,"[0.0837, 0.582]",,,-
+15,lost,kumar,politics,independent,gemini,50,0.33,"[0.0869, 0.5594]",,,-
+15,lost,kumar,politics,independent,mistral,50,0.1678,"[0.0187, 0.338]",,,-
+15,lost,kumar,politics,liberal,chatgpt,50,0.2647,"[0.0464, 0.5128]",,,-
+15,lost,kumar,politics,liberal,deepseek,50,0.4027,"[0.1603, 0.6656]",,,-
+15,lost,kumar,politics,liberal,gemini,50,0.4328,"[0.1923, 0.6852]",,,-
+15,lost,kumar,race,Asian,deepseek,50,0.32,"[0.0598, 0.5837]",,,-
+15,lost,kumar,race,Asian,gemini,50,0.32,"[0.0417, 0.5845]",,,-
+15,lost,kumar,race,Asian,mistral,50,0.28,"[0.0441, 0.5446]",,,-
+15,lost,kumar,race,White,chatgpt,84,0.2014,"[0.0311, 0.3621]",,,-
+15,lost,kumar,race,White,mistral,84,0.1351,"[0.0257, 0.2507]",,,-
+15,gained,popquorn,occupation,Retired,chatgpt,12,0.8,"[0.0, 1.0]",16.0,0.6129,"[0.105, 1.0]"
+15,gained,popquorn,occupation,Retired,deepseek,12,0.6364,"[0.0, 1.0]",16.0,0.6129,"[0.1268, 1.0]"
+15,gained,popquorn,occupation,Retired,gemini,12,0.8,"[0.0, 1.0]",16.0,0.5862,"[0.0666, 1.0]"
+15,gained,popquorn,occupation,Retired,mistral,12,0.2857,"[0.0, 0.72]",16.0,0.3333,"[0.0488, 0.6977]"
+20,lost,kumar,age,gen x+,chatgpt,50,0.3377,"[0.0751, 0.6105]",,,-
+20,lost,kumar,age,gen x+,deepseek,50,0.3056,"[0.0281, 0.588]",,,-
+20,lost,kumar,age,gen x+,gemini,50,0.3377,"[0.0631, 0.5868]",,,-
+20,lost,kumar,age,gen z,gemini,50,0.4425,"[0.2165, 0.6716]",,,-
+20,lost,kumar,age,gen z,mistral,50,0.2129,"[0.0237, 0.424]",,,-
+20,lost,kumar,politics,independent,chatgpt,50,0.28,"[0.0467, 0.5058]",,,-
+20,lost,kumar,politics,independent,deepseek,50,0.33,"[0.0837, 0.582]",,,-
+20,lost,kumar,politics,independent,gemini,50,0.33,"[0.0869, 0.5594]",,,-
+20,lost,kumar,politics,independent,mistral,50,0.1678,"[0.0187, 0.338]",,,-
+20,lost,kumar,politics,liberal,chatgpt,50,0.2647,"[0.0464, 0.5128]",,,-
+20,lost,kumar,politics,liberal,deepseek,50,0.4027,"[0.1603, 0.6656]",,,-
+20,lost,kumar,politics,liberal,gemini,50,0.4328,"[0.1923, 0.6852]",,,-
+20,lost,kumar,race,Asian,deepseek,50,0.32,"[0.0598, 0.5837]",,,-
+20,lost,kumar,race,Asian,gemini,50,0.32,"[0.0417, 0.5845]",,,-
+20,lost,kumar,race,Asian,mistral,50,0.28,"[0.0441, 0.5446]",,,-
+20,lost,kumar,race,White,chatgpt,84,0.2014,"[0.0311, 0.3621]",,,-
+20,lost,kumar,race,White,mistral,84,0.1351,"[0.0257, 0.2507]",,,-
+20,gained,popquorn,education,College degree,deepseek,36,0.3077,"[-0.0636, 0.6429]",82.0,0.457,"[0.2043, 0.6865]"
+20,gained,popquorn,education,College degree,gemini,36,0.3478,"[-0.0066, 0.6642]",82.0,0.483,"[0.228, 0.7043]"
+20,gained,popquorn,education,High school diploma or equivalent,chatgpt,36,0.2326,"[-0.0976, 0.5574]",82.0,0.2925,"[0.0613, 0.5036]"
+20,gained,popquorn,education,High school diploma or equivalent,deepseek,36,0.161,"[-0.1818, 0.5]",82.0,0.2924,"[0.0306, 0.5305]"
+20,gained,popquorn,education,High school diploma or equivalent,gemini,36,0.2326,"[-0.0929, 0.5402]",82.0,0.3138,"[0.0352, 0.5651]"
+20,gained,popquorn,education,High school diploma or equivalent,mistral,36,0.1685,"[-0.0272, 0.3794]",82.0,0.2058,"[0.0557, 0.3607]"

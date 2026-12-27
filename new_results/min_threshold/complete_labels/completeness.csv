@@ -1,0 +1,17 @@
+dataset,minimum,polarizer_rows,missing_chatgpt,missing_deepseek,missing_gemini,missing_mistral,complete
+attitudes,5,56,0,0,0,0,True
+attitudes,10,51,0,0,0,0,True
+attitudes,15,51,0,0,0,0,True
+attitudes,20,56,0,0,0,0,True
+popquorn,5,175,0,0,0,0,True
+popquorn,10,183,0,0,0,0,True
+popquorn,15,169,0,0,0,0,True
+popquorn,20,195,0,0,0,0,True
+mhs,5,110,0,0,0,0,True
+mhs,10,105,0,0,0,0,True
+mhs,15,93,0,0,0,0,True
+mhs,20,93,0,0,0,0,True
+kumar,5,6090,0,0,0,4760,False
+kumar,10,6090,0,0,0,4760,False
+kumar,15,6090,0,0,0,4760,False
+kumar,20,6090,0,0,0,4760,False

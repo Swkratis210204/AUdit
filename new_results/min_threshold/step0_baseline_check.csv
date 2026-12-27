@@ -1,0 +1,19 @@
+dataset,dimension,polarizers_recomputed,polarizers_saved,same_set,removed_recomputed,removed_saved
+attitudes,gender,10,10,True,-,-
+attitudes,race,14,14,True,-,-
+attitudes,age,6,6,True,-,-
+attitudes,politics,12,12,True,center,center
+attitudes,traditionalism,9,9,True,-,-
+popquorn,gender,14,14,True,-,-
+popquorn,race,13,13,True,Asian,Asian
+popquorn,age,55,55,True,gen z,gen z
+popquorn,education,47,47,True,-,-
+popquorn,occupation,54,54,True,Homemaker,Homemaker
+mhs,gender,43,43,True,-,-
+mhs,age,30,30,True,gen z,gen z
+mhs,ideology,32,32,True,-,-
+kumar,gender,1224,1224,True,-,-
+kumar,race,667,667,True,-,-
+kumar,age,1038,1038,True,-,-
+kumar,politics,1924,1924,True,-,-
+kumar,religion,1237,1237,True,-,-

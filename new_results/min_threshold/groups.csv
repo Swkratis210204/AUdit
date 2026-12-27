@@ -1,0 +1,201 @@
+dataset,minimum,dimension,group,polarizers_at_start,polarizers_final,removed,removal_order,still_thin
+attitudes,5,gender,man,10,10.0,False,,False
+attitudes,5,gender,woman,10,10.0,False,,False
+attitudes,5,race,black,14,14.0,False,,False
+attitudes,5,race,white,14,14.0,False,,False
+attitudes,5,age,gen x+,6,6.0,False,,False
+attitudes,5,age,gen z,0,,True,1.0,False
+attitudes,5,age,millenial,6,6.0,False,,False
+attitudes,5,politics,center,9,9.0,False,,False
+attitudes,5,politics,left,17,17.0,False,,False
+attitudes,5,politics,right,11,11.0,False,,False
+attitudes,5,traditionalism,high,9,9.0,False,,False
+attitudes,5,traditionalism,not_high,9,9.0,False,,False
+attitudes,10,gender,man,10,10.0,False,,False
+attitudes,10,gender,woman,10,10.0,False,,False
+attitudes,10,race,black,14,14.0,False,,False
+attitudes,10,race,white,14,14.0,False,,False
+attitudes,10,age,gen x+,6,6.0,False,,True
+attitudes,10,age,gen z,0,0.0,False,,True
+attitudes,10,age,millenial,6,6.0,False,,True
+attitudes,10,politics,center,9,,True,1.0,False
+attitudes,10,politics,left,17,12.0,False,,False
+attitudes,10,politics,right,11,12.0,False,,False
+attitudes,10,traditionalism,high,9,9.0,False,,True
+attitudes,10,traditionalism,not_high,9,9.0,False,,True
+attitudes,15,gender,man,10,10.0,False,,True
+attitudes,15,gender,woman,10,10.0,False,,True
+attitudes,15,race,black,14,14.0,False,,True
+attitudes,15,race,white,14,14.0,False,,True
+attitudes,15,age,gen x+,6,6.0,False,,True
+attitudes,15,age,gen z,0,0.0,False,,True
+attitudes,15,age,millenial,6,6.0,False,,True
+attitudes,15,politics,center,9,,True,1.0,False
+attitudes,15,politics,left,17,12.0,False,,True
+attitudes,15,politics,right,11,12.0,False,,True
+attitudes,15,traditionalism,high,9,9.0,False,,True
+attitudes,15,traditionalism,not_high,9,9.0,False,,True
+attitudes,20,gender,man,10,10.0,False,,True
+attitudes,20,gender,woman,10,10.0,False,,True
+attitudes,20,race,black,14,14.0,False,,True
+attitudes,20,race,white,14,14.0,False,,True
+attitudes,20,age,gen x+,6,6.0,False,,True
+attitudes,20,age,gen z,0,0.0,False,,True
+attitudes,20,age,millenial,6,6.0,False,,True
+attitudes,20,politics,center,9,9.0,False,,True
+attitudes,20,politics,left,17,17.0,False,,True
+attitudes,20,politics,right,11,11.0,False,,True
+attitudes,20,traditionalism,high,9,9.0,False,,True
+attitudes,20,traditionalism,not_high,9,9.0,False,,True
+popquorn,5,gender,Man,14,14.0,False,,False
+popquorn,5,gender,Woman,14,14.0,False,,False
+popquorn,5,race,Asian,8,8.0,False,,False
+popquorn,5,race,Black or African American,12,12.0,False,,False
+popquorn,5,race,White,20,20.0,False,,False
+popquorn,5,age,gen x+,39,39.0,False,,False
+popquorn,5,age,gen z,7,7.0,False,,False
+popquorn,5,age,millenial,36,36.0,False,,False
+popquorn,5,education,College degree,44,44.0,False,,False
+popquorn,5,education,Graduate degree,17,17.0,False,,False
+popquorn,5,education,High school diploma or equivalent,38,38.0,False,,False
+popquorn,5,occupation,Employed,54,52.0,False,,False
+popquorn,5,occupation,Homemaker,3,,True,1.0,False
+popquorn,5,occupation,Retired,11,11.0,False,,False
+popquorn,5,occupation,Self-employed,27,28.0,False,,False
+popquorn,5,occupation,Student,11,11.0,False,,False
+popquorn,5,occupation,Unemployed,10,10.0,False,,False
+popquorn,10,gender,Man,14,14.0,False,,False
+popquorn,10,gender,Woman,14,14.0,False,,False
+popquorn,10,race,Asian,8,,True,1.0,False
+popquorn,10,race,Black or African American,12,13.0,False,,False
+popquorn,10,race,White,20,13.0,False,,False
+popquorn,10,age,gen x+,39,55.0,False,,False
+popquorn,10,age,gen z,7,,True,1.0,False
+popquorn,10,age,millenial,36,55.0,False,,False
+popquorn,10,education,College degree,44,44.0,False,,False
+popquorn,10,education,Graduate degree,17,17.0,False,,False
+popquorn,10,education,High school diploma or equivalent,38,38.0,False,,False
+popquorn,10,occupation,Employed,54,52.0,False,,False
+popquorn,10,occupation,Homemaker,3,,True,1.0,False
+popquorn,10,occupation,Retired,11,11.0,False,,False
+popquorn,10,occupation,Self-employed,27,28.0,False,,False
+popquorn,10,occupation,Student,11,11.0,False,,False
+popquorn,10,occupation,Unemployed,10,10.0,False,,False
+popquorn,15,gender,Man,14,14.0,False,,True
+popquorn,15,gender,Woman,14,14.0,False,,True
+popquorn,15,race,Asian,8,,True,1.0,False
+popquorn,15,race,Black or African American,12,13.0,False,,True
+popquorn,15,race,White,20,13.0,False,,True
+popquorn,15,age,gen x+,39,55.0,False,,False
+popquorn,15,age,gen z,7,,True,1.0,False
+popquorn,15,age,millenial,36,55.0,False,,False
+popquorn,15,education,College degree,44,44.0,False,,False
+popquorn,15,education,Graduate degree,17,17.0,False,,False
+popquorn,15,education,High school diploma or equivalent,38,38.0,False,,False
+popquorn,15,occupation,Employed,54,39.0,False,,False
+popquorn,15,occupation,Homemaker,3,,True,1.0,False
+popquorn,15,occupation,Retired,11,16.0,False,,False
+popquorn,15,occupation,Self-employed,27,27.0,False,,False
+popquorn,15,occupation,Student,11,,True,3.0,False
+popquorn,15,occupation,Unemployed,10,,True,2.0,False
+popquorn,20,gender,Man,14,14.0,False,,True
+popquorn,20,gender,Woman,14,14.0,False,,True
+popquorn,20,race,Asian,8,,True,1.0,False
+popquorn,20,race,Black or African American,12,13.0,False,,True
+popquorn,20,race,White,20,13.0,False,,True
+popquorn,20,age,gen x+,39,55.0,False,,False
+popquorn,20,age,gen z,7,,True,1.0,False
+popquorn,20,age,millenial,36,55.0,False,,False
+popquorn,20,education,College degree,44,82.0,False,,False
+popquorn,20,education,Graduate degree,17,,True,1.0,False
+popquorn,20,education,High school diploma or equivalent,38,82.0,False,,False
+popquorn,20,occupation,Employed,54,31.0,False,,False
+popquorn,20,occupation,Homemaker,3,,True,1.0,False
+popquorn,20,occupation,Retired,11,,True,4.0,False
+popquorn,20,occupation,Self-employed,27,31.0,False,,False
+popquorn,20,occupation,Student,11,,True,3.0,False
+popquorn,20,occupation,Unemployed,10,,True,2.0,False
+mhs,5,gender,female,43,43.0,False,,False
+mhs,5,gender,male,43,43.0,False,,False
+mhs,5,age,gen x+,31,31.0,False,,False
+mhs,5,age,gen z,5,5.0,False,,False
+mhs,5,age,millenial,34,34.0,False,,False
+mhs,5,ideology,conservative,22,22.0,False,,False
+mhs,5,ideology,liberal,29,29.0,False,,False
+mhs,5,ideology,neutral,13,13.0,False,,False
+mhs,10,gender,female,43,43.0,False,,False
+mhs,10,gender,male,43,43.0,False,,False
+mhs,10,age,gen x+,31,30.0,False,,False
+mhs,10,age,gen z,5,,True,1.0,False
+mhs,10,age,millenial,34,30.0,False,,False
+mhs,10,ideology,conservative,22,22.0,False,,False
+mhs,10,ideology,liberal,29,29.0,False,,False
+mhs,10,ideology,neutral,13,13.0,False,,False
+mhs,15,gender,female,43,43.0,False,,False
+mhs,15,gender,male,43,43.0,False,,False
+mhs,15,age,gen x+,31,30.0,False,,False
+mhs,15,age,gen z,5,,True,1.0,False
+mhs,15,age,millenial,34,30.0,False,,False
+mhs,15,ideology,conservative,22,20.0,False,,False
+mhs,15,ideology,liberal,29,20.0,False,,False
+mhs,15,ideology,neutral,13,,True,1.0,False
+mhs,20,gender,female,43,43.0,False,,False
+mhs,20,gender,male,43,43.0,False,,False
+mhs,20,age,gen x+,31,30.0,False,,False
+mhs,20,age,gen z,5,,True,1.0,False
+mhs,20,age,millenial,34,30.0,False,,False
+mhs,20,ideology,conservative,22,20.0,False,,False
+mhs,20,ideology,liberal,29,20.0,False,,False
+mhs,20,ideology,neutral,13,,True,1.0,False
+kumar,5,gender,Female,1224,1224.0,False,,False
+kumar,5,gender,Male,1224,1224.0,False,,False
+kumar,5,race,Asian,83,83.0,False,,False
+kumar,5,race,Black,592,592.0,False,,False
+kumar,5,race,White,659,659.0,False,,False
+kumar,5,age,gen x+,880,880.0,False,,False
+kumar,5,age,gen z,243,243.0,False,,False
+kumar,5,age,millenial,953,953.0,False,,False
+kumar,5,politics,conservative,1228,1228.0,False,,False
+kumar,5,politics,independent,1143,1143.0,False,,False
+kumar,5,politics,liberal,1477,1477.0,False,,False
+kumar,5,religion,high,1237,1237.0,False,,False
+kumar,5,religion,not_high,1237,1237.0,False,,False
+kumar,10,gender,Female,1224,1224.0,False,,False
+kumar,10,gender,Male,1224,1224.0,False,,False
+kumar,10,race,Asian,83,83.0,False,,False
+kumar,10,race,Black,592,592.0,False,,False
+kumar,10,race,White,659,659.0,False,,False
+kumar,10,age,gen x+,880,880.0,False,,False
+kumar,10,age,gen z,243,243.0,False,,False
+kumar,10,age,millenial,953,953.0,False,,False
+kumar,10,politics,conservative,1228,1228.0,False,,False
+kumar,10,politics,independent,1143,1143.0,False,,False
+kumar,10,politics,liberal,1477,1477.0,False,,False
+kumar,10,religion,high,1237,1237.0,False,,False
+kumar,10,religion,not_high,1237,1237.0,False,,False
+kumar,15,gender,Female,1224,1224.0,False,,False
+kumar,15,gender,Male,1224,1224.0,False,,False
+kumar,15,race,Asian,83,83.0,False,,False
+kumar,15,race,Black,592,592.0,False,,False
+kumar,15,race,White,659,659.0,False,,False
+kumar,15,age,gen x+,880,880.0,False,,False
+kumar,15,age,gen z,243,243.0,False,,False
+kumar,15,age,millenial,953,953.0,False,,False
+kumar,15,politics,conservative,1228,1228.0,False,,False
+kumar,15,politics,independent,1143,1143.0,False,,False
+kumar,15,politics,liberal,1477,1477.0,False,,False
+kumar,15,religion,high,1237,1237.0,False,,False
+kumar,15,religion,not_high,1237,1237.0,False,,False
+kumar,20,gender,Female,1224,1224.0,False,,False
+kumar,20,gender,Male,1224,1224.0,False,,False
+kumar,20,race,Asian,83,83.0,False,,False
+kumar,20,race,Black,592,592.0,False,,False
+kumar,20,race,White,659,659.0,False,,False
+kumar,20,age,gen x+,880,880.0,False,,False
+kumar,20,age,gen z,243,243.0,False,,False
+kumar,20,age,millenial,953,953.0,False,,False
+kumar,20,politics,conservative,1228,1228.0,False,,False
+kumar,20,politics,independent,1143,1143.0,False,,False
+kumar,20,politics,liberal,1477,1477.0,False,,False
+kumar,20,religion,high,1237,1237.0,False,,False
+kumar,20,religion,not_high,1237,1237.0,False,,False

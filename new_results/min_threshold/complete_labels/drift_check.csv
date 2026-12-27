@@ -1,0 +1,17 @@
+dataset,model,texts,identical_label_pct,identical_score_pct,spearman_score,mean_abs_score_diff
+attitudes,chatgpt,41,90.2,58.5,0.79,0.439
+attitudes,deepseek,41,87.8,78.0,0.9,0.244
+attitudes,gemini,41,75.6,51.2,0.647,0.707
+attitudes,mistral,41,87.8,63.4,0.582,0.634
+popquorn,chatgpt,50,80.0,70.0,0.816,0.3
+popquorn,deepseek,50,88.0,74.0,0.795,0.28
+popquorn,gemini,50,74.0,54.0,0.751,0.6
+popquorn,mistral,50,82.0,50.0,0.631,0.76
+mhs,chatgpt,50,94.0,50.0,0.63,0.52
+mhs,deepseek,50,100.0,82.0,0.861,0.18
+mhs,gemini,50,90.0,52.0,0.65,0.56
+mhs,mistral,50,94.0,72.0,0.406,0.42
+kumar,chatgpt,50,90.0,58.0,0.822,0.46
+kumar,deepseek,50,86.0,58.0,0.776,0.46
+kumar,gemini,50,82.0,54.0,0.711,0.58
+kumar,mistral,50,76.0,46.0,0.631,0.78

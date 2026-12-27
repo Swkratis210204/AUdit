@@ -1,0 +1,97 @@
+dataset,minimum,dimension,round,removed_before,polarizers,groups
+attitudes,5,gender,0,,10,2
+attitudes,5,race,0,,14,2
+attitudes,5,age,0,,6,3
+attitudes,5,age,1,gen z,6,2
+attitudes,5,politics,0,,17,3
+attitudes,5,traditionalism,0,,9,2
+attitudes,10,gender,0,,10,2
+attitudes,10,race,0,,14,2
+attitudes,10,age,0,,6,3
+attitudes,10,politics,0,,17,3
+attitudes,10,politics,1,center,12,2
+attitudes,10,traditionalism,0,,9,2
+attitudes,15,gender,0,,10,2
+attitudes,15,race,0,,14,2
+attitudes,15,age,0,,6,3
+attitudes,15,politics,0,,17,3
+attitudes,15,politics,1,center,12,2
+attitudes,15,traditionalism,0,,9,2
+attitudes,20,gender,0,,10,2
+attitudes,20,race,0,,14,2
+attitudes,20,age,0,,6,3
+attitudes,20,politics,0,,17,3
+attitudes,20,traditionalism,0,,9,2
+popquorn,5,gender,0,,14,2
+popquorn,5,race,0,,20,3
+popquorn,5,age,0,,40,3
+popquorn,5,education,0,,47,3
+popquorn,5,occupation,0,,56,6
+popquorn,5,occupation,1,Homemaker,54,5
+popquorn,10,gender,0,,14,2
+popquorn,10,race,0,,20,3
+popquorn,10,race,1,Asian,13,2
+popquorn,10,age,0,,40,3
+popquorn,10,age,1,gen z,55,2
+popquorn,10,education,0,,47,3
+popquorn,10,occupation,0,,56,6
+popquorn,10,occupation,1,Homemaker,54,5
+popquorn,15,gender,0,,14,2
+popquorn,15,race,0,,20,3
+popquorn,15,race,1,Asian,13,2
+popquorn,15,age,0,,40,3
+popquorn,15,age,1,gen z,55,2
+popquorn,15,education,0,,47,3
+popquorn,15,occupation,0,,56,6
+popquorn,15,occupation,1,Homemaker,54,5
+popquorn,15,occupation,2,Unemployed,49,4
+popquorn,15,occupation,3,Student,40,3
+popquorn,20,gender,0,,14,2
+popquorn,20,race,0,,20,3
+popquorn,20,race,1,Asian,13,2
+popquorn,20,age,0,,40,3
+popquorn,20,age,1,gen z,55,2
+popquorn,20,education,0,,47,3
+popquorn,20,education,1,Graduate degree,82,2
+popquorn,20,occupation,0,,56,6
+popquorn,20,occupation,1,Homemaker,54,5
+popquorn,20,occupation,2,Unemployed,49,4
+popquorn,20,occupation,3,Student,40,3
+popquorn,20,occupation,4,Retired,31,2
+mhs,5,gender,0,,43,2
+mhs,5,age,0,,35,3
+mhs,5,ideology,0,,32,3
+mhs,10,gender,0,,43,2
+mhs,10,age,0,,35,3
+mhs,10,age,1,gen z,30,2
+mhs,10,ideology,0,,32,3
+mhs,15,gender,0,,43,2
+mhs,15,age,0,,35,3
+mhs,15,age,1,gen z,30,2
+mhs,15,ideology,0,,32,3
+mhs,15,ideology,1,neutral,20,2
+mhs,20,gender,0,,43,2
+mhs,20,age,0,,35,3
+mhs,20,age,1,gen z,30,2
+mhs,20,ideology,0,,32,3
+mhs,20,ideology,1,neutral,20,2
+kumar,5,gender,0,,1224,2
+kumar,5,race,0,,667,3
+kumar,5,age,0,,1038,3
+kumar,5,politics,0,,1924,3
+kumar,5,religion,0,,1237,2
+kumar,10,gender,0,,1224,2
+kumar,10,race,0,,667,3
+kumar,10,age,0,,1038,3
+kumar,10,politics,0,,1924,3
+kumar,10,religion,0,,1237,2
+kumar,15,gender,0,,1224,2
+kumar,15,race,0,,667,3
+kumar,15,age,0,,1038,3
+kumar,15,politics,0,,1924,3
+kumar,15,religion,0,,1237,2
+kumar,20,gender,0,,1224,2
+kumar,20,race,0,,667,3
+kumar,20,age,0,,1038,3
+kumar,20,politics,0,,1924,3
+kumar,20,religion,0,,1237,2

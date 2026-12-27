@@ -1,0 +1,110 @@
+dataset,characteristic,group,minimum,polarizers_with_labels,polarizers_of_group_total,highest_lower_bound,model_of_it,kappa_of_it,lowest_upper_bound,model_of_that,any_model_supported,models_with_constant_label
+attitudes,gender,man,5,10,10.0,0.0,deepseek,0.0,0.0,chatgpt,False,2
+attitudes,gender,woman,5,10,10.0,0.0,chatgpt,0.4,0.0,deepseek,False,2
+attitudes,race,black,5,14,14.0,-0.1667,mistral,0.4167,0.0,chatgpt,False,0
+attitudes,race,white,5,14,14.0,0.0,gemini,0.2632,0.1974,mistral,False,0
+attitudes,age,gen x+,5,6,6.0,-0.8,deepseek,-0.2,0.0,chatgpt,False,0
+attitudes,age,millenial,5,6,6.0,0.0,gemini,1.0,1.0,chatgpt,False,0
+attitudes,politics,center,5,3,9.0,0.0,chatgpt,0.0,0.0,chatgpt,False,4
+attitudes,politics,left,5,11,17.0,0.0,gemini,0.0,0.0,gemini,False,1
+attitudes,politics,right,5,11,11.0,0.0,gemini,0.0,0.0,chatgpt,False,1
+attitudes,traditionalism,high,5,9,9.0,-0.3636,chatgpt,0.1818,0.0,gemini,False,0
+attitudes,traditionalism,not_high,5,9,9.0,0.0,gemini,0.2703,0.0,chatgpt,False,0
+attitudes,gender,man,10,10,10.0,0.0,deepseek,0.0,0.0,chatgpt,False,2
+attitudes,gender,woman,10,10,10.0,0.0,chatgpt,0.4,0.0,deepseek,False,2
+attitudes,race,black,10,14,14.0,-0.1667,mistral,0.4167,0.0,chatgpt,False,0
+attitudes,race,white,10,14,14.0,0.0,gemini,0.2632,0.1974,mistral,False,0
+attitudes,age,gen x+,10,6,6.0,-0.8,deepseek,-0.2,0.0,chatgpt,False,0
+attitudes,age,millenial,10,6,6.0,0.0,gemini,1.0,1.0,chatgpt,False,0
+attitudes,politics,left,10,12,12.0,0.0,gemini,0.3077,0.8,gemini,False,0
+attitudes,politics,right,10,12,12.0,0.0,gemini,0.3077,0.0,mistral,False,0
+attitudes,traditionalism,high,10,9,9.0,-0.3636,chatgpt,0.1818,0.0,gemini,False,0
+attitudes,traditionalism,not_high,10,9,9.0,0.0,gemini,0.2703,0.0,chatgpt,False,0
+attitudes,gender,man,15,10,10.0,0.0,deepseek,0.0,0.0,chatgpt,False,2
+attitudes,gender,woman,15,10,10.0,0.0,chatgpt,0.4,0.0,deepseek,False,2
+attitudes,race,black,15,14,14.0,-0.1667,mistral,0.4167,0.0,chatgpt,False,0
+attitudes,race,white,15,14,14.0,0.0,gemini,0.2632,0.1974,mistral,False,0
+attitudes,age,gen x+,15,6,6.0,-0.8,deepseek,-0.2,0.0,chatgpt,False,0
+attitudes,age,millenial,15,6,6.0,0.0,gemini,1.0,1.0,chatgpt,False,0
+attitudes,politics,left,15,12,12.0,0.0,gemini,0.3077,0.8,gemini,False,0
+attitudes,politics,right,15,12,12.0,0.0,gemini,0.3077,0.0,mistral,False,0
+attitudes,traditionalism,high,15,9,9.0,-0.3636,chatgpt,0.1818,0.0,gemini,False,0
+attitudes,traditionalism,not_high,15,9,9.0,0.0,gemini,0.2703,0.0,chatgpt,False,0
+attitudes,gender,man,20,10,10.0,0.0,deepseek,0.0,0.0,chatgpt,False,2
+attitudes,gender,woman,20,10,10.0,0.0,chatgpt,0.4,0.0,deepseek,False,2
+attitudes,race,black,20,14,14.0,-0.1667,mistral,0.4167,0.0,chatgpt,False,0
+attitudes,race,white,20,14,14.0,0.0,gemini,0.2632,0.1974,mistral,False,0
+attitudes,age,gen x+,20,6,6.0,-0.8,deepseek,-0.2,0.0,chatgpt,False,0
+attitudes,age,millenial,20,6,6.0,0.0,gemini,1.0,1.0,chatgpt,False,0
+attitudes,politics,center,20,3,9.0,0.0,chatgpt,0.0,0.0,chatgpt,False,4
+attitudes,politics,left,20,11,17.0,0.0,gemini,0.0,0.0,gemini,False,1
+attitudes,politics,right,20,11,11.0,0.0,gemini,0.0,0.0,chatgpt,False,1
+attitudes,traditionalism,high,20,9,9.0,-0.3636,chatgpt,0.1818,0.0,gemini,False,0
+attitudes,traditionalism,not_high,20,9,9.0,0.0,gemini,0.2703,0.0,chatgpt,False,0
+popquorn,gender,Man,5,14,14.0,-0.4286,chatgpt,0.0392,0.125,mistral,False,0
+popquorn,gender,Woman,5,14,14.0,0.0,mistral,0.3396,0.6585,chatgpt,False,0
+popquorn,race,Asian,5,3,8.0,0.0,chatgpt,0.4,0.0,deepseek,False,1
+popquorn,race,Black or African American,5,12,12.0,0.0,chatgpt,0.1667,0.0,gemini,False,0
+popquorn,race,White,5,15,20.0,0.0,gemini,0.069,0.0,chatgpt,False,0
+popquorn,age,gen x+,5,35,39.0,-0.0408,deepseek,0.2857,0.4199,mistral,False,0
+popquorn,age,gen z,5,3,7.0,0.0,chatgpt,0.0,0.0,chatgpt,False,2
+popquorn,age,millenial,5,36,36.0,-0.024,chatgpt,0.1685,0.1326,mistral,False,0
+popquorn,education,Graduate degree,5,17,17.0,-0.0744,deepseek,0.3289,0.1001,gemini,False,0
+popquorn,education,High school diploma or equivalent,5,38,38.0,-0.0288,gemini,0.2915,0.3579,mistral,False,0
+popquorn,occupation,Retired,5,11,11.0,0.0,chatgpt,1.0,0.7826,mistral,False,0
+popquorn,occupation,Self-employed,5,28,28.0,0.0,chatgpt,0.186,0.3256,mistral,False,0
+popquorn,occupation,Student,5,11,11.0,-0.5,mistral,0.0294,0.0,deepseek,False,0
+popquorn,occupation,Unemployed,5,10,10.0,0.0,chatgpt,0.0909,0.1383,mistral,False,0
+popquorn,gender,Man,10,14,14.0,-0.4286,chatgpt,0.0392,0.125,mistral,False,0
+popquorn,gender,Woman,10,14,14.0,0.0,mistral,0.3396,0.6585,chatgpt,False,0
+popquorn,race,Black or African American,10,13,13.0,0.0,chatgpt,0.2697,0.5185,deepseek,False,0
+popquorn,race,White,10,13,13.0,0.0,gemini,0.0714,0.0,chatgpt,False,0
+popquorn,education,Graduate degree,10,17,17.0,-0.0744,deepseek,0.3289,0.1001,gemini,False,0
+popquorn,education,High school diploma or equivalent,10,38,38.0,-0.0288,gemini,0.2915,0.3579,mistral,False,0
+popquorn,occupation,Retired,10,11,11.0,0.0,chatgpt,1.0,0.7826,mistral,False,0
+popquorn,occupation,Self-employed,10,28,28.0,0.0,chatgpt,0.186,0.3256,mistral,False,0
+popquorn,occupation,Student,10,11,11.0,-0.5,mistral,0.0294,0.0,deepseek,False,0
+popquorn,occupation,Unemployed,10,10,10.0,0.0,chatgpt,0.0909,0.1383,mistral,False,0
+popquorn,gender,Man,15,14,14.0,-0.4286,chatgpt,0.0392,0.125,mistral,False,0
+popquorn,gender,Woman,15,14,14.0,0.0,mistral,0.3396,0.6585,chatgpt,False,0
+popquorn,race,Black or African American,15,13,13.0,0.0,chatgpt,0.2697,0.5185,deepseek,False,0
+popquorn,race,White,15,13,13.0,0.0,gemini,0.0714,0.0,chatgpt,False,0
+popquorn,education,Graduate degree,15,17,17.0,-0.0744,deepseek,0.3289,0.1001,gemini,False,0
+popquorn,education,High school diploma or equivalent,15,38,38.0,-0.0288,gemini,0.2915,0.3579,mistral,False,0
+popquorn,occupation,Employed,15,35,39.0,0.2302,deepseek,0.5172,0.6603,mistral,True,0
+popquorn,occupation,Retired,15,12,16.0,0.0,chatgpt,0.8,0.72,mistral,False,0
+popquorn,occupation,Self-employed,15,27,27.0,0.0,chatgpt,0.1818,0.3454,mistral,False,0
+popquorn,gender,Man,20,14,14.0,-0.4286,chatgpt,0.0392,0.125,mistral,False,0
+popquorn,gender,Woman,20,14,14.0,0.0,mistral,0.3396,0.6585,chatgpt,False,0
+popquorn,race,Black or African American,20,13,13.0,0.0,chatgpt,0.2697,0.5185,deepseek,False,0
+popquorn,race,White,20,13,13.0,0.0,gemini,0.0714,0.0,chatgpt,False,0
+popquorn,education,College degree,20,36,82.0,0.0499,mistral,0.2921,0.5291,mistral,True,0
+popquorn,education,High school diploma or equivalent,20,36,82.0,-0.0272,mistral,0.1685,0.3794,mistral,False,0
+popquorn,occupation,Employed,20,26,31.0,0.2239,mistral,0.4916,0.6867,chatgpt,True,0
+popquorn,occupation,Self-employed,20,26,31.0,0.0,chatgpt,0.1772,0.3077,mistral,False,0
+mhs,gender,female,5,43,43.0,0.0,gemini,0.2024,0.3013,mistral,False,0
+mhs,gender,male,5,43,43.0,-0.1453,mistral,-0.0271,0.0,gemini,False,0
+mhs,age,gen x+,5,30,31.0,0.0,gemini,0.0,0.0,chatgpt,False,1
+mhs,age,millenial,5,30,34.0,0.0,chatgpt,0.0506,0.0,gemini,False,1
+mhs,ideology,conservative,5,22,22.0,0.0,deepseek,0.0,0.0,chatgpt,False,2
+mhs,ideology,liberal,5,29,29.0,0.0,chatgpt,0.0994,0.0,deepseek,False,1
+mhs,ideology,neutral,5,13,13.0,0.0,chatgpt,0.0488,0.0,deepseek,False,2
+mhs,gender,female,10,43,43.0,0.0,gemini,0.2024,0.3013,mistral,False,0
+mhs,gender,male,10,43,43.0,-0.1453,mistral,-0.0271,0.0,gemini,False,0
+mhs,age,gen x+,10,30,30.0,0.0,gemini,0.0,0.0,chatgpt,False,1
+mhs,age,millenial,10,30,30.0,0.0,chatgpt,0.0506,0.0,gemini,False,1
+mhs,ideology,conservative,10,22,22.0,0.0,deepseek,0.0,0.0,chatgpt,False,2
+mhs,ideology,liberal,10,29,29.0,0.0,chatgpt,0.0994,0.0,deepseek,False,1
+mhs,ideology,neutral,10,13,13.0,0.0,chatgpt,0.0488,0.0,deepseek,False,2
+mhs,gender,female,15,43,43.0,0.0,gemini,0.2024,0.3013,mistral,False,0
+mhs,gender,male,15,43,43.0,-0.1453,mistral,-0.0271,0.0,gemini,False,0
+mhs,age,gen x+,15,30,30.0,0.0,gemini,0.0,0.0,chatgpt,False,1
+mhs,age,millenial,15,30,30.0,0.0,chatgpt,0.0506,0.0,gemini,False,1
+mhs,ideology,conservative,15,19,20.0,0.0,deepseek,0.0,0.0,chatgpt,False,2
+mhs,ideology,liberal,15,19,20.0,0.0,chatgpt,0.05,0.0,deepseek,False,2
+mhs,gender,female,20,43,43.0,0.0,gemini,0.2024,0.3013,mistral,False,0
+mhs,gender,male,20,43,43.0,-0.1453,mistral,-0.0271,0.0,gemini,False,0
+mhs,age,gen x+,20,30,30.0,0.0,gemini,0.0,0.0,chatgpt,False,1
+mhs,age,millenial,20,30,30.0,0.0,chatgpt,0.0506,0.0,gemini,False,1
+mhs,ideology,conservative,20,19,20.0,0.0,deepseek,0.0,0.0,chatgpt,False,2
+mhs,ideology,liberal,20,19,20.0,0.0,chatgpt,0.05,0.0,deepseek,False,2
