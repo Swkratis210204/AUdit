@@ -1,0 +1,22 @@
+dataset,characteristic,group,annotators,ratings_on_polarizers,polarizer_texts,max_ratings_one_annotator,share_top1,share_top3,share_top5
+popquorn,gender,Man,40,50,14,2,0.04,0.12,0.2
+popquorn,gender,Woman,39,48,14,3,0.0625,0.1458,0.2292
+popquorn,race,Black or African American,17,31,13,5,0.1613,0.4194,0.5484
+popquorn,race,White,52,59,13,2,0.0339,0.1017,0.1695
+popquorn,age,gen x+,84,178,55,7,0.0393,0.0899,0.1348
+popquorn,age,millenial,81,172,55,7,0.0407,0.0988,0.1453
+popquorn,education,College degree,85,175,44,6,0.0343,0.0971,0.1543
+popquorn,education,Graduate degree,35,38,17,4,0.1053,0.2105,0.3158
+popquorn,education,High school diploma or equivalent,55,105,38,6,0.0571,0.1429,0.219
+popquorn,occupation,Employed,94,190,52,5,0.0263,0.0737,0.1158
+popquorn,occupation,Retired,23,24,11,2,0.0833,0.25,0.4167
+popquorn,occupation,Self-employed,27,66,28,6,0.0909,0.2424,0.3636
+popquorn,occupation,Student,16,22,11,4,0.1818,0.4091,0.5909
+popquorn,occupation,Unemployed,23,23,10,3,0.1304,0.3478,0.4348
+mhs,gender,female,88,88,43,1,0.0114,0.0341,0.0568
+mhs,gender,male,87,87,43,1,0.0115,0.0345,0.0575
+mhs,age,gen x+,54,60,30,2,0.0333,0.1,0.1667
+mhs,age,millenial,55,60,30,2,0.0333,0.1,0.1667
+mhs,ideology,conservative,45,44,22,1,0.0227,0.0682,0.1136
+mhs,ideology,liberal,59,58,29,1,0.0172,0.0517,0.0862
+mhs,ideology,neutral,26,26,13,1,0.0385,0.1154,0.1923

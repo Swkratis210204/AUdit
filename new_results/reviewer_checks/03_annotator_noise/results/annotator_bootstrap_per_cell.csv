@@ -1,0 +1,85 @@
+annot_boot_low_any1,annot_boot_high_any1,supported_annot_boot_any1,dataset,model,characteristic,group,n_texts,annotators,kappa_full,text_boot_low,text_boot_high,supported_text_boot,annot_boot_median,annot_boot_low,annot_boot_high,supported_annot_boot,replicates_without_kappa,share_replicates_kappa_gt0,mean_texts_compared,width_text_boot,width_annot_boot
+-0.2857,0.4167,False,popquorn,chatgpt,gender,Man,14,40,0.0392,-0.4286,0.4727,False,0.0294,-0.375,0.4411,False,0,0.547,11.83,0.9013,0.8161
+-0.4286,0.2357,False,popquorn,deepseek,gender,Man,14,40,-0.1429,-0.5714,0.3636,False,-0.1667,-0.5172,0.2529,False,0,0.2,11.83,0.935,0.7701
+-0.3714,0.3659,False,popquorn,gemini,gender,Man,14,40,-0.1429,-0.5857,0.3137,False,-0.0706,-0.4667,0.3661,False,0,0.344,11.83,0.8994,0.8328
+-0.5053,0.0359,False,popquorn,mistral,gender,Man,14,40,-0.2281,-0.6154,0.125,False,-0.2316,-0.5714,0.0755,False,0,0.049,11.83,0.7404,0.6469
+-0.0706,0.3953,False,popquorn,chatgpt,gender,Woman,14,39,0.16,-0.3404,0.6585,False,0.2,-0.1667,0.5,False,0,0.821,11.6,0.9989,0.6667
+0.0,0.4286,False,popquorn,deepseek,gender,Woman,14,39,0.2857,-0.2857,0.7143,False,0.2143,-0.1542,0.5714,False,0,0.839,11.6,1.0,0.7256
+0.0,0.4286,False,popquorn,gemini,gender,Woman,14,39,0.2857,-0.2857,0.7144,False,0.2169,-0.1,0.5717,False,0,0.855,11.6,1.0001,0.6717
+0.1136,0.5185,True,popquorn,mistral,gender,Woman,14,39,0.3396,0.0,0.7143,False,0.3158,0.0244,0.6207,True,0,0.975,11.6,0.7143,0.5963
+0.0,0.4,False,popquorn,chatgpt,race,Black or African American,13,17,0.2697,0.0,0.6977,False,0.2,0.0,0.5714,False,0,0.77,8.89,0.6977,0.5714
+0.0,0.25,False,popquorn,deepseek,race,Black or African American,13,17,0.1495,0.0,0.5185,False,0.1176,0.0,0.4015,False,0,0.766,8.89,0.5185,0.4015
+-0.1765,0.3077,False,popquorn,gemini,race,Black or African American,13,17,0.1613,-0.2817,0.7547,False,0.0,-0.2727,0.5882,False,0,0.372,8.89,1.0364,0.861
+-0.1765,0.3077,False,popquorn,mistral,race,Black or African American,13,17,0.1613,-0.2817,0.7547,False,0.0,-0.2727,0.5882,False,0,0.372,8.89,1.0364,0.861
+-0.3333,0.2737,False,popquorn,chatgpt,race,White,13,52,-0.1519,-0.4444,0.0,False,-0.0312,-0.375,0.3125,False,0,0.273,11.7,0.4444,0.6875
+-0.3582,0.4,False,popquorn,deepseek,race,White,13,52,-0.1404,-0.3582,0.0,False,0.0,-0.4,0.4,False,0,0.325,11.7,0.3582,0.8
+-0.0935,0.2857,False,popquorn,gemini,race,White,13,52,0.0714,0.0,0.3158,False,0.0723,-0.1282,0.2857,False,0,0.783,11.7,0.3158,0.4139
+-0.0935,0.2857,False,popquorn,mistral,race,White,13,52,0.0714,0.0,0.3158,False,0.0723,-0.1282,0.2857,False,0,0.783,11.7,0.3158,0.4139
+0.04,0.252,True,popquorn,chatgpt,age,gen x+,55,84,0.1212,-0.1109,0.3651,False,0.1667,0.0221,0.3182,True,0,0.985,43.42,0.476,0.2961
+0.096,0.3566,True,popquorn,deepseek,age,gen x+,55,84,0.2041,-0.0593,0.4712,False,0.243,0.0593,0.4231,True,0,0.991,43.42,0.5305,0.3638
+0.0847,0.341,True,popquorn,gemini,age,gen x+,55,84,0.1476,-0.1068,0.4061,False,0.2157,0.0669,0.3889,True,0,0.997,43.42,0.5129,0.322
+0.069,0.2683,True,popquorn,mistral,age,gen x+,55,84,0.1662,-0.0313,0.371,False,0.1836,0.0552,0.3259,True,0,0.997,43.42,0.4023,0.2707
+0.0502,0.28,True,popquorn,chatgpt,age,millenial,55,81,0.189,0.0083,0.369,True,0.1487,0.0,0.3034,False,0,0.967,43.56,0.3607,0.3034
+-0.0679,0.2139,False,popquorn,deepseek,age,millenial,55,81,0.0695,-0.1469,0.3053,False,0.0479,-0.1667,0.2222,False,0,0.693,43.56,0.4522,0.3889
+0.0946,0.4046,True,popquorn,gemini,age,millenial,55,81,0.2241,-0.0254,0.4613,False,0.2354,0.061,0.4248,True,0,0.995,43.56,0.4867,0.3638
+-0.1519,0.0488,False,popquorn,mistral,age,millenial,55,81,-0.0202,-0.1787,0.1174,False,-0.0445,-0.1736,0.0704,False,0,0.251,43.56,0.2961,0.2441
+0.0652,0.4231,True,popquorn,chatgpt,education,College degree,44,85,0.2217,-0.0543,0.4989,False,0.2327,-0.0063,0.4441,False,0,0.974,38.66,0.5532,0.4503
+-0.0386,0.3138,False,popquorn,deepseek,education,College degree,44,85,0.175,-0.1377,0.4705,False,0.1429,-0.0838,0.3554,False,0,0.896,38.66,0.6082,0.4392
+0.1529,0.4954,True,popquorn,gemini,education,College degree,44,85,0.285,-0.0112,0.5625,False,0.328,0.1127,0.5201,True,0,0.996,38.66,0.5737,0.4074
+0.1177,0.4052,True,popquorn,mistral,education,College degree,44,85,0.2808,0.0706,0.4928,True,0.2528,0.0801,0.4293,True,0,1.0,38.66,0.4222,0.3491
+-0.2398,0.0187,False,popquorn,chatgpt,education,Graduate degree,17,35,0.0685,-0.4096,0.5224,False,-0.0884,-0.3449,0.2353,False,0,0.246,17.54,0.932,0.5802
+-0.0492,0.223,False,popquorn,deepseek,education,Graduate degree,17,35,0.3289,-0.0744,0.7143,False,0.1535,-0.0836,0.5,False,0,0.879,17.54,0.7887,0.5836
+-0.3938,-0.1197,True,popquorn,gemini,education,Graduate degree,17,35,-0.3421,-0.7089,0.1001,False,-0.255,-0.5232,0.0242,False,0,0.032,17.54,0.809,0.5473
+-0.3187,-0.0052,True,popquorn,mistral,education,Graduate degree,17,35,-0.0699,-0.5002,0.4139,False,-0.1624,-0.481,0.1818,False,0,0.152,17.54,0.9141,0.6629
+-0.0604,0.28,False,popquorn,chatgpt,education,High school diploma or equivalent,38,55,0.1972,-0.1206,0.5199,False,0.1369,-0.1299,0.3637,False,0,0.85,29.25,0.6405,0.4936
+-0.12,0.2312,False,popquorn,deepseek,education,High school diploma or equivalent,38,55,0.1298,-0.1928,0.4707,False,0.0653,-0.2381,0.3221,False,0,0.674,29.25,0.6635,0.5602
+0.0885,0.4203,True,popquorn,gemini,education,High school diploma or equivalent,38,55,0.2915,-0.0288,0.5909,False,0.2857,0.0454,0.5325,True,0,0.991,29.25,0.6197,0.487
+-0.0623,0.1846,False,popquorn,mistral,education,High school diploma or equivalent,38,55,0.132,-0.0807,0.3579,False,0.0627,-0.1334,0.2663,False,0,0.742,29.25,0.4386,0.3997
+0.1083,0.4144,True,popquorn,chatgpt,occupation,Employed,52,94,0.2962,0.0482,0.531,True,0.2669,0.0751,0.4434,True,0,0.997,44.27,0.4828,0.3682
+0.1806,0.5226,True,popquorn,deepseek,occupation,Employed,52,94,0.4138,0.1441,0.6411,True,0.3661,0.1584,0.5588,True,0,1.0,44.27,0.497,0.4005
+0.2717,0.582,True,popquorn,gemini,occupation,Employed,52,94,0.4832,0.2352,0.709,True,0.4359,0.2473,0.624,True,0,1.0,44.27,0.4738,0.3767
+0.1491,0.3536,True,popquorn,mistral,occupation,Employed,52,94,0.2619,0.0702,0.4633,True,0.2558,0.1372,0.3932,True,0,1.0,44.27,0.3931,0.2559
+0.0731,0.5294,True,popquorn,chatgpt,occupation,Retired,11,23,1.0,0.0,1.0,False,0.3926,-0.0466,0.8138,False,0,0.939,13.1,1.0,0.8604
+0.0,0.4462,False,popquorn,deepseek,occupation,Retired,11,23,0.7925,0.0,1.0,False,0.3119,-0.125,0.75,False,0,0.894,13.1,1.0,0.875
+0.3,0.694,True,popquorn,gemini,occupation,Retired,11,23,1.0,0.0,1.0,False,0.5824,0.1025,1.0,True,0,0.98,13.1,1.0,0.8975
+-0.1683,0.3419,False,popquorn,mistral,occupation,Retired,11,23,0.3529,0.0,0.7826,False,0.127,-0.3404,0.5517,False,0,0.683,13.1,0.7826,0.8921
+0.0192,0.2593,True,popquorn,chatgpt,occupation,Self-employed,28,27,0.186,0.0,0.4579,False,0.1339,-0.0073,0.4002,False,0,0.909,22.45,0.4579,0.4075
+-0.0536,0.239,False,popquorn,deepseek,occupation,Self-employed,28,27,0.2125,0.0,0.5193,False,0.125,-0.1581,0.3685,False,0,0.797,22.45,0.5193,0.5266
+-0.0584,0.2148,False,popquorn,gemini,occupation,Self-employed,28,27,0.163,0.0,0.3933,False,0.1,-0.1471,0.3284,False,0,0.751,22.45,0.3933,0.4755
+0.0586,0.2815,True,popquorn,mistral,occupation,Self-employed,28,27,0.125,0.0,0.3256,False,0.1484,0.0,0.3548,False,0,0.951,22.45,0.3256,0.3548
+-0.2163,0.3925,False,popquorn,chatgpt,occupation,Student,11,16,-0.2222,-0.6667,0.3333,False,0.0,-0.4286,0.5,False,0,0.461,12.09,1.0,0.9286
+-0.4529,0.2144,False,popquorn,deepseek,occupation,Student,11,16,-0.5172,-0.8752,0.0,False,-0.2308,-0.6154,0.3077,False,0,0.189,12.09,0.8752,0.9231
+-0.4865,0.1953,False,popquorn,gemini,occupation,Student,11,16,-0.5172,-0.8621,0.0,False,-0.3333,-0.7145,0.3903,False,0,0.188,12.09,0.8621,1.1048
+-0.1225,0.2632,False,popquorn,mistral,occupation,Student,11,16,0.0294,-0.5,0.5519,False,0.0541,-0.4,0.4617,False,0,0.556,12.09,1.0519,0.8617
+-0.2222,0.2,False,popquorn,chatgpt,occupation,Unemployed,10,23,0.0909,0.0,0.4,False,0.0,-0.3509,0.3953,False,0,0.507,12.11,0.4,0.7462
+-0.1703,0.4,False,popquorn,deepseek,occupation,Unemployed,10,23,0.2857,0.0,0.8149,False,0.1667,-0.3158,0.6489,False,0,0.69,12.11,0.8149,0.9647
+-0.3306,0.1291,False,popquorn,gemini,occupation,Unemployed,10,23,0.1379,0.0,0.5714,False,0.0,-0.4286,0.3721,False,0,0.447,12.11,0.5714,0.8007
+-0.2857,0.1038,False,popquorn,mistral,occupation,Unemployed,10,23,0.0244,0.0,0.1383,False,-0.0845,-0.3945,0.208,False,0,0.296,12.11,0.1383,0.6025
+-0.0517,0.1574,False,mhs,chatgpt,gender,female,43,88,0.0652,-0.1692,0.3407,False,0.0625,-0.1905,0.2728,False,0,0.701,26.1,0.5099,0.4633
+-0.0537,0.1232,False,mhs,deepseek,gender,female,43,88,0.0573,-0.1129,0.3052,False,0.0584,-0.0805,0.2331,False,0,0.584,26.1,0.4181,0.3137
+0.0988,0.271,True,mhs,gemini,gender,female,43,88,0.2024,0.0,0.4597,False,0.1935,0.0,0.425,False,0,0.84,26.1,0.4597,0.425
+-0.0537,0.122,False,mhs,mistral,gender,female,43,88,0.0573,-0.0901,0.3013,False,0.0562,-0.08,0.2308,False,0,0.584,26.1,0.3914,0.3108
+-0.0865,0.0228,False,mhs,chatgpt,gender,male,43,87,-0.0349,-0.2011,0.0944,False,-0.0335,-0.1473,0.0846,False,0,0.284,25.86,0.2955,0.2319
+-0.0565,0.0232,False,mhs,deepseek,gender,male,43,87,-0.0271,-0.1458,0.0509,False,-0.0385,-0.086,0.0442,False,0,0.255,25.86,0.1967,0.1303
+-0.1218,-0.0508,True,mhs,gemini,gender,male,43,87,-0.0955,-0.2475,0.0,False,-0.0823,-0.1813,0.0,False,0,0.0,25.86,0.2475,0.1813
+-0.0578,0.0232,False,mhs,mistral,gender,male,43,87,-0.0271,-0.1453,0.0509,False,-0.0385,-0.0883,0.0426,False,0,0.252,25.86,0.1962,0.1309
+-0.1538,-0.0653,True,mhs,chatgpt,age,gen x+,30,54,-0.1194,-0.2502,0.0,False,-0.1053,-0.2162,0.0,False,0,0.0,18.02,0.2502,0.2162
+-0.0824,0.0,False,mhs,deepseek,age,gen x+,30,54,-0.063,-0.1765,0.0,False,-0.0889,-0.12,0.0,False,0,0.0,18.02,0.1765,0.12
+0.0,0.0,False,mhs,gemini,age,gen x+,30,54,0.0,0.0,0.0,False,0.0,0.0,0.0,False,0,0.0,18.02,0.0,0.0
+-0.0824,0.0,False,mhs,mistral,age,gen x+,30,54,-0.063,-0.1864,0.0,False,-0.0909,-0.1229,0.0,False,0,0.0,18.02,0.1864,0.1229
+0.0237,0.0786,True,mhs,chatgpt,age,millenial,30,55,0.0506,0.0,0.1568,False,0.0486,0.0,0.122,False,0,0.848,17.99,0.1568,0.122
+0.0,0.0385,False,mhs,deepseek,age,millenial,30,55,0.0248,0.0,0.0909,False,0.0264,0.0,0.069,False,0,0.607,17.99,0.0909,0.069
+0.0,0.0,False,mhs,gemini,age,millenial,30,55,0.0,0.0,0.0,False,0.0,0.0,0.0,False,0,0.0,17.99,0.0,0.0
+0.0,0.0385,False,mhs,mistral,age,millenial,30,55,0.0248,0.0,0.1036,False,0.0276,0.0,0.069,False,0,0.595,17.99,0.1036,0.069
+-0.1958,0.0,False,mhs,chatgpt,ideology,conservative,22,45,-0.0864,-0.2376,0.0,False,-0.129,-0.2564,0.0,False,0,0.0,13.43,0.2376,0.2564
+0.0,0.0,False,mhs,deepseek,ideology,conservative,22,45,0.0,0.0,0.0,False,0.0,0.0,0.0,False,0,0.0,13.43,0.0,0.0
+-0.1053,0.0,False,mhs,gemini,ideology,conservative,22,45,0.0,0.0,0.0,False,0.0,-0.1519,0.0,False,0,0.0,13.43,0.0,0.1519
+-0.1077,0.0,False,mhs,mistral,ideology,conservative,22,45,-0.0864,-0.2376,0.0,False,-0.1194,-0.1613,0.0,False,0,0.0,13.43,0.2376,0.1613
+0.0488,0.1486,True,mhs,chatgpt,ideology,liberal,29,59,0.0994,0.0,0.2642,False,0.0952,0.0,0.25,False,0,0.84,17.6,0.2642,0.25
+0.0,0.0,False,mhs,deepseek,ideology,liberal,29,59,0.0,0.0,0.0,False,0.0,0.0,0.0,False,0,0.0,17.6,0.0,0.0
+0.0,0.0769,False,mhs,gemini,ideology,liberal,29,59,0.0492,0.0,0.1715,False,0.0571,0.0,0.1419,False,0,0.592,17.6,0.1715,0.1419
+0.0,0.0769,False,mhs,mistral,ideology,liberal,29,59,0.0492,0.0,0.1772,False,0.0571,0.0,0.1419,False,0,0.58,17.6,0.1772,0.1419
+0.0,0.0909,False,mhs,chatgpt,ideology,neutral,13,26,0.0488,0.0,0.2254,False,0.04,0.0,0.1818,False,0,0.6,7.88,0.2254,0.1818
+0.0,0.0,False,mhs,deepseek,ideology,neutral,13,26,0.0,0.0,0.0,False,0.0,0.0,0.0,False,0,0.0,7.88,0.0,0.0
+0.0,0.0909,False,mhs,gemini,ideology,neutral,13,26,0.0488,0.0,0.2254,False,0.04,0.0,0.1818,False,0,0.6,7.88,0.2254,0.1818
+0.0,0.0,False,mhs,mistral,ideology,neutral,13,26,0.0,0.0,0.0,False,0.0,0.0,0.0,False,0,0.0,7.88,0.0,0.0

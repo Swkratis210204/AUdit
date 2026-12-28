@@ -1,0 +1,24 @@
+dataset,model,characteristic,group,kappa_full,ci_low_full,ci_high_full,n_texts_full,mean_n_half,share_halves_supported_again,share_halves_with_a_range,share_halves_supported_same_sign_as_full,share_splits_supported_in_both_halves
+popquorn,chatgpt,age,millenial,0.189,0.0083,0.369,55,27.5,0.231,1.0,0.231,0.0
+popquorn,mistral,education,College degree,0.2808,0.0706,0.4928,44,22.0,0.48,1.0,0.48,0.072
+popquorn,chatgpt,occupation,Employed,0.2962,0.0482,0.531,52,26.0,0.362,1.0,0.362,0.007
+popquorn,deepseek,occupation,Employed,0.4138,0.1441,0.6411,52,26.0,0.595,1.0,0.595,0.208
+popquorn,gemini,occupation,Employed,0.4832,0.2352,0.709,52,26.0,0.855,1.0,0.855,0.711
+popquorn,mistral,occupation,Employed,0.2619,0.0702,0.4633,52,26.0,0.636,1.0,0.636,0.276
+kumar,deepseek,race,Asian,0.32,0.0598,0.5837,50,25.0,0.3135,1.0,0.3135,0.003
+kumar,gemini,race,Asian,0.32,0.0417,0.5845,50,25.0,0.3225,1.0,0.322,0.006
+kumar,mistral,race,Asian,0.28,0.0441,0.5446,50,25.0,0.298,1.0,0.298,0.002
+kumar,chatgpt,race,White,0.2014,0.0311,0.3621,84,42.0,0.3425,1.0,0.342,0.004
+kumar,mistral,race,White,0.1351,0.0257,0.2507,84,42.0,0.384,1.0,0.384,0.012
+kumar,chatgpt,age,gen x+,0.3377,0.0751,0.6105,50,25.0,0.374,1.0,0.374,0.007
+kumar,deepseek,age,gen x+,0.3056,0.0281,0.588,50,25.0,0.267,1.0,0.266,0.002
+kumar,gemini,age,gen x+,0.3377,0.0631,0.5868,50,25.0,0.3685,1.0,0.368,0.005
+kumar,gemini,age,gen z,0.4425,0.2165,0.6716,50,25.0,0.724,1.0,0.724,0.449
+kumar,mistral,age,gen z,0.2129,0.0237,0.424,50,25.0,0.284,1.0,0.284,0.004
+kumar,chatgpt,politics,independent,0.28,0.0467,0.5058,50,25.0,0.3905,1.0,0.3905,0.017
+kumar,deepseek,politics,independent,0.33,0.0837,0.582,50,25.0,0.4695,1.0,0.4695,0.056
+kumar,gemini,politics,independent,0.33,0.0869,0.5594,50,25.0,0.471,1.0,0.471,0.051
+kumar,mistral,politics,independent,0.1678,0.0187,0.338,50,25.0,0.4375,1.0,0.4375,0.014
+kumar,chatgpt,politics,liberal,0.2647,0.0464,0.5128,50,25.0,0.2815,1.0,0.2815,0.0
+kumar,deepseek,politics,liberal,0.4027,0.1603,0.6656,50,25.0,0.6195,1.0,0.6195,0.256
+kumar,gemini,politics,liberal,0.4328,0.1923,0.6852,50,25.0,0.6535,1.0,0.6535,0.318

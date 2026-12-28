@@ -1,0 +1,9 @@
+dataset,characteristic,polarizer_rows,label_mismatches,max_groups_per_annotator
+popquorn,gender,14,0,1
+popquorn,race,13,0,1
+popquorn,age,55,0,1
+popquorn,education,47,0,1
+popquorn,occupation,54,0,1
+mhs,gender,43,0,1
+mhs,age,30,0,1
+mhs,ideology,32,0,1

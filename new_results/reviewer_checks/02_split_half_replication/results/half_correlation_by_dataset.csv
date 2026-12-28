@@ -1,0 +1,5 @@
+dataset,cells,splits_with_a_correlation,mean_pearson,sd_pearson_over_splits,pearson_p2.5,pearson_p97.5,mean_spearman
+attitudes,40,1000,0.1128,0.1003,-0.1023,0.2856,0.1303
+popquorn,56,1000,0.3193,0.1978,-0.1146,0.6003,0.1697
+mhs,28,998,0.0288,0.2415,-0.3881,0.4481,0.0093
+kumar,52,1000,0.2517,0.1652,-0.1019,0.5335,0.2924

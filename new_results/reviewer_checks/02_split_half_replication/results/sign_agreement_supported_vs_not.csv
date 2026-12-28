@@ -1,0 +1,9 @@
+dataset,cell_type,cells,mean_share_same_sign,min_share_same_sign,mean_share_above_zero_both,mean_share_below_zero_both,mean_kappa_A,mean_kappa_B,cells_flagged_half_lt5
+attitudes,not supported (paper),40.0,0.3383,0.018,0.0889,0.0928,0.0349,0.0385,40.0
+kumar,not supported (paper),35.0,0.476,0.076,0.3639,0.111,0.0566,0.0568,0.0
+kumar,supported (paper),17.0,0.9696,0.937,0.9696,0.0,0.2963,0.2958,0.0
+mhs,not supported (paper),28.0,0.3657,0.001,0.0629,0.0459,0.0067,0.0075,8.0
+popquorn,not supported (paper),50.0,0.4909,0.012,0.3854,0.091,0.1257,0.1254,32.0
+popquorn,supported (paper),6.0,0.9855,0.954,0.9855,0.0,0.3171,0.3185,0.0
+all datasets,not supported (paper),153.0,0.4247,0.001,0.2439,0.0878,0.0644,0.0654,80.0
+all datasets,supported (paper),23.0,0.9738,0.937,0.9738,0.0,0.3017,0.3017,0.0

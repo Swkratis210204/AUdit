@@ -1,0 +1,177 @@
+dataset,model,characteristic,group,n_texts_full,kappa_full,ci_low_full,ci_high_full,supported_full,mean_n_half,min_n_half,share_splits_a_half_lt5,flag_half_lt5,splits_defined,mean_kappa_A,mean_kappa_B,share_same_sign,share_above_zero_both,share_below_zero_both,share_same_sign_as_full
+attitudes,chatgpt,gender,man,10,-0.4,-0.8,0.0,False,4.88,1,0.798,True,1000,-0.3464,-0.337,0.475,0.0,0.461,0.7235
+attitudes,deepseek,gender,man,10,0.0,0.0,0.0,False,4.88,1,0.798,True,1000,0.0,0.0,1.0,0.0,0.0,1.0
+attitudes,gemini,gender,man,10,0.0,0.0,0.0,False,4.88,1,0.798,True,1000,0.0,0.0,1.0,0.0,0.0,1.0
+attitudes,mistral,gender,man,10,0.2,0.0,0.7368,False,4.88,1,0.798,True,1000,0.1731,0.176,0.056,0.0,0.0,0.466
+attitudes,chatgpt,gender,woman,10,0.4,0.0,1.0,False,4.88,1,0.798,True,1000,0.3578,0.3522,0.47,0.461,0.0,0.7235
+attitudes,deepseek,gender,woman,10,0.0,0.0,0.0,False,4.88,1,0.798,True,1000,0.0,0.0,1.0,0.0,0.0,1.0
+attitudes,gemini,gender,woman,10,0.0,0.0,0.0,False,4.88,1,0.798,True,1000,0.0,0.0,1.0,0.0,0.0,1.0
+attitudes,mistral,gender,woman,10,-0.2,-0.5217,0.0,False,4.88,1,0.798,True,1000,-0.1706,-0.1766,0.069,0.0,0.0,0.4655
+attitudes,chatgpt,race,black,14,-0.2564,-0.5217,0.0,False,6.83,1,0.122,True,1000,-0.2131,-0.2199,0.455,0.0,0.438,0.7105
+attitudes,deepseek,race,black,14,-0.2353,-0.4651,0.0,False,6.83,1,0.122,True,1000,-0.1892,-0.1898,0.448,0.0,0.414,0.69
+attitudes,gemini,race,black,14,-0.2069,-0.4,0.0,False,6.83,1,0.122,True,1000,-0.1564,-0.1556,0.422,0.0,0.346,0.635
+attitudes,mistral,race,black,14,0.4167,-0.1667,1.0,False,6.83,1,0.122,True,1000,0.2846,0.2796,0.018,0.0,0.0,0.485
+attitudes,chatgpt,race,white,14,0.2075,-0.2355,0.5882,False,6.83,1,0.122,True,1000,0.1883,0.1903,0.445,0.437,0.001,0.7085
+attitudes,deepseek,race,white,14,0.1091,-0.2857,0.4717,False,6.83,1,0.122,True,1000,0.1074,0.0887,0.238,0.217,0.005,0.582
+attitudes,gemini,race,white,14,0.2632,0.0,0.5882,False,6.83,1,0.122,True,1000,0.2624,0.2483,0.688,0.681,0.0,0.8355
+attitudes,mistral,race,white,14,-0.0678,-0.4007,0.1974,False,6.83,1,0.122,True,1000,-0.0669,-0.0664,0.081,0.0,0.006,0.4335
+attitudes,chatgpt,age,gen x+,6,-0.8,-1.0,0.0,False,2.93,0,1.0,True,979,-0.5889,-0.5905,0.4811,0.0,0.4494,0.712
+attitudes,deepseek,age,gen x+,6,-0.2,-0.8,0.4,False,2.93,0,1.0,True,979,-0.1715,-0.1391,0.2789,0.0,0.0981,0.428
+attitudes,gemini,age,gen x+,6,-0.2,-0.8,0.4,False,2.93,0,1.0,True,979,-0.1577,-0.1567,0.285,0.0,0.1001,0.433
+attitudes,mistral,age,gen x+,6,-0.3636,-1.0,0.0,False,2.93,0,1.0,True,979,-0.292,-0.3083,0.0735,0.0,0.0,0.4684
+attitudes,chatgpt,age,millenial,6,0.25,-0.5,1.0,False,2.93,0,1.0,True,979,0.1558,0.1548,0.19,0.0,0.0,0.381
+attitudes,deepseek,age,millenial,6,0.25,-0.5,1.0,False,2.93,0,1.0,True,979,0.1473,0.1544,0.2022,0.0,0.0,0.3684
+attitudes,gemini,age,millenial,6,1.0,0.0,1.0,False,2.93,0,1.0,True,979,0.6771,0.7124,0.475,0.429,0.0,0.6948
+attitudes,mistral,age,millenial,6,0.5714,0.0,1.0,False,2.93,0,1.0,True,979,0.341,0.3521,0.0878,0.0,0.0,0.4613
+attitudes,chatgpt,politics,left,12,0.4,-0.2,1.0,False,5.86,1,0.366,True,1000,0.3283,0.3382,0.426,0.422,0.0,0.707
+attitudes,deepseek,politics,left,12,0.4,-0.2,1.0,False,5.86,1,0.366,True,1000,0.3283,0.3382,0.426,0.422,0.0,0.707
+attitudes,gemini,politics,left,12,0.3077,0.0,0.8,False,5.86,1,0.366,True,1000,0.2298,0.258,0.026,0.0,0.0,0.487
+attitudes,mistral,politics,left,12,0.5714,0.0,1.0,False,5.86,1,0.366,True,1000,0.4892,0.4809,0.487,0.487,0.0,0.7435
+attitudes,chatgpt,politics,right,12,0.0,-0.4545,0.5556,False,5.86,1,0.366,True,1000,-0.0245,0.0112,0.105,0.0,0.037,0.2485
+attitudes,deepseek,politics,right,12,0.0,-0.4545,0.5556,False,5.86,1,0.366,True,1000,-0.0245,0.0112,0.105,0.0,0.037,0.2485
+attitudes,gemini,politics,right,12,0.3077,0.0,0.8,False,5.86,1,0.366,True,1000,0.2251,0.2673,0.028,0.0,0.0,0.484
+attitudes,mistral,politics,right,12,-0.2857,-0.5385,0.0,False,5.86,1,0.366,True,1000,-0.2315,-0.2337,0.459,0.0,0.431,0.7015
+attitudes,chatgpt,traditionalism,high,9,0.1818,-0.3636,0.7805,False,4.4,1,1.0,True,1000,0.1321,0.1155,0.102,0.0,0.0,0.4115
+attitudes,deepseek,traditionalism,high,9,0.1818,-0.3636,0.7805,False,4.4,1,1.0,True,1000,0.1321,0.1155,0.102,0.0,0.0,0.4115
+attitudes,gemini,traditionalism,high,9,-0.2,-0.5,0.0,False,4.4,1,1.0,True,1000,-0.1483,-0.1441,0.141,0.0,0.0,0.4295
+attitudes,mistral,traditionalism,high,9,-0.2,-0.5,0.0,False,4.4,1,1.0,True,1000,-0.1483,-0.1441,0.141,0.0,0.0,0.4295
+attitudes,chatgpt,traditionalism,not_high,9,-0.4211,-0.8,0.0,False,4.4,1,1.0,True,1000,-0.3416,-0.3381,0.485,0.0,0.444,0.7015
+attitudes,deepseek,traditionalism,not_high,9,-0.4211,-0.8,0.0,False,4.4,1,1.0,True,1000,-0.3416,-0.3381,0.485,0.0,0.444,0.7015
+attitudes,gemini,traditionalism,not_high,9,0.2703,0.0,0.7692,False,4.4,1,1.0,True,1000,0.2237,0.2169,0.038,0.0,0.0,0.477
+attitudes,mistral,traditionalism,not_high,9,0.2703,0.0,0.7692,False,4.4,1,1.0,True,1000,0.2237,0.2169,0.038,0.0,0.0,0.477
+popquorn,chatgpt,gender,Man,14,0.0392,-0.4286,0.4727,False,7.0,1,0.15,True,1000,0.0417,0.0213,0.121,0.06,0.02,0.486
+popquorn,deepseek,gender,Man,14,-0.1429,-0.5714,0.3636,False,7.0,1,0.15,True,1000,-0.1309,-0.1316,0.277,0.003,0.268,0.625
+popquorn,gemini,gender,Man,14,-0.1429,-0.5857,0.3137,False,7.0,1,0.15,True,1000,-0.132,-0.135,0.282,0.004,0.271,0.6225
+popquorn,mistral,gender,Man,14,-0.2281,-0.6154,0.125,False,7.0,1,0.15,True,1000,-0.2177,-0.2208,0.449,0.0,0.445,0.7205
+popquorn,chatgpt,gender,Woman,14,0.16,-0.3404,0.6585,False,7.0,1,0.15,True,1000,0.1337,0.1576,0.307,0.289,0.008,0.632
+popquorn,deepseek,gender,Woman,14,0.2857,-0.2857,0.7143,False,7.0,1,0.15,True,1000,0.2644,0.2541,0.523,0.517,0.004,0.754
+popquorn,gemini,gender,Woman,14,0.2857,-0.2857,0.7144,False,7.0,1,0.15,True,1000,0.2693,0.2588,0.546,0.541,0.003,0.7665
+popquorn,mistral,gender,Woman,14,0.3396,0.0,0.7143,False,7.0,1,0.15,True,1000,0.3278,0.3314,0.727,0.725,0.0,0.8615
+popquorn,chatgpt,race,Black or African American,13,0.2697,0.0,0.6977,False,6.5,1,0.236,True,1000,0.2546,0.2586,0.509,0.498,0.0,0.7435
+popquorn,deepseek,race,Black or African American,13,0.1495,0.0,0.5185,False,6.5,1,0.236,True,1000,0.1452,0.1524,0.484,0.452,0.0,0.71
+popquorn,gemini,race,Black or African American,13,0.1613,-0.2817,0.7547,False,6.5,1,0.236,True,1000,0.1231,0.1302,0.047,0.0,0.0,0.4665
+popquorn,mistral,race,Black or African American,13,0.1613,-0.2817,0.7547,False,6.5,1,0.236,True,1000,0.1231,0.1302,0.047,0.0,0.0,0.4665
+popquorn,chatgpt,race,White,13,-0.1519,-0.4444,0.0,False,6.5,1,0.236,True,1000,-0.1339,-0.1388,0.233,0.0,0.221,0.6045
+popquorn,deepseek,race,White,13,-0.1404,-0.3582,0.0,False,6.5,1,0.236,True,1000,-0.1082,-0.1147,0.239,0.0,0.192,0.5705
+popquorn,gemini,race,White,13,0.0714,0.0,0.3158,False,6.5,1,0.236,True,1000,0.0767,0.0745,0.166,0.122,0.0,0.5335
+popquorn,mistral,race,White,13,0.0714,0.0,0.3158,False,6.5,1,0.236,True,1000,0.0767,0.0745,0.166,0.122,0.0,0.5335
+popquorn,chatgpt,age,gen x+,55,0.1212,-0.1109,0.3651,False,27.5,18,0.0,False,1000,0.1141,0.1245,0.625,0.625,0.0,0.8125
+popquorn,deepseek,age,gen x+,55,0.2041,-0.0593,0.4712,False,27.5,18,0.0,False,1000,0.1925,0.2072,0.847,0.847,0.0,0.9235
+popquorn,gemini,age,gen x+,55,0.1476,-0.1068,0.4061,False,27.5,18,0.0,False,1000,0.1463,0.1422,0.669,0.669,0.0,0.8345
+popquorn,mistral,age,gen x+,55,0.1662,-0.0313,0.371,False,27.5,18,0.0,False,1000,0.1605,0.1698,0.857,0.857,0.0,0.9285
+popquorn,chatgpt,age,millenial,55,0.189,0.0083,0.369,True,27.5,18,0.0,False,1000,0.1885,0.1875,0.954,0.954,0.0,0.977
+popquorn,deepseek,age,millenial,55,0.0695,-0.1469,0.3053,False,27.5,18,0.0,False,1000,0.0747,0.0575,0.4,0.399,0.001,0.6985
+popquorn,gemini,age,millenial,55,0.2241,-0.0254,0.4613,False,27.5,18,0.0,False,1000,0.2231,0.2178,0.922,0.922,0.0,0.961
+popquorn,mistral,age,millenial,55,-0.0202,-0.1787,0.1174,False,27.5,18,0.0,False,1000,-0.0164,-0.0252,0.215,0.001,0.214,0.6055
+popquorn,chatgpt,education,College degree,44,0.2217,-0.0543,0.4989,False,22.0,12,0.0,False,1000,0.2207,0.212,0.844,0.844,0.0,0.922
+popquorn,deepseek,education,College degree,44,0.175,-0.1377,0.4705,False,22.0,12,0.0,False,1000,0.1695,0.1676,0.702,0.702,0.0,0.851
+popquorn,gemini,education,College degree,44,0.285,-0.0112,0.5625,False,22.0,12,0.0,False,1000,0.2811,0.2745,0.897,0.897,0.0,0.9485
+popquorn,mistral,education,College degree,44,0.2808,0.0706,0.4928,True,22.0,12,0.0,False,1000,0.2761,0.2812,0.991,0.991,0.0,0.9955
+popquorn,chatgpt,education,Graduate degree,17,0.0685,-0.4096,0.5224,False,8.5,2,0.029,True,1000,0.0634,0.0633,0.137,0.118,0.013,0.5435
+popquorn,deepseek,education,Graduate degree,17,0.3289,-0.0744,0.7143,False,8.5,2,0.029,True,1000,0.3145,0.3249,0.789,0.789,0.0,0.8935
+popquorn,gemini,education,Graduate degree,17,-0.3421,-0.7089,0.1001,False,8.5,2,0.029,True,1000,-0.3264,-0.3187,0.791,0.001,0.79,0.8945
+popquorn,mistral,education,Graduate degree,17,-0.0699,-0.5002,0.4139,False,8.5,2,0.029,True,1000,-0.0506,-0.0811,0.127,0.013,0.114,0.544
+popquorn,chatgpt,education,High school diploma or equivalent,38,0.1972,-0.1206,0.5199,False,19.0,10,0.0,False,1000,0.1804,0.197,0.714,0.713,0.0,0.856
+popquorn,deepseek,education,High school diploma or equivalent,38,0.1298,-0.1928,0.4707,False,19.0,10,0.0,False,1000,0.1182,0.1285,0.49,0.489,0.001,0.7435
+popquorn,gemini,education,High school diploma or equivalent,38,0.2915,-0.0288,0.5909,False,19.0,10,0.0,False,1000,0.2737,0.2884,0.873,0.873,0.0,0.9365
+popquorn,mistral,education,High school diploma or equivalent,38,0.132,-0.0807,0.3579,False,19.0,10,0.0,False,1000,0.1342,0.1265,0.695,0.693,0.002,0.8455
+popquorn,chatgpt,occupation,Employed,52,0.2962,0.0482,0.531,True,26.0,17,0.0,False,1000,0.2894,0.2951,0.974,0.974,0.0,0.987
+popquorn,deepseek,occupation,Employed,52,0.4138,0.1441,0.6411,True,26.0,17,0.0,False,1000,0.41,0.4069,0.996,0.996,0.0,0.998
+popquorn,gemini,occupation,Employed,52,0.4832,0.2352,0.709,True,26.0,17,0.0,False,1000,0.4784,0.4787,1.0,1.0,0.0,1.0
+popquorn,mistral,occupation,Employed,52,0.2619,0.0702,0.4633,True,26.0,17,0.0,False,1000,0.2603,0.2617,0.998,0.998,0.0,0.999
+popquorn,chatgpt,occupation,Retired,11,1.0,0.0,1.0,False,5.5,0,0.549,True,999,0.875,0.8889,0.7678,0.7658,0.0,0.8819
+popquorn,deepseek,occupation,Retired,11,0.7925,0.0,1.0,False,5.5,0,0.549,True,999,0.7079,0.7152,0.7608,0.7578,0.0,0.8774
+popquorn,gemini,occupation,Retired,11,1.0,0.0,1.0,False,5.5,0,0.549,True,999,0.875,0.8889,0.7678,0.7658,0.0,0.8819
+popquorn,mistral,occupation,Retired,11,0.3529,0.0,0.7826,False,5.5,0,0.549,True,999,0.3353,0.3298,0.6907,0.6827,0.0,0.8364
+popquorn,chatgpt,occupation,Self-employed,28,0.186,0.0,0.4579,False,14.0,6,0.0,False,1000,0.1788,0.1827,0.584,0.584,0.0,0.792
+popquorn,deepseek,occupation,Self-employed,28,0.2125,0.0,0.5193,False,14.0,6,0.0,False,1000,0.2052,0.2048,0.565,0.565,0.0,0.7825
+popquorn,gemini,occupation,Self-employed,28,0.163,0.0,0.3933,False,14.0,6,0.0,False,1000,0.1573,0.1615,0.57,0.57,0.0,0.785
+popquorn,mistral,occupation,Self-employed,28,0.125,0.0,0.3256,False,14.0,6,0.0,False,1000,0.1222,0.1259,0.569,0.569,0.0,0.7845
+popquorn,chatgpt,occupation,Student,11,-0.2222,-0.6667,0.3333,False,5.5,0,0.528,True,999,-0.183,-0.2139,0.3744,0.003,0.3704,0.6718
+popquorn,deepseek,occupation,Student,11,-0.5172,-0.8752,0.0,False,5.5,0,0.528,True,999,-0.4356,-0.438,0.8048,0.0,0.7988,0.8949
+popquorn,gemini,occupation,Student,11,-0.5172,-0.8621,0.0,False,5.5,0,0.528,True,999,-0.4379,-0.4379,0.7968,0.0,0.7918,0.8914
+popquorn,mistral,occupation,Student,11,0.0294,-0.5,0.5519,False,5.5,0,0.528,True,999,0.0361,0.0168,0.1411,0.0511,0.02,0.4397
+popquorn,chatgpt,occupation,Unemployed,10,0.0909,0.0,0.4,False,5.0,0,0.734,True,997,0.084,0.0912,0.2116,0.1254,0.0,0.4997
+popquorn,deepseek,occupation,Unemployed,10,0.2857,0.0,0.8149,False,5.0,0,0.734,True,997,0.2286,0.2275,0.012,0.0,0.0,0.4872
+popquorn,gemini,occupation,Unemployed,10,0.1379,0.0,0.5714,False,5.0,0,0.734,True,997,0.1239,0.1202,0.1033,0.0461,0.0,0.4807
+popquorn,mistral,occupation,Unemployed,10,0.0244,0.0,0.1383,False,5.0,0,0.734,True,997,0.0256,0.0276,0.1083,0.0,0.0,0.3821
+mhs,chatgpt,gender,female,43,0.0652,-0.1692,0.3407,False,21.27,13,0.0,False,1000,0.0592,0.0629,0.285,0.284,0.001,0.638
+mhs,deepseek,gender,female,43,0.0573,-0.1129,0.3052,False,21.27,13,0.0,False,1000,0.0463,0.0623,0.003,0.0,0.0,0.494
+mhs,gemini,gender,female,43,0.2024,0.0,0.4597,False,21.27,13,0.0,False,1000,0.1885,0.1997,0.488,0.488,0.0,0.744
+mhs,mistral,gender,female,43,0.0573,-0.0901,0.3013,False,21.27,13,0.0,False,1000,0.0488,0.0613,0.001,0.0,0.0,0.495
+mhs,chatgpt,gender,male,43,-0.0349,-0.2011,0.0944,False,21.27,13,0.0,False,1000,-0.0346,-0.0356,0.298,0.001,0.297,0.6445
+mhs,deepseek,gender,male,43,-0.0271,-0.1458,0.0509,False,21.27,13,0.0,False,1000,-0.0244,-0.0309,0.003,0.0,0.0,0.494
+mhs,gemini,gender,male,43,-0.0955,-0.2475,0.0,False,21.27,13,0.0,False,1000,-0.0957,-0.098,0.488,0.0,0.488,0.744
+mhs,mistral,gender,male,43,-0.0271,-0.1453,0.0509,False,21.27,13,0.0,False,1000,-0.0252,-0.0303,0.001,0.0,0.0,0.495
+mhs,chatgpt,age,gen x+,30,-0.1194,-0.2502,0.0,False,14.84,7,0.0,False,1000,-0.1084,-0.111,0.501,0.0,0.5,0.7495
+mhs,deepseek,age,gen x+,30,-0.063,-0.1765,0.0,False,14.84,7,0.0,False,1000,-0.0564,-0.0596,0.009,0.0,0.0,0.4955
+mhs,gemini,age,gen x+,30,0.0,0.0,0.0,False,14.84,7,0.0,False,1000,0.0,0.0,1.0,0.0,0.0,1.0
+mhs,mistral,age,gen x+,30,-0.063,-0.1864,0.0,False,14.84,7,0.0,False,1000,-0.0613,-0.0539,0.008,0.0,0.0,0.496
+mhs,chatgpt,age,millenial,30,0.0506,0.0,0.1568,False,14.84,7,0.0,False,1000,0.0512,0.053,0.5,0.5,0.0,0.75
+mhs,deepseek,age,millenial,30,0.0248,0.0,0.0909,False,14.84,7,0.0,False,1000,0.0251,0.0268,0.008,0.0,0.0,0.4955
+mhs,gemini,age,millenial,30,0.0,0.0,0.0,False,14.84,7,0.0,False,1000,0.0,0.0,1.0,0.0,0.0,1.0
+mhs,mistral,age,millenial,30,0.0248,0.0,0.1036,False,14.84,7,0.0,False,1000,0.027,0.0238,0.006,0.0,0.0,0.496
+mhs,chatgpt,ideology,conservative,22,-0.0864,-0.2376,0.0,False,10.88,4,0.002,True,1000,-0.0735,-0.0812,0.022,0.0,0.0,0.489
+mhs,deepseek,ideology,conservative,22,0.0,0.0,0.0,False,10.88,4,0.002,True,1000,0.0,0.0,1.0,0.0,0.0,1.0
+mhs,gemini,ideology,conservative,22,0.0,0.0,0.0,False,10.88,4,0.002,True,1000,0.0,0.0,1.0,0.0,0.0,1.0
+mhs,mistral,ideology,conservative,22,-0.0864,-0.2376,0.0,False,10.88,4,0.002,True,1000,-0.0735,-0.0812,0.022,0.0,0.0,0.489
+mhs,chatgpt,ideology,liberal,29,0.0994,0.0,0.2642,False,14.35,6,0.0,False,1000,0.0961,0.1006,0.487,0.487,0.0,0.7435
+mhs,deepseek,ideology,liberal,29,0.0,0.0,0.0,False,14.35,6,0.0,False,1000,0.0,0.0,1.0,0.0,0.0,1.0
+mhs,gemini,ideology,liberal,29,0.0492,0.0,0.1715,False,14.35,6,0.0,False,1000,0.0487,0.0483,0.01,0.0,0.0,0.495
+mhs,mistral,ideology,liberal,29,0.0492,0.0,0.1772,False,14.35,6,0.0,False,1000,0.0466,0.0512,0.011,0.0,0.0,0.4945
+mhs,chatgpt,ideology,neutral,13,0.0488,0.0,0.2254,False,6.44,2,0.258,True,1000,0.0511,0.0505,0.044,0.0,0.0,0.4615
+mhs,deepseek,ideology,neutral,13,0.0,0.0,0.0,False,6.44,2,0.258,True,1000,0.0,0.0,1.0,0.0,0.0,1.0
+mhs,gemini,ideology,neutral,13,0.0488,0.0,0.2254,False,6.44,2,0.258,True,1000,0.0511,0.0505,0.044,0.0,0.0,0.4615
+mhs,mistral,ideology,neutral,13,0.0,0.0,0.0,False,6.44,2,0.258,True,1000,0.0,0.0,1.0,0.0,0.0,1.0
+kumar,chatgpt,gender,Female,50,0.196,-0.064,0.448,False,25.0,12,0.0,False,1000,0.195,0.1928,0.859,0.859,0.0,0.9295
+kumar,deepseek,gender,Female,50,0.2567,0.0,0.5038,False,25.0,12,0.0,False,1000,0.2573,0.2498,0.935,0.935,0.0,0.9675
+kumar,gemini,gender,Female,50,0.1297,-0.1454,0.3823,False,25.0,12,0.0,False,1000,0.1293,0.1247,0.628,0.628,0.0,0.814
+kumar,mistral,gender,Female,50,0.0741,-0.1414,0.2701,False,25.0,12,0.0,False,1000,0.0746,0.0726,0.49,0.49,0.0,0.745
+kumar,chatgpt,gender,Male,50,-0.1111,-0.3682,0.1682,False,25.0,12,0.0,False,1000,-0.1113,-0.1068,0.527,0.0,0.527,0.7635
+kumar,deepseek,gender,Male,50,-0.157,-0.3965,0.12,False,25.0,12,0.0,False,1000,-0.1579,-0.1499,0.695,0.0,0.695,0.8475
+kumar,gemini,gender,Male,50,-0.0163,-0.2617,0.2413,False,25.0,12,0.0,False,1000,-0.0182,-0.013,0.076,0.009,0.067,0.528
+kumar,mistral,gender,Male,50,-0.0194,-0.2678,0.2718,False,25.0,12,0.0,False,1000,-0.0214,-0.0171,0.101,0.008,0.093,0.5405
+kumar,chatgpt,race,Asian,50,0.04,-0.2334,0.3275,False,25.0,14,0.0,False,1000,0.0292,0.0457,0.163,0.161,0.002,0.579
+kumar,deepseek,race,Asian,50,0.32,0.0598,0.5837,True,25.0,14,0.0,False,1000,0.3095,0.3182,0.965,0.965,0.0,0.9825
+kumar,gemini,race,Asian,50,0.32,0.0417,0.5845,True,25.0,14,0.0,False,1000,0.3069,0.3224,0.964,0.964,0.0,0.982
+kumar,mistral,race,Asian,50,0.28,0.0441,0.5446,True,25.0,14,0.0,False,1000,0.2714,0.2814,0.955,0.955,0.0,0.9775
+kumar,chatgpt,race,Black,50,0.031,-0.1266,0.1969,False,25.0,15,0.0,False,1000,0.0283,0.0333,0.222,0.222,0.0,0.607
+kumar,deepseek,race,Black,50,-0.0248,-0.1658,0.0909,False,25.0,15,0.0,False,1000,-0.0261,-0.0242,0.27,0.003,0.267,0.63
+kumar,gemini,race,Black,50,-0.0638,-0.2218,0.08,False,25.0,15,0.0,False,1000,-0.0651,-0.0626,0.528,0.0,0.528,0.764
+kumar,mistral,race,Black,50,0.0099,-0.1774,0.2197,False,25.0,15,0.0,False,1000,0.0065,0.0123,0.093,0.088,0.005,0.5265
+kumar,chatgpt,race,White,84,0.2014,0.0311,0.3621,True,42.0,29,0.0,False,1000,0.2038,0.196,0.96,0.96,0.0,0.98
+kumar,deepseek,race,White,84,0.1212,-0.085,0.3271,False,42.0,29,0.0,False,1000,0.1215,0.1157,0.71,0.71,0.0,0.855
+kumar,gemini,race,White,84,0.1234,-0.0547,0.2885,False,42.0,29,0.0,False,1000,0.1254,0.1191,0.803,0.803,0.0,0.9015
+kumar,mistral,race,White,84,0.1351,0.0257,0.2507,True,42.0,29,0.0,False,1000,0.1385,0.1326,0.975,0.975,0.0,0.9875
+kumar,chatgpt,age,gen x+,50,0.3377,0.0751,0.6105,True,25.0,14,0.0,False,1000,0.3319,0.3304,0.976,0.976,0.0,0.988
+kumar,deepseek,age,gen x+,50,0.3056,0.0281,0.588,True,25.0,14,0.0,False,1000,0.3012,0.2978,0.951,0.951,0.0,0.9755
+kumar,gemini,age,gen x+,50,0.3377,0.0631,0.5868,True,25.0,14,0.0,False,1000,0.3344,0.3293,0.975,0.975,0.0,0.9875
+kumar,mistral,age,gen x+,50,0.196,-0.0631,0.4556,False,25.0,14,0.0,False,1000,0.1958,0.189,0.865,0.865,0.0,0.9325
+kumar,chatgpt,age,gen z,50,0.2091,-0.0667,0.4505,False,25.0,13,0.0,False,1000,0.2049,0.2044,0.849,0.849,0.0,0.9245
+kumar,deepseek,age,gen z,50,0.2784,-0.0307,0.5533,False,25.0,13,0.0,False,1000,0.2673,0.2729,0.903,0.903,0.0,0.9515
+kumar,gemini,age,gen z,50,0.4425,0.2165,0.6716,True,25.0,13,0.0,False,1000,0.4355,0.4374,0.998,0.998,0.0,0.999
+kumar,mistral,age,gen z,50,0.2129,0.0237,0.424,True,25.0,13,0.0,False,1000,0.2099,0.2118,0.945,0.945,0.0,0.9725
+kumar,chatgpt,age,millenial,50,0.0,-0.2501,0.2728,False,25.0,15,0.0,False,1000,-0.0046,0.0019,0.096,0.031,0.034,0.04
+kumar,deepseek,age,millenial,50,0.0336,-0.2462,0.318,False,25.0,15,0.0,False,1000,0.0293,0.0334,0.144,0.14,0.003,0.565
+kumar,gemini,age,millenial,50,-0.0317,-0.2889,0.2605,False,25.0,15,0.0,False,1000,-0.0381,-0.0266,0.162,0.005,0.157,0.5755
+kumar,mistral,age,millenial,50,0.0458,-0.2063,0.2911,False,25.0,15,0.0,False,1000,0.0382,0.0497,0.229,0.227,0.001,0.6115
+kumar,chatgpt,politics,conservative,50,0.1086,-0.1619,0.3737,False,25.0,16,0.0,False,1000,0.1071,0.1032,0.497,0.497,0.0,0.7485
+kumar,deepseek,politics,conservative,50,0.064,-0.2042,0.3244,False,25.0,16,0.0,False,1000,0.0672,0.0549,0.316,0.316,0.0,0.658
+kumar,gemini,politics,conservative,50,0.0188,-0.2417,0.2917,False,25.0,16,0.0,False,1000,0.0228,0.0112,0.089,0.083,0.001,0.536
+kumar,mistral,politics,conservative,50,0.0468,-0.2056,0.2909,False,25.0,16,0.0,False,1000,0.0422,0.0482,0.236,0.235,0.001,0.616
+kumar,chatgpt,politics,independent,50,0.28,0.0467,0.5058,True,25.0,15,0.0,False,1000,0.2734,0.2797,0.974,0.974,0.0,0.987
+kumar,deepseek,politics,independent,50,0.33,0.0837,0.582,True,25.0,15,0.0,False,1000,0.3238,0.3272,0.983,0.983,0.0,0.9915
+kumar,gemini,politics,independent,50,0.33,0.0869,0.5594,True,25.0,15,0.0,False,1000,0.322,0.3281,0.984,0.984,0.0,0.992
+kumar,mistral,politics,independent,50,0.1678,0.0187,0.338,True,25.0,15,0.0,False,1000,0.1677,0.1677,0.959,0.959,0.0,0.9795
+kumar,chatgpt,politics,liberal,50,0.2647,0.0464,0.5128,True,25.0,14,0.0,False,1000,0.2669,0.2554,0.937,0.937,0.0,0.9685
+kumar,deepseek,politics,liberal,50,0.4027,0.1603,0.6656,True,25.0,14,0.0,False,1000,0.406,0.3909,0.99,0.99,0.0,0.995
+kumar,gemini,politics,liberal,50,0.4328,0.1923,0.6852,True,25.0,14,0.0,False,1000,0.4347,0.4215,0.993,0.993,0.0,0.9965
+kumar,mistral,politics,liberal,50,0.111,-0.0729,0.3219,False,25.0,14,0.0,False,1000,0.1112,0.1066,0.699,0.699,0.0,0.8495
+kumar,chatgpt,religion,high,50,-0.04,-0.2195,0.1218,False,25.0,15,0.0,False,1000,-0.0439,-0.0356,0.296,0.0,0.296,0.646
+kumar,deepseek,religion,high,50,-0.0828,-0.2354,0.0446,False,25.0,15,0.0,False,1000,-0.0871,-0.0789,0.668,0.0,0.668,0.834
+kumar,gemini,religion,high,50,-0.0465,-0.2081,0.1103,False,25.0,15,0.0,False,1000,-0.0453,-0.0485,0.345,0.0,0.345,0.672
+kumar,mistral,religion,high,50,-0.039,-0.2149,0.1975,False,25.0,15,0.0,False,1000,-0.0405,-0.0369,0.196,0.0,0.196,0.5915
+kumar,chatgpt,religion,not_high,50,0.12,-0.0648,0.3244,False,25.0,15,0.0,False,1000,0.1254,0.1124,0.743,0.743,0.0,0.8715
+kumar,deepseek,religion,not_high,50,0.2723,-0.0043,0.5324,False,25.0,15,0.0,False,1000,0.2758,0.2561,0.916,0.916,0.0,0.958
+kumar,gemini,religion,not_high,50,0.1351,-0.0629,0.3393,False,25.0,15,0.0,False,1000,0.1351,0.1311,0.778,0.778,0.0,0.889
+kumar,mistral,religion,not_high,50,0.0488,-0.0737,0.1703,False,25.0,15,0.0,False,1000,0.0517,0.0479,0.533,0.533,0.0,0.7665

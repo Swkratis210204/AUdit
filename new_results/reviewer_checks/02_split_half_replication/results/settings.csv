@@ -1,0 +1,2 @@
+splits,split_seed,bootstrap_resamples_per_half,bootstrap_seed,small_half_flag
+1000,42,200,43,5
