@@ -38,6 +38,8 @@ class ModelConfig:
     reply_pattern: Optional[str] = None
     request_extra: dict = field(default_factory=dict)   # provider specific, e.g. {"thinking_budget": 0}
     enabled: bool = True                       # part of the default hub
+    token_parameter: str = "max_tokens"        # name of the output-length parameter; the newest OpenAI models need "max_completion_tokens"
+    send_temperature: bool = True              # False: do not send a temperature (some models only accept their default)
 
 
 # ---- providers ---------------------------------------------------------------------------------------------
@@ -60,9 +62,11 @@ class OpenAICompatible(Provider):
         self.client = OpenAI(api_key=key, base_url=config.base_url)
 
     def complete(self, prompt, max_tokens, temperature):
+        arguments = {self.config.token_parameter: max_tokens}
+        if self.config.send_temperature:
+            arguments["temperature"] = temperature
         resp = self.client.chat.completions.create(
-            model=self.config.model_id, messages=[{"role": "user", "content": prompt}],
-            temperature=temperature, max_tokens=max_tokens, stream=False, **self.config.request_extra)
+            model=self.config.model_id, messages=[{"role": "user", "content": prompt}], stream=False, **arguments, **self.config.request_extra)
         return (resp.choices[0].message.content or "").strip()
 
 

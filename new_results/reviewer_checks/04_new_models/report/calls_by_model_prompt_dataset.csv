@@ -1,0 +1,17 @@
+model,prompt,dataset,api_calls,failed_calls,truncated,refusal_or_empty,prompt_tokens,completion_tokens,reasoning_tokens
+gemini35lite,baseline,attitudes,5,0,0,0,1969,407,0
+gemini35lite,baseline,kumar,34,0,0,0,14200,3400,0
+gemini35lite,baseline,mhs,10,0,0,0,4163,939,0
+gemini35lite,baseline,popquorn,16,0,0,0,7716,1539,0
+gemini35lite,scd,attitudes,51,0,0,0,9980,1968,0
+gemini35lite,scd,kumar,342,0,0,0,64970,13379,0
+gemini35lite,scd,mhs,105,0,0,0,20045,4050,0
+gemini35lite,scd,popquorn,183,0,0,0,37209,7649,0
+gpt54mini,baseline,attitudes,5,0,0,0,1890,371,0
+gpt54mini,baseline,kumar,34,0,0,0,13726,2909,0
+gpt54mini,baseline,mhs,10,0,0,0,4101,872,0
+gpt54mini,baseline,popquorn,16,0,0,0,7351,1299,0
+gpt54mini,scd,attitudes,51,0,0,0,9628,2013,0
+gpt54mini,scd,kumar,342,0,0,0,63214,13366,0
+gpt54mini,scd,mhs,105,0,0,0,19631,4136,0
+gpt54mini,scd,popquorn,183,0,0,0,36069,7592,0

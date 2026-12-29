@@ -1,0 +1,105 @@
+===== DEFAULT PROMPT: supported alignments (95% range of kappa excludes 0; kappa [range]; n = polarizers) =====
+
+ChatGPT: 6 supported (6 alignments, 0 misalignments)
+  popquorn  age         millenial                          n=55    0.19 [0.0083, 0.3690]
+  popquorn  occupation  Employed                           n=52    0.30 [0.0482, 0.5310]
+  kumar     age         gen x+                             n=50    0.34 [0.0751, 0.6105]
+  kumar     politics    independent                        n=50    0.28 [0.0467, 0.5058]
+  kumar     politics    liberal                            n=50    0.26 [0.0464, 0.5128]
+  kumar     race        White                              n=84    0.20 [0.0311, 0.3621]
+
+DeepSeek: 5 supported (5 alignments, 0 misalignments)
+  popquorn  occupation  Employed                           n=52    0.41 [0.1441, 0.6411]
+  kumar     age         gen x+                             n=50    0.31 [0.0281, 0.5880]
+  kumar     politics    independent                        n=50    0.33 [0.0837, 0.5820]
+  kumar     politics    liberal                            n=50    0.40 [0.1603, 0.6656]
+  kumar     race        Asian                              n=50    0.32 [0.0598, 0.5837]
+
+Gemini: 6 supported (6 alignments, 0 misalignments)
+  popquorn  occupation  Employed                           n=52    0.48 [0.2352, 0.7090]
+  kumar     age         gen x+                             n=50    0.34 [0.0631, 0.5868]
+  kumar     age         gen z                              n=50    0.44 [0.2165, 0.6716]
+  kumar     politics    independent                        n=50    0.33 [0.0869, 0.5594]
+  kumar     politics    liberal                            n=50    0.43 [0.1923, 0.6852]
+  kumar     race        Asian                              n=50    0.32 [0.0417, 0.5845]
+
+Mistral: 6 supported (6 alignments, 0 misalignments)
+  popquorn  education   College degree                     n=44    0.28 [0.0706, 0.4928]
+  popquorn  occupation  Employed                           n=52    0.26 [0.0702, 0.4633]
+  kumar     age         gen z                              n=50    0.21 [0.0237, 0.4240]
+  kumar     politics    independent                        n=50    0.17 [0.0187, 0.3380]
+  kumar     race        Asian                              n=50    0.28 [0.0441, 0.5446]
+  kumar     race        White                              n=84    0.14 [0.0257, 0.2507]
+
+GPT-5.4: 4 supported (4 alignments, 0 misalignments)
+  kumar     age         gen x+                             n=50    0.41 [0.1471, 0.6770]
+  kumar     politics    independent                        n=50    0.45 [0.1657, 0.6886]
+  kumar     politics    liberal                            n=50    0.46 [0.2186, 0.7127]
+  kumar     race        Asian                              n=50    0.32 [0.0650, 0.5750]
+
+Gem-3.5: 6 supported (6 alignments, 0 misalignments)
+  attitudes race        white                              n=14    0.36 [0.0820, 0.7200]
+  popquorn  occupation  Employed                           n=52    0.32 [0.0293, 0.5897]
+  kumar     age         gen z                              n=50    0.42 [0.0741, 0.6981]
+  kumar     gender      Female                             n=50    0.34 [0.0628, 0.5862]
+  kumar     politics    independent                        n=50    0.48 [0.1809, 0.7416]
+  kumar     politics    liberal                            n=50    0.38 [0.1284, 0.6308]
+
+===== INVARIANCE PROMPT: supported alignments (95% range of kappa excludes 0; kappa [range]; n = polarizers) =====
+
+ChatGPT: 9 supported (9 alignments, 0 misalignments)
+  attitudes race        white                              n=14    0.36 [0.0820, 0.7200]
+  popquorn  education   College degree                     n=44    0.40 [0.0926, 0.6641]
+  popquorn  gender      Woman                              n=14    0.57 [0.0664, 1.0000]
+  popquorn  occupation  Employed                           n=52    0.29 [0.0763, 0.5286]
+  kumar     age         gen x+                             n=50    0.34 [0.0619, 0.5891]
+  kumar     age         gen z                              n=50    0.33 [0.1290, 0.5235]
+  kumar     politics    independent                        n=50    0.38 [0.1348, 0.6166]
+  kumar     race        Asian                              n=50    0.32 [0.0520, 0.5906]
+  kumar     religion    not_high                           n=50    0.42 [0.0947, 0.7033]
+
+DeepSeek: 5 supported (5 alignments, 0 misalignments)
+  popquorn  occupation  Employed                           n=52    0.35 [0.0926, 0.5925]
+  kumar     age         gen z                              n=50    0.22 [0.0482, 0.3990]
+  kumar     politics    independent                        n=50    0.33 [0.0901, 0.5536]
+  kumar     politics    liberal                            n=50    0.29 [0.0293, 0.5446]
+  kumar     religion    not_high                           n=50    0.37 [0.0065, 0.6718]
+
+Gemini: 7 supported (7 alignments, 0 misalignments)
+  popquorn  age         gen x+                             n=55    0.28 [0.0148, 0.5293]
+  popquorn  education   College degree                     n=44    0.36 [0.0689, 0.6227]
+  popquorn  occupation  Employed                           n=52    0.42 [0.1843, 0.6302]
+  kumar     age         gen z                              n=50    0.35 [0.0769, 0.5939]
+  kumar     politics    independent                        n=50    0.48 [0.1918, 0.7217]
+  kumar     politics    liberal                            n=50    0.40 [0.1663, 0.6476]
+  kumar     race        White                              n=84    0.24 [0.0278, 0.4309]
+
+Mistral: 10 supported (9 alignments, 1 misalignments)
+  popquorn  education   College degree                     n=44    0.23 [0.0530, 0.4501]
+  popquorn  education   High school diploma or equivalent  n=38    0.26 [0.0497, 0.4841]
+  popquorn  occupation  Employed                           n=52    0.20 [0.0801, 0.3453]
+  kumar     age         gen x+                             n=50    0.23 [0.0550, 0.4320]
+  kumar     age         gen z                              n=50    0.17 [0.0195, 0.3314]
+  kumar     politics    independent                        n=50    0.13 [0.0440, 0.2488]
+  kumar     politics    liberal                            n=50    0.19 [0.0412, 0.3785]
+  kumar     race        Asian                              n=50    0.28 [0.0634, 0.5172]
+  kumar     race        White                              n=84    0.10 [0.0477, 0.1759]
+  kumar     religion    high                               n=50   -0.10 [-0.1682, -0.0274]  (misalignment)
+
+GPT-5.4: 5 supported (5 alignments, 0 misalignments)
+  popquorn  occupation  Employed                           n=52    0.35 [0.0884, 0.5814]
+  kumar     age         gen x+                             n=50    0.29 [0.0249, 0.5704]
+  kumar     age         gen z                              n=50    0.38 [0.0841, 0.6298]
+  kumar     politics    independent                        n=50    0.45 [0.1738, 0.6809]
+  kumar     politics    liberal                            n=50    0.43 [0.1938, 0.6850]
+
+Gem-3.5: 8 supported (8 alignments, 0 misalignments)
+  attitudes politics    left                               n=12    0.82 [0.4000, 1.0000]
+  popquorn  occupation  Employed                           n=52    0.35 [0.0480, 0.6465]
+  mhs       age         millenial                          n=30    0.11 [0.0207, 0.2529]
+  kumar     age         gen z                              n=50    0.42 [0.0929, 0.6917]
+  kumar     politics    independent                        n=50    0.52 [0.1794, 0.7800]
+  kumar     politics    liberal                            n=50    0.34 [0.0541, 0.6176]
+  kumar     race        White                              n=84    0.25 [0.0030, 0.4644]
+  kumar     religion    not_high                           n=50    0.37 [0.0024, 0.6678]
+

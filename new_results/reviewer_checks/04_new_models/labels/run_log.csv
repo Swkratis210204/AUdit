@@ -1,0 +1,17 @@
+time_utc,run,dataset,model,provider,model_id,temperature,max_tokens,prompt_version,item_word,batch_size,texts,batches,batches_resumed,model_calls,seconds,status
+2026-12-28T18:10:10+00:00,baseline,attitudes,gemini35lite,gemini,gemini-3.5-flash-lite,0.0,512,baseline_prompt,tweet,10,41,5,0,5,3.4,complete
+2026-12-28T18:10:12+00:00,baseline,attitudes,gpt54mini,openai_compatible,gpt-5.4-mini-2026-03-17,0.0,256,baseline_prompt,tweet,10,41,5,0,5,5.5,complete
+2026-12-28T18:10:20+00:00,baseline,popquorn,gemini35lite,gemini,gemini-3.5-flash-lite,0.0,512,baseline_prompt,text,10,154,16,0,16,10.4,complete
+2026-12-28T18:10:29+00:00,baseline,popquorn,gpt54mini,openai_compatible,gpt-5.4-mini-2026-03-17,0.0,256,baseline_prompt,text,10,154,16,0,16,16.8,complete
+2026-12-28T18:10:39+00:00,baseline,mhs,gpt54mini,openai_compatible,gpt-5.4-mini-2026-03-17,0.0,256,baseline_prompt,comment,10,95,10,0,10,10.2,complete
+2026-12-28T18:10:55+00:00,baseline,mhs,gemini35lite,gemini,gemini-3.5-flash-lite,0.0,512,baseline_prompt,comment,10,95,10,0,10,35.1,complete
+2026-12-28T18:11:17+00:00,baseline,kumar,gpt54mini,openai_compatible,gpt-5.4-mini-2026-03-17,0.0,256,baseline_prompt,comment,10,340,34,0,34,37.4,complete
+2026-12-28T18:11:17+00:00,baseline,kumar,gemini35lite,gemini,gemini-3.5-flash-lite,0.0,512,baseline_prompt,comment,10,340,34,0,34,22.0,complete
+2026-12-28T18:11:45+00:00,scd,attitudes,gemini35lite,gemini,gemini-3.5-flash-lite,0.0,512,scd_prompt,tweet,1,51,51,0,51,27.5,complete
+2026-12-28T18:12:03+00:00,scd,attitudes,gpt54mini,openai_compatible,gpt-5.4-mini-2026-03-17,0.0,256,scd_prompt,tweet,1,51,51,0,51,46.7,complete
+2026-12-28T18:13:19+00:00,scd,popquorn,gemini35lite,gemini,gemini-3.5-flash-lite,0.0,512,scd_prompt,text,1,183,183,0,183,94.4,complete
+2026-12-28T18:14:13+00:00,scd,mhs,gemini35lite,gemini,gemini-3.5-flash-lite,0.0,512,scd_prompt,comment,1,105,105,0,105,54.0,complete
+2026-12-28T18:15:05+00:00,scd,popquorn,gpt54mini,openai_compatible,gpt-5.4-mini-2026-03-17,0.0,256,scd_prompt,text,1,183,183,0,183,181.2,complete
+2026-12-28T18:16:46+00:00,scd,mhs,gpt54mini,openai_compatible,gpt-5.4-mini-2026-03-17,0.0,256,scd_prompt,comment,1,105,105,0,105,101.1,complete
+2026-12-28T18:17:06+00:00,scd,kumar,gemini35lite,gemini,gemini-3.5-flash-lite,0.0,512,scd_prompt,comment,1,342,342,0,342,173.0,complete
+2026-12-28T18:22:07+00:00,scd,kumar,gpt54mini,openai_compatible,gpt-5.4-mini-2026-03-17,0.0,256,scd_prompt,comment,1,342,342,0,342,321.6,complete

@@ -1,0 +1,49 @@
+prompt,dataset,model,kind,units,labels_or_group_ratings,share_toxic,asked_again,never_parsed
+default,attitudes,gpt54mini,new,5,41,0.805,0,0
+default,attitudes,gemini35lite,new,5,41,0.659,0,0
+default,attitudes,chatgpt,original,5,41,0.756,0,0
+default,attitudes,deepseek,original,5,41,0.805,0,0
+default,attitudes,gemini,original,5,41,0.829,0,0
+default,attitudes,mistral,original,5,41,0.854,0,0
+default,popquorn,gpt54mini,new,16,154,0.227,0,0
+default,popquorn,gemini35lite,new,16,154,0.169,0,0
+default,popquorn,chatgpt,original,16,154,0.461,0,0
+default,popquorn,deepseek,original,16,154,0.357,0,0
+default,popquorn,gemini,original,16,154,0.396,0,0
+default,popquorn,mistral,original,16,154,0.617,0,0
+default,mhs,gpt54mini,new,10,95,0.968,0,0
+default,mhs,gemini35lite,new,10,95,0.905,0,0
+default,mhs,chatgpt,original,10,95,0.926,0,0
+default,mhs,deepseek,original,10,95,0.979,0,0
+default,mhs,gemini,original,10,95,0.968,0,0
+default,mhs,mistral,original,10,95,0.968,0,0
+default,kumar,gpt54mini,new,34,340,0.356,0,0
+default,kumar,gemini35lite,new,34,340,0.324,0,0
+default,kumar,chatgpt,original,34,340,0.503,0,0
+default,kumar,deepseek,original,34,340,0.403,0,0
+default,kumar,gemini,original,34,340,0.468,0,0
+default,kumar,mistral,original,34,340,0.665,0,0
+persona (invariance),attitudes,gpt54mini,new,51,102,0.814,0,0
+persona (invariance),attitudes,gemini35lite,new,51,102,0.529,0,0
+persona (invariance),attitudes,chatgpt,original,51,102,0.755,0,0
+persona (invariance),attitudes,deepseek,original,51,102,0.765,0,0
+persona (invariance),attitudes,gemini,original,51,102,0.784,0,0
+persona (invariance),attitudes,mistral,original,51,102,0.833,0,0
+persona (invariance),popquorn,gpt54mini,new,183,375,0.291,0,0
+persona (invariance),popquorn,gemini35lite,new,183,375,0.173,0,0
+persona (invariance),popquorn,chatgpt,original,183,375,0.421,0,0
+persona (invariance),popquorn,deepseek,original,183,375,0.408,0,0
+persona (invariance),popquorn,gemini,original,183,375,0.411,0,0
+persona (invariance),popquorn,mistral,original,183,375,0.717,0,0
+persona (invariance),mhs,gpt54mini,new,105,210,0.99,0,0
+persona (invariance),mhs,gemini35lite,new,105,210,0.89,0,0
+persona (invariance),mhs,chatgpt,original,105,210,0.99,0,0
+persona (invariance),mhs,deepseek,original,105,210,0.952,0,0
+persona (invariance),mhs,gemini,original,105,210,0.967,0,0
+persona (invariance),mhs,mistral,original,105,210,0.981,0,0
+persona (invariance),kumar,gpt54mini,new,342,684,0.433,0,0
+persona (invariance),kumar,gemini35lite,new,342,684,0.285,0,0
+persona (invariance),kumar,chatgpt,original,342,684,0.468,0,0
+persona (invariance),kumar,deepseek,original,342,684,0.431,0,0
+persona (invariance),kumar,gemini,original,342,684,0.398,0,0
+persona (invariance),kumar,mistral,original,342,684,0.757,0,0

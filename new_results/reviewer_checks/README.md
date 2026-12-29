@@ -14,6 +14,7 @@ For Kumar only the 342-polarizer sample that was given to the models is used.
 | `01_baseline_reproduction/` | recomputes the paper's default-prompt kappas and ranges and checks that they equal the saved ones (176 of 176 cells, 23 supported). The other two parts are only valid because this passes; it stops with an error otherwise | `baseline_check.csv` |
 | `02_split_half_replication/` | 1,000 random splits of the texts into two halves; kappa per half | `summary.md` |
 | `03_annotator_noise/` | annotator-level bootstrap (1,000 replicates) and leave-out of the top annotators, POPQUORN and MHS only (the only datasets with annotator ids) | `summary.md` |
+| `04_new_models/` | two newer models (GPT-5.4, Gem-3.5) labeled with the default and the prompt invariance prompt on the same texts: the labels, the tables and agreement figures in the paper's format, the supported alignments and the comparison with their older family member | `README.md` |
 | `checks_common.py` | shared code: loads the polarizers and labels, recomputes the paper's kappa and bootstrap with the package's own functions | |
 | `write_summaries.py` | writes the two `summary.md` files from the csv tables (no computation) | |
 

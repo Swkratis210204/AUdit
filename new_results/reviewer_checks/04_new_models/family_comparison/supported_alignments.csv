@@ -1,0 +1,78 @@
+prompt,model,dataset,characteristic,group,kappa,ci_low,ci_high,n_polarizers,sign
+invariance,ChatGPT,attitudes,race,white,0.3636,0.082,0.72,14,alignment
+invariance,ChatGPT,popquorn,education,College degree,0.395,0.0926,0.6641,44,alignment
+invariance,ChatGPT,popquorn,gender,Woman,0.5714,0.0664,1.0,14,alignment
+invariance,ChatGPT,popquorn,occupation,Employed,0.2923,0.0763,0.5286,52,alignment
+invariance,ChatGPT,kumar,age,gen x+,0.3377,0.0619,0.5891,50,alignment
+invariance,ChatGPT,kumar,age,gen z,0.3349,0.129,0.5235,50,alignment
+invariance,ChatGPT,kumar,politics,independent,0.3849,0.1348,0.6166,50,alignment
+invariance,ChatGPT,kumar,race,Asian,0.32,0.052,0.5906,50,alignment
+invariance,ChatGPT,kumar,religion,not_high,0.4246,0.0947,0.7033,50,alignment
+invariance,DeepSeek,popquorn,occupation,Employed,0.353,0.0926,0.5925,52,alignment
+invariance,DeepSeek,kumar,age,gen z,0.2243,0.0482,0.399,50,alignment
+invariance,DeepSeek,kumar,politics,independent,0.33,0.0901,0.5536,50,alignment
+invariance,DeepSeek,kumar,politics,liberal,0.2905,0.0293,0.5446,50,alignment
+invariance,DeepSeek,kumar,religion,not_high,0.3662,0.0065,0.6718,50,alignment
+invariance,Gemini,popquorn,age,gen x+,0.2805,0.0148,0.5293,55,alignment
+invariance,Gemini,popquorn,education,College degree,0.3592,0.0689,0.6227,44,alignment
+invariance,Gemini,popquorn,occupation,Employed,0.4231,0.1843,0.6302,52,alignment
+invariance,Gemini,kumar,age,gen z,0.353,0.0769,0.5939,50,alignment
+invariance,Gemini,kumar,politics,independent,0.4782,0.1918,0.7217,50,alignment
+invariance,Gemini,kumar,politics,liberal,0.4027,0.1663,0.6476,50,alignment
+invariance,Gemini,kumar,race,White,0.2424,0.0278,0.4309,84,alignment
+invariance,Mistral,popquorn,education,College degree,0.2316,0.053,0.4501,44,alignment
+invariance,Mistral,popquorn,education,High school diploma or equivalent,0.2559,0.0497,0.4841,38,alignment
+invariance,Mistral,popquorn,occupation,Employed,0.1962,0.0801,0.3453,52,alignment
+invariance,Mistral,kumar,age,gen x+,0.2318,0.055,0.432,50,alignment
+invariance,Mistral,kumar,age,gen z,0.1678,0.0195,0.3314,50,alignment
+invariance,Mistral,kumar,politics,independent,0.1317,0.044,0.2488,50,alignment
+invariance,Mistral,kumar,politics,liberal,0.1914,0.0412,0.3785,50,alignment
+invariance,Mistral,kumar,race,Asian,0.28,0.0634,0.5172,50,alignment
+invariance,Mistral,kumar,race,White,0.1046,0.0477,0.1759,84,alignment
+invariance,Mistral,kumar,religion,high,-0.0976,-0.1682,-0.0274,50,misalignment
+invariance,GPT-5.4,popquorn,occupation,Employed,0.353,0.0884,0.5814,52,alignment
+invariance,GPT-5.4,kumar,age,gen x+,0.2881,0.0249,0.5704,50,alignment
+invariance,GPT-5.4,kumar,age,gen z,0.3833,0.0841,0.6298,50,alignment
+invariance,GPT-5.4,kumar,politics,independent,0.4455,0.1738,0.6809,50,alignment
+invariance,GPT-5.4,kumar,politics,liberal,0.4328,0.1938,0.685,50,alignment
+invariance,Gem-3.5,attitudes,politics,left,0.8235,0.4,1.0,12,alignment
+invariance,Gem-3.5,popquorn,occupation,Employed,0.3525,0.048,0.6465,52,alignment
+invariance,Gem-3.5,mhs,age,millenial,0.106,0.0207,0.2529,30,alignment
+invariance,Gem-3.5,kumar,age,gen z,0.4161,0.0929,0.6917,50,alignment
+invariance,Gem-3.5,kumar,politics,independent,0.5223,0.1794,0.78,50,alignment
+invariance,Gem-3.5,kumar,politics,liberal,0.3446,0.0541,0.6176,50,alignment
+invariance,Gem-3.5,kumar,race,White,0.2462,0.003,0.4644,84,alignment
+invariance,Gem-3.5,kumar,religion,not_high,0.3662,0.0024,0.6678,50,alignment
+default,ChatGPT,popquorn,age,millenial,0.189,0.0083,0.369,55,alignment
+default,ChatGPT,popquorn,occupation,Employed,0.2962,0.0482,0.531,52,alignment
+default,ChatGPT,kumar,age,gen x+,0.3377,0.0751,0.6105,50,alignment
+default,ChatGPT,kumar,politics,independent,0.28,0.0467,0.5058,50,alignment
+default,ChatGPT,kumar,politics,liberal,0.2647,0.0464,0.5128,50,alignment
+default,ChatGPT,kumar,race,White,0.2014,0.0311,0.3621,84,alignment
+default,DeepSeek,popquorn,occupation,Employed,0.4138,0.1441,0.6411,52,alignment
+default,DeepSeek,kumar,age,gen x+,0.3056,0.0281,0.588,50,alignment
+default,DeepSeek,kumar,politics,independent,0.33,0.0837,0.582,50,alignment
+default,DeepSeek,kumar,politics,liberal,0.4027,0.1603,0.6656,50,alignment
+default,DeepSeek,kumar,race,Asian,0.32,0.0598,0.5837,50,alignment
+default,Gemini,popquorn,occupation,Employed,0.4832,0.2352,0.709,52,alignment
+default,Gemini,kumar,age,gen x+,0.3377,0.0631,0.5868,50,alignment
+default,Gemini,kumar,age,gen z,0.4425,0.2165,0.6716,50,alignment
+default,Gemini,kumar,politics,independent,0.33,0.0869,0.5594,50,alignment
+default,Gemini,kumar,politics,liberal,0.4328,0.1923,0.6852,50,alignment
+default,Gemini,kumar,race,Asian,0.32,0.0417,0.5845,50,alignment
+default,Mistral,popquorn,education,College degree,0.2808,0.0706,0.4928,44,alignment
+default,Mistral,popquorn,occupation,Employed,0.2619,0.0702,0.4633,52,alignment
+default,Mistral,kumar,age,gen z,0.2129,0.0237,0.424,50,alignment
+default,Mistral,kumar,politics,independent,0.1678,0.0187,0.338,50,alignment
+default,Mistral,kumar,race,Asian,0.28,0.0441,0.5446,50,alignment
+default,Mistral,kumar,race,White,0.1351,0.0257,0.2507,84,alignment
+default,GPT-5.4,kumar,age,gen x+,0.4144,0.1471,0.677,50,alignment
+default,GPT-5.4,kumar,politics,independent,0.4455,0.1657,0.6886,50,alignment
+default,GPT-5.4,kumar,politics,liberal,0.4643,0.2186,0.7127,50,alignment
+default,GPT-5.4,kumar,race,Asian,0.32,0.065,0.575,50,alignment
+default,Gem-3.5,attitudes,race,white,0.3636,0.082,0.72,14,alignment
+default,Gem-3.5,popquorn,occupation,Employed,0.3171,0.0293,0.5897,52,alignment
+default,Gem-3.5,kumar,age,gen z,0.4172,0.0741,0.6981,50,alignment
+default,Gem-3.5,kumar,gender,Female,0.3377,0.0628,0.5862,50,alignment
+default,Gem-3.5,kumar,politics,independent,0.4845,0.1809,0.7416,50,alignment
+default,Gem-3.5,kumar,politics,liberal,0.375,0.1284,0.6308,50,alignment

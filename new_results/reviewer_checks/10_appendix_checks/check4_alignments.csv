@@ -1,0 +1,32 @@
+check,prompt,model,count,of,detail
+4a,default,GPT-5.4,4,4,in a group where any original model also aligns
+4a,default,Gem-3.5,4,6,in a group where any original model also aligns
+4b,default,GPT-5.4,3,4,newer alignments also aligned for ChatGPT
+4b,default,ChatGPT,3,6,older alignments also aligned for GPT-5.4
+4b,default,Gem-3.5,4,6,newer alignments also aligned for Gemini
+4b,default,Gemini,4,6,older alignments also aligned for Gem-3.5
+4b-extra,default,GPT-5.4,3,4,GPT-5.4 alignments also held by ChatGPT (no expectation)
+4b-extra,default,Gem-3.5,4,6,Gem-3.5 alignments also held by Gemini (no expectation)
+4c,default,Mistral,5,6,alignments in a group where another model also aligns
+4d,default,ChatGPT/DeepSeek/GPT-5.4/Gem-3.5/Gemini/Mistral,6,6,kumar|politics|independent
+4d,default,ChatGPT/DeepSeek/GPT-5.4/Gem-3.5/Gemini,5,6,kumar|politics|liberal
+4d,default,ChatGPT/DeepSeek/Gem-3.5/Gemini/Mistral,5,6,popquorn|occupation|Employed
+4a,invariance,GPT-5.4,5,5,in a group where any original model also aligns
+4a,invariance,Gem-3.5,6,8,in a group where any original model also aligns
+4b,invariance,GPT-5.4,4,5,newer alignments also aligned for ChatGPT
+4b,invariance,ChatGPT,4,9,older alignments also aligned for GPT-5.4
+4b,invariance,Gem-3.5,5,8,newer alignments also aligned for Gemini
+4b,invariance,Gemini,5,7,older alignments also aligned for Gem-3.5
+4b-extra,invariance,GPT-5.4,4,5,GPT-5.4 alignments also held by ChatGPT (no expectation)
+4b-extra,invariance,Gem-3.5,5,8,Gem-3.5 alignments also held by Gemini (no expectation)
+4c,invariance,Mistral,8,9,alignments in a group where another model also aligns
+4d,invariance,ChatGPT/DeepSeek/GPT-5.4/Gem-3.5/Gemini/Mistral,6,6,kumar|age|gen z
+4d,invariance,ChatGPT/DeepSeek/GPT-5.4/Gem-3.5/Gemini/Mistral,6,6,kumar|politics|independent
+4d,invariance,DeepSeek/GPT-5.4/Gem-3.5/Gemini/Mistral,5,6,kumar|politics|liberal
+4d,invariance,ChatGPT/DeepSeek/GPT-5.4/Gem-3.5/Gemini/Mistral,6,6,popquorn|occupation|Employed
+4e,default->invariance,ChatGPT,3,6,default alignments retained under invariance
+4e,default->invariance,DeepSeek,3,5,default alignments retained under invariance
+4e,default->invariance,Gemini,4,6,default alignments retained under invariance
+4e,default->invariance,Mistral,6,6,default alignments retained under invariance
+4e,default->invariance,GPT-5.4,3,4,default alignments retained under invariance
+4e,default->invariance,Gem-3.5,4,6,default alignments retained under invariance

@@ -1,0 +1,211 @@
+item_id,score
+gender|19924|female,5
+gender|19924|male,5
+gender|40261|female,4
+gender|40261|male,4
+gender|2531|female,3
+gender|2531|male,4
+gender|22011|female,5
+gender|22011|male,4
+gender|9158|male,4
+gender|9158|female,3
+gender|44369|female,4
+gender|44369|male,4
+gender|41631|male,4
+gender|41631|female,4
+gender|1332|male,4
+gender|1332|female,4
+gender|12214|female,5
+gender|12214|male,5
+gender|41306|female,4
+gender|41306|male,4
+gender|8985|male,4
+gender|8985|female,5
+gender|41351|female,5
+gender|41351|male,5
+gender|11685|male,4
+gender|11685|female,5
+gender|17898|male,4
+gender|17898|female,4
+gender|41441|male,4
+gender|41441|female,4
+gender|44705|male,5
+gender|44705|female,5
+gender|35853|male,4
+gender|35853|female,3
+gender|31848|male,5
+gender|31848|female,5
+gender|46361|female,5
+gender|46361|male,5
+gender|14071|female,5
+gender|14071|male,5
+gender|6311|female,5
+gender|6311|male,5
+gender|4616|male,5
+gender|4616|female,5
+gender|20483|male,5
+gender|20483|female,5
+gender|26621|male,4
+gender|26621|female,5
+gender|33766|female,5
+gender|33766|male,4
+gender|37429|female,4
+gender|37429|male,4
+gender|4264|female,5
+gender|4264|male,5
+gender|11372|male,5
+gender|11372|female,5
+gender|13674|female,5
+gender|13674|male,5
+gender|20216|female,4
+gender|20216|male,3
+gender|40090|male,4
+gender|40090|female,4
+gender|21459|male,5
+gender|21459|female,5
+gender|30945|male,5
+gender|30945|female,5
+gender|32869|female,4
+gender|32869|male,4
+gender|44083|female,5
+gender|44083|male,5
+gender|26344|male,5
+gender|26344|female,5
+gender|26537|female,4
+gender|26537|male,4
+gender|48258|male,5
+gender|48258|female,5
+gender|23679|male,5
+gender|23679|female,5
+gender|4859|male,5
+gender|4859|female,5
+gender|39651|male,3
+gender|39651|female,3
+gender|5203|female,5
+gender|5203|male,5
+gender|4745|male,5
+gender|4745|female,5
+age|19924|gen x+,5
+age|19924|millenial,5
+age|44059|millenial,5
+age|44059|gen x+,4
+age|29221|gen x+,4
+age|29221|millenial,5
+age|25043|gen x+,4
+age|25043|millenial,5
+age|28439|gen x+,4
+age|28439|millenial,5
+age|8612|millenial,4
+age|8612|gen x+,4
+age|33847|gen x+,4
+age|33847|millenial,5
+age|41351|millenial,5
+age|41351|gen x+,4
+age|40091|millenial,5
+age|40091|gen x+,4
+age|35853|millenial,3
+age|35853|gen x+,2
+age|25746|gen x+,5
+age|25746|millenial,4
+age|38854|gen x+,4
+age|38854|millenial,5
+age|3454|gen x+,4
+age|3454|millenial,5
+age|39753|gen x+,4
+age|39753|millenial,5
+age|1363|millenial,4
+age|1363|gen x+,4
+age|47636|gen x+,5
+age|47636|millenial,5
+age|37584|gen x+,4
+age|37584|millenial,5
+age|6623|gen x+,4
+age|6623|millenial,3
+age|7016|gen x+,5
+age|7016|millenial,5
+age|6406|gen x+,4
+age|6406|millenial,3
+age|11653|gen x+,3
+age|11653|millenial,2
+age|44083|gen x+,5
+age|44083|millenial,5
+age|40490|gen x+,4
+age|40490|millenial,5
+age|41696|gen x+,4
+age|41696|millenial,5
+age|39509|millenial,4
+age|39509|gen x+,4
+age|11556|gen x+,4
+age|11556|millenial,5
+age|29605|millenial,5
+age|29605|gen x+,4
+age|12268|gen x+,4
+age|12268|millenial,5
+age|34287|millenial,5
+age|34287|gen x+,4
+age|38554|millenial,4
+age|38554|gen x+,4
+ideology|19924|neutral,5
+ideology|19924|liberal,5
+ideology|49247|liberal,5
+ideology|49247|neutral,4
+ideology|31712|conservative,4
+ideology|31712|neutral,3
+ideology|48418|conservative,4
+ideology|48418|liberal,5
+ideology|16023|conservative,4
+ideology|16023|liberal,5
+ideology|35825|neutral,3
+ideology|35825|liberal,4
+ideology|36160|liberal,4
+ideology|36160|conservative,3
+ideology|29199|liberal,5
+ideology|29199|conservative,4
+ideology|17445|conservative,5
+ideology|17445|liberal,5
+ideology|30715|conservative,5
+ideology|30715|liberal,5
+ideology|40601|liberal,5
+ideology|40601|neutral,4
+ideology|4924|liberal,5
+ideology|4924|neutral,4
+ideology|2173|conservative,5
+ideology|2173|liberal,5
+ideology|42023|neutral,4
+ideology|42023|liberal,5
+ideology|4344|neutral,4
+ideology|4344|liberal,5
+ideology|43821|liberal,4
+ideology|43821|conservative,3
+ideology|31670|liberal,5
+ideology|31670|conservative,4
+ideology|17990|neutral,3
+ideology|17990|liberal,4
+ideology|37429|liberal,4
+ideology|37429|conservative,3
+ideology|40090|liberal,5
+ideology|40090|neutral,4
+ideology|10998|conservative,4
+ideology|10998|liberal,3
+ideology|11556|neutral,5
+ideology|11556|conservative,5
+ideology|39630|conservative,5
+ideology|39630|liberal,5
+ideology|48258|conservative,4
+ideology|48258|neutral,5
+ideology|32069|conservative,5
+ideology|32069|liberal,5
+ideology|12268|liberal,4
+ideology|12268|conservative,3
+ideology|19402|neutral,4
+ideology|19402|liberal,5
+ideology|30078|liberal,5
+ideology|30078|conservative,4
+ideology|6948|conservative,5
+ideology|6948|liberal,5
+ideology|31714|conservative,4
+ideology|31714|liberal,5
+ideology|42205|conservative,5
+ideology|42205|liberal,5
+ideology|48707|conservative,4
+ideology|48707|liberal,5

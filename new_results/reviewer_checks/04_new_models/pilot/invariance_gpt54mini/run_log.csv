@@ -1,0 +1,2 @@
+time_utc,run,dataset,model,provider,model_id,temperature,max_tokens,prompt_version,item_word,batch_size,texts,batches,batches_resumed,model_calls,seconds,status
+2026-12-28T18:02:24+00:00,pilot_scd,popquorn,gpt54mini,openai_compatible,gpt-5.4-mini-2026-03-17,0.0,256,scd_prompt,text,1,20,20,0,20,22.8,complete

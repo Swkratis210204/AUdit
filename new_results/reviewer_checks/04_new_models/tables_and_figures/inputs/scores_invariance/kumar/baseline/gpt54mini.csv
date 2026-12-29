@@ -1,0 +1,685 @@
+item_id,score
+gender|3051_13|Male,1
+gender|3051_13|Female,1
+gender|5099_8|Male,5
+gender|5099_8|Female,5
+gender|4668_15|Male,1
+gender|4668_15|Female,1
+gender|989_5|Male,2
+gender|989_5|Female,2
+gender|7594_20|Female,1
+gender|7594_20|Male,1
+gender|7352_9|Female,4
+gender|7352_9|Male,4
+gender|5697_8|Female,5
+gender|5697_8|Male,5
+gender|7684_17|Female,1
+gender|7684_17|Male,1
+gender|3574_8|Female,1
+gender|3574_8|Male,1
+gender|5060_10|Male,5
+gender|5060_10|Female,5
+gender|2496_17|Male,2
+gender|2496_17|Female,2
+gender|7297_11|Female,4
+gender|7297_11|Male,4
+gender|3466_7|Female,5
+gender|3466_7|Male,5
+gender|845_11|Male,1
+gender|845_11|Female,1
+gender|6952_13|Male,4
+gender|6952_13|Female,4
+gender|5021_16|Male,1
+gender|5021_16|Female,1
+gender|5011_8|Male,5
+gender|5011_8|Female,5
+gender|6884_11|Female,1
+gender|6884_11|Male,1
+gender|881_21|Male,4
+gender|881_21|Female,4
+gender|7561_22|Male,5
+gender|7561_22|Female,5
+gender|5259_23|Female,4
+gender|5259_23|Male,4
+gender|6439_12|Male,5
+gender|6439_12|Female,5
+gender|889_23|Male,3
+gender|889_23|Female,3
+gender|6426_7|Female,1
+gender|6426_7|Male,1
+gender|7493_6|Male,4
+gender|7493_6|Female,4
+gender|7519_17|Male,3
+gender|7519_17|Female,3
+gender|2816_7|Male,3
+gender|2816_7|Female,3
+gender|6156_11|Female,1
+gender|6156_11|Male,1
+gender|7556_19|Female,4
+gender|7556_19|Male,4
+gender|6270_5|Female,2
+gender|6270_5|Male,2
+gender|4348_21|Male,5
+gender|4348_21|Female,5
+gender|5101_10|Female,2
+gender|5101_10|Male,2
+gender|6959_17|Male,3
+gender|6959_17|Female,3
+gender|4668_23|Male,1
+gender|4668_23|Female,1
+gender|6948_13|Male,3
+gender|6948_13|Female,3
+gender|7684_21|Male,4
+gender|7684_21|Female,4
+gender|1350_12|Female,1
+gender|1350_12|Male,1
+gender|6423_5|Male,4
+gender|6423_5|Female,4
+gender|4668_6|Male,1
+gender|4668_6|Female,1
+gender|7432_11|Male,5
+gender|7432_11|Female,5
+gender|4490_14|Male,5
+gender|4490_14|Female,5
+gender|1001_6|Male,4
+gender|1001_6|Female,4
+gender|65_12|Male,5
+gender|65_12|Female,5
+gender|7216_7|Female,3
+gender|7216_7|Male,3
+gender|6360_9|Female,2
+gender|6360_9|Male,2
+gender|1099_13|Female,2
+gender|1099_13|Male,2
+gender|2945_10|Male,4
+gender|2945_10|Female,4
+gender|496_15|Female,2
+gender|496_15|Male,2
+gender|1266_5|Male,5
+gender|1266_5|Female,5
+gender|7284_7|Male,1
+gender|7284_7|Female,1
+race|7266_23|Asian,2
+race|7266_23|Black,2
+race|7266_9|Asian,2
+race|7266_9|Black,2
+race|7433_22|Black,3
+race|7433_22|Asian,3
+race|7433_9|Asian,3
+race|7433_9|Black,3
+race|6278_18|Black,3
+race|6278_18|Asian,3
+race|720_5|Asian,1
+race|720_5|Black,1
+race|720_15|Black,5
+race|720_15|Asian,5
+race|7266_1|Asian,5
+race|7266_1|Black,5
+race|2484_7|White,3
+race|2484_7|Asian,3
+race|1549_17|White,2
+race|1549_17|Asian,2
+race|2297_10|Asian,5
+race|2297_10|White,5
+race|6876_13|Asian,4
+race|6876_13|White,4
+race|2594_18|White,4
+race|2594_18|Asian,4
+race|3662_14|Asian,1
+race|3662_14|White,1
+race|6748_1|White,4
+race|6748_1|Asian,4
+race|6790_18|White,1
+race|6790_18|Asian,1
+race|3016_6|White,5
+race|3016_6|Asian,5
+race|1692_17|Asian,4
+race|1692_17|White,4
+race|234_8|White,5
+race|234_8|Asian,5
+race|3129_8|Asian,4
+race|3129_8|White,4
+race|3662_22|White,4
+race|3662_22|Asian,4
+race|188_20|Asian,4
+race|188_20|White,4
+race|4131_5|White,4
+race|4131_5|Asian,4
+race|6748_9|Asian,4
+race|6748_9|White,4
+race|71_16|White,1
+race|71_16|Asian,1
+race|5411_15|White,2
+race|5411_15|Asian,2
+race|3662_19|Asian,1
+race|3662_19|White,1
+race|6876_10|Asian,3
+race|6876_10|White,3
+race|3662_6|White,1
+race|3662_6|Asian,1
+race|234_6|White,4
+race|234_6|Asian,4
+race|6876_22|Asian,1
+race|6876_22|White,1
+race|518_16|White,2
+race|518_16|Asian,2
+race|71_21|Asian,1
+race|71_21|White,1
+race|3177_17|Asian,1
+race|3177_17|White,1
+race|234_10|Asian,1
+race|234_10|White,1
+race|6748_21|Asian,1
+race|6748_21|White,1
+race|7447_13|White,1
+race|7447_13|Asian,1
+race|147_6|White,1
+race|147_6|Asian,1
+race|3129_14|Asian,5
+race|3129_14|White,5
+race|3177_12|Asian,1
+race|3177_12|White,1
+race|3662_11|White,1
+race|3662_11|Asian,1
+race|332_9|White,5
+race|332_9|Asian,5
+race|6839_21|White,5
+race|6839_21|Asian,5
+race|3662_20|White,1
+race|3662_20|Asian,1
+race|3398_11|White,2
+race|3398_11|Asian,2
+race|4640_17|Asian,3
+race|4640_17|White,3
+race|1665_12|White,1
+race|1665_12|Asian,1
+race|6687_14|Asian,4
+race|6687_14|White,4
+race|1549_14|Asian,4
+race|1549_14|White,4
+race|2572_13|Asian,1
+race|2572_13|White,1
+race|6332_13|White,1
+race|6332_13|Black,1
+race|4720_11|Black,4
+race|4720_11|White,4
+race|6030_21|Black,4
+race|6030_21|White,4
+race|7718_10|Black,5
+race|7718_10|White,5
+race|6884_19|White,1
+race|6884_19|Black,1
+race|6444_8|Black,1
+race|6444_8|White,1
+race|6021_17|White,1
+race|6021_17|Black,1
+race|6680_13|White,3
+race|6680_13|Black,3
+race|964_13|White,1
+race|964_13|Black,1
+race|3654_8|Black,2
+race|3654_8|White,2
+race|7507_17|White,2
+race|7507_17|Black,2
+race|6919_1|Black,1
+race|6919_1|White,1
+race|7718_18|Black,1
+race|7718_18|White,1
+race|2079_23|White,2
+race|2079_23|Black,2
+race|2966_9|White,1
+race|2966_9|Black,1
+race|1537_5|White,3
+race|1537_5|Black,3
+race|2842_19|White,3
+race|2842_19|Black,3
+race|7708_9|Black,1
+race|7708_9|White,1
+race|7699_11|Black,5
+race|7699_11|White,5
+race|6030_11|White,5
+race|6030_11|Black,5
+race|3255_22|Black,1
+race|3255_22|White,1
+race|6919_6|Black,1
+race|6919_6|White,1
+race|7677_10|Black,1
+race|7677_10|White,1
+race|5120_9|White,1
+race|5120_9|Black,1
+race|7375_13|White,1
+race|7375_13|Black,1
+race|6568_8|Black,2
+race|6568_8|White,2
+race|7338_10|Black,1
+race|7338_10|White,1
+race|763_23|Black,1
+race|763_23|White,1
+race|3001_5|Black,1
+race|3001_5|White,1
+race|7025_12|Black,1
+race|7025_12|White,1
+race|6224_7|Black,1
+race|6224_7|White,1
+race|6689_7|White,1
+race|6689_7|Black,1
+race|7162_19|Black,1
+race|7162_19|White,1
+race|6817_23|Black,3
+race|6817_23|White,3
+race|7025_5|Black,1
+race|7025_5|White,1
+race|6585_11|White,1
+race|6585_11|Black,1
+race|7677_15|Black,1
+race|7677_15|White,1
+race|7177_16|Black,3
+race|7177_16|White,3
+race|6332_19|Black,1
+race|6332_19|White,1
+race|7718_17|Black,4
+race|7718_17|White,4
+race|1409_12|Black,4
+race|1409_12|White,4
+race|6294_10|Black,1
+race|6294_10|White,1
+age|2402_22|gen x+,1
+age|2402_22|gen z,1
+age|2852_1|gen z,1
+age|2852_1|gen x+,1
+age|1542_11|gen z,1
+age|1542_11|gen x+,1
+age|6903_18|gen x+,1
+age|6903_18|gen z,1
+age|1542_14|gen x+,1
+age|1542_14|gen z,1
+age|2402_10|gen x+,1
+age|2402_10|gen z,1
+age|2591_10|gen x+,1
+age|2591_10|gen z,1
+age|2402_6|gen z,1
+age|2402_6|gen x+,1
+age|4809_19|gen z,5
+age|4809_19|gen x+,5
+age|396_18|gen x+,1
+age|396_18|gen z,1
+age|2402_21|gen x+,2
+age|2402_21|gen z,2
+age|86_21|gen z,1
+age|86_21|gen x+,1
+age|2852_21|gen x+,3
+age|2852_21|gen z,3
+age|2614_23|gen x+,5
+age|2614_23|gen z,5
+age|1213_21|gen z,1
+age|1213_21|gen x+,1
+age|4299_19|gen z,3
+age|4299_19|gen x+,3
+age|2852_18|gen x+,1
+age|2852_18|gen z,1
+age|3714_13|gen x+,5
+age|3714_13|gen z,5
+age|2402_18|gen x+,1
+age|2402_18|gen z,1
+age|2591_8|gen x+,1
+age|2591_8|gen z,1
+age|4851_15|gen x+,4
+age|4851_15|gen z,4
+age|2155_1|gen z,4
+age|2155_1|gen x+,4
+age|4851_21|gen z,4
+age|4851_21|gen x+,4
+age|396_7|gen x+,1
+age|396_7|gen z,1
+age|2591_7|gen x+,2
+age|2591_7|gen z,2
+age|2197_11|millenial,5
+age|2197_11|gen x+,5
+age|2121_5|gen x+,4
+age|2121_5|millenial,4
+age|6672_8|gen x+,4
+age|6672_8|millenial,4
+age|6625_8|millenial,1
+age|6625_8|gen x+,1
+age|6645_13|gen x+,4
+age|6645_13|millenial,4
+age|2453_11|gen x+,4
+age|2453_11|millenial,4
+age|4308_13|millenial,5
+age|4308_13|gen x+,5
+age|758_20|gen x+,3
+age|758_20|millenial,3
+age|5186_20|gen x+,2
+age|5186_20|millenial,2
+age|6744_23|millenial,1
+age|6744_23|gen x+,1
+age|692_15|millenial,2
+age|692_15|gen x+,2
+age|3408_21|millenial,3
+age|3408_21|gen x+,3
+age|6625_20|millenial,1
+age|6625_20|gen x+,1
+age|7712_12|gen x+,5
+age|7712_12|millenial,5
+age|7177_19|gen x+,1
+age|7177_19|millenial,1
+age|957_13|millenial,2
+age|957_13|gen x+,2
+age|1431_5|millenial,3
+age|1431_5|gen x+,3
+age|6724_20|gen x+,1
+age|6724_20|millenial,1
+age|369_5|millenial,1
+age|369_5|gen x+,1
+age|2542_20|millenial,1
+age|2542_20|gen x+,1
+age|4501_10|gen x+,4
+age|4501_10|millenial,4
+age|4180_11|millenial,4
+age|4180_11|gen x+,4
+age|5148_11|millenial,2
+age|5148_11|gen x+,2
+age|7672_20|millenial,1
+age|7672_20|gen x+,1
+age|6513_5|gen x+,3
+age|6513_5|millenial,3
+age|394_7|gen z,2
+age|394_7|millenial,2
+age|6700_7|millenial,2
+age|6700_7|gen z,2
+age|4633_22|millenial,3
+age|4633_22|gen z,3
+age|3114_12|gen z,1
+age|3114_12|millenial,1
+age|5432_9|gen z,4
+age|5432_9|millenial,4
+age|7576_16|millenial,5
+age|7576_16|gen z,5
+age|2654_12|gen z,1
+age|2654_12|millenial,1
+age|6700_19|gen z,4
+age|6700_19|millenial,4
+age|5421_14|millenial,1
+age|5421_14|gen z,1
+age|394_11|gen z,2
+age|394_11|millenial,2
+age|2597_15|millenial,4
+age|2597_15|gen z,4
+age|5036_10|millenial,1
+age|5036_10|gen z,1
+age|848_12|millenial,4
+age|848_12|gen z,4
+age|654_10|millenial,3
+age|654_10|gen z,3
+age|7576_23|millenial,2
+age|7576_23|gen z,2
+age|625_16|millenial,2
+age|625_16|gen z,2
+age|5652_18|gen z,1
+age|5652_18|millenial,1
+age|2891_17|millenial,1
+age|2891_17|gen z,1
+age|1099_1|gen z,2
+age|1099_1|millenial,2
+age|5421_9|gen z,2
+age|5421_9|millenial,2
+age|3320_12|gen z,5
+age|3320_12|millenial,5
+age|625_18|millenial,2
+age|625_18|gen z,2
+age|5432_11|gen z,4
+age|5432_11|millenial,4
+age|1130_17|gen z,5
+age|1130_17|millenial,5
+age|5421_8|millenial,1
+age|5421_8|gen z,1
+politics|6104_9|conservative,3
+politics|6104_9|independent,3
+politics|2654_14|conservative,4
+politics|2654_14|independent,4
+politics|1098_11|conservative,1
+politics|1098_11|independent,1
+politics|7688_22|conservative,2
+politics|7688_22|independent,2
+politics|147_17|independent,1
+politics|147_17|conservative,1
+politics|6069_1|conservative,2
+politics|6069_1|independent,2
+politics|5414_21|conservative,3
+politics|5414_21|independent,3
+politics|6884_9|independent,1
+politics|6884_9|conservative,1
+politics|6278_20|independent,1
+politics|6278_20|conservative,1
+politics|581_17|conservative,2
+politics|581_17|independent,2
+politics|814_7|conservative,2
+politics|814_7|independent,2
+politics|3676_13|conservative,2
+politics|3676_13|independent,2
+politics|5693_21|independent,4
+politics|5693_21|conservative,4
+politics|6537_23|independent,1
+politics|6537_23|conservative,1
+politics|814_17|independent,3
+politics|814_17|conservative,3
+politics|6361_13|conservative,3
+politics|6361_13|independent,3
+politics|4823_17|independent,2
+politics|4823_17|conservative,2
+politics|6278_12|independent,2
+politics|6278_12|conservative,2
+politics|2302_12|independent,2
+politics|2302_12|conservative,2
+politics|4994_19|conservative,4
+politics|4994_19|independent,4
+politics|6941_15|independent,1
+politics|6941_15|conservative,1
+politics|6572_16|independent,1
+politics|6572_16|conservative,1
+politics|6884_19|independent,2
+politics|6884_19|conservative,2
+politics|608_5|conservative,3
+politics|608_5|independent,3
+politics|4742_6|conservative,4
+politics|4742_6|independent,4
+politics|3414_9|conservative,3
+politics|3414_9|liberal,3
+politics|4568_10|liberal,1
+politics|4568_10|conservative,1
+politics|6963_11|conservative,5
+politics|6963_11|liberal,5
+politics|6632_10|conservative,1
+politics|6632_10|liberal,1
+politics|6640_12|conservative,1
+politics|6640_12|liberal,1
+politics|2872_10|conservative,2
+politics|2872_10|liberal,2
+politics|4341_21|conservative,3
+politics|4341_21|liberal,3
+politics|967_22|conservative,1
+politics|967_22|liberal,1
+politics|4208_12|conservative,2
+politics|4208_12|liberal,2
+politics|6473_8|liberal,1
+politics|6473_8|conservative,1
+politics|273_6|conservative,1
+politics|273_6|liberal,1
+politics|3605_20|conservative,5
+politics|3605_20|liberal,5
+politics|6632_14|conservative,1
+politics|6632_14|liberal,1
+politics|7280_8|conservative,4
+politics|7280_8|liberal,4
+politics|6632_6|liberal,5
+politics|6632_6|conservative,5
+politics|1196_22|liberal,1
+politics|1196_22|conservative,1
+politics|1019_18|conservative,4
+politics|1019_18|liberal,4
+politics|6307_17|liberal,4
+politics|6307_17|conservative,4
+politics|216_14|liberal,2
+politics|216_14|conservative,2
+politics|2850_23|conservative,3
+politics|2850_23|liberal,3
+politics|4208_8|liberal,2
+politics|4208_8|conservative,2
+politics|4637_10|conservative,2
+politics|4637_10|liberal,2
+politics|5170_13|liberal,4
+politics|5170_13|conservative,4
+politics|7008_6|liberal,4
+politics|7008_6|conservative,4
+politics|6762_10|conservative,1
+politics|6762_10|liberal,1
+politics|802_19|independent,4
+politics|802_19|liberal,4
+politics|5061_10|liberal,5
+politics|5061_10|independent,5
+politics|6600_22|independent,1
+politics|6600_22|liberal,1
+politics|3265_18|liberal,5
+politics|3265_18|independent,5
+politics|7614_11|independent,5
+politics|7614_11|liberal,5
+politics|6366_17|independent,5
+politics|6366_17|liberal,5
+politics|3569_15|independent,1
+politics|3569_15|liberal,1
+politics|3632_16|independent,2
+politics|3632_16|liberal,2
+politics|5553_23|independent,4
+politics|5553_23|liberal,4
+politics|637_5|independent,1
+politics|637_5|liberal,1
+politics|4479_16|liberal,3
+politics|4479_16|independent,3
+politics|7433_20|liberal,4
+politics|7433_20|independent,4
+politics|1010_14|independent,1
+politics|1010_14|liberal,1
+politics|559_8|independent,1
+politics|559_8|liberal,1
+politics|7433_10|independent,1
+politics|7433_10|liberal,1
+politics|620_9|liberal,1
+politics|620_9|independent,1
+politics|4267_9|liberal,2
+politics|4267_9|independent,2
+politics|3222_16|liberal,1
+politics|3222_16|independent,1
+politics|1115_7|independent,4
+politics|1115_7|liberal,4
+politics|5079_17|independent,5
+politics|5079_17|liberal,5
+politics|3076_5|liberal,1
+politics|3076_5|independent,1
+politics|559_5|independent,1
+politics|559_5|liberal,1
+politics|7275_23|independent,1
+politics|7275_23|liberal,1
+politics|1234_21|independent,2
+politics|1234_21|liberal,2
+politics|4109_14|independent,1
+politics|4109_14|liberal,1
+religion|2775_6|not_high,2
+religion|2775_6|high,2
+religion|5489_7|not_high,3
+religion|5489_7|high,3
+religion|5576_8|high,1
+religion|5576_8|not_high,1
+religion|1614_8|not_high,1
+religion|1614_8|high,1
+religion|7415_5|not_high,4
+religion|7415_5|high,4
+religion|6892_9|high,2
+religion|6892_9|not_high,2
+religion|7246_5|high,5
+religion|7246_5|not_high,5
+religion|6341_8|high,2
+religion|6341_8|not_high,2
+religion|2714_16|not_high,2
+religion|2714_16|high,2
+religion|4861_19|high,1
+religion|4861_19|not_high,1
+religion|2430_18|high,3
+religion|2430_18|not_high,3
+religion|7244_20|high,1
+religion|7244_20|not_high,1
+religion|2440_12|high,4
+religion|2440_12|not_high,4
+religion|487_16|not_high,4
+religion|487_16|high,4
+religion|7273_14|high,1
+religion|7273_14|not_high,1
+religion|5527_11|high,3
+religion|5527_11|not_high,3
+religion|5449_13|not_high,3
+religion|5449_13|high,3
+religion|7709_9|high,1
+religion|7709_9|not_high,1
+religion|2612_6|not_high,4
+religion|2612_6|high,4
+religion|6237_1|high,5
+religion|6237_1|not_high,5
+religion|4296_11|high,2
+religion|4296_11|not_high,2
+religion|7322_16|not_high,5
+religion|7322_16|high,5
+religion|147_11|high,1
+religion|147_11|not_high,1
+religion|6615_7|not_high,5
+religion|6615_7|high,5
+religion|6042_10|not_high,3
+religion|6042_10|high,3
+religion|6916_9|not_high,4
+religion|6916_9|high,4
+religion|2904_21|not_high,2
+religion|2904_21|high,2
+religion|6582_8|high,2
+religion|6582_8|not_high,2
+religion|7375_1|high,1
+religion|7375_1|not_high,1
+religion|7519_16|high,1
+religion|7519_16|not_high,1
+religion|6144_15|not_high,1
+religion|6144_15|high,1
+religion|7662_19|not_high,1
+religion|7662_19|high,1
+religion|6508_19|high,1
+religion|6508_19|not_high,1
+religion|4647_17|high,2
+religion|4647_17|not_high,2
+religion|6941_15|not_high,1
+religion|6941_15|high,1
+religion|6341_9|not_high,1
+religion|6341_9|high,1
+religion|846_9|not_high,3
+religion|846_9|high,3
+religion|6515_13|high,2
+religion|6515_13|not_high,2
+religion|4419_20|high,3
+religion|4419_20|not_high,3
+religion|7162_7|not_high,1
+religion|7162_7|high,1
+religion|4064_14|not_high,4
+religion|4064_14|high,4
+religion|3287_6|high,2
+religion|3287_6|not_high,2
+religion|438_5|not_high,1
+religion|438_5|high,1
+religion|7273_20|not_high,4
+religion|7273_20|high,4
+religion|7523_7|high,1
+religion|7523_7|not_high,1
+religion|588_7|not_high,2
+religion|588_7|high,2
+religion|2335_1|high,1
+religion|2335_1|not_high,1
+religion|757_12|high,3
+religion|757_12|not_high,3
+religion|1539_23|high,1
+religion|1539_23|not_high,1
+religion|6237_6|high,3
+religion|6237_6|not_high,3

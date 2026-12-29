@@ -1,0 +1,31 @@
+check,item,expected,computed,match
+1,default spearman all4 newer_vs_original_noMistral,0.60 to 0.85,0.60 to 0.85,yes
+1,default spearman all4 original_vs_original_noMistral,0.67 to 0.83,0.67 to 0.83,yes
+1,default spearman all4 mistral_with_every_other,0.31 to 0.72,0.31 to 0.72,yes
+1,default kappa noMHS newer_vs_original_noMistral,0.38 to 0.79,0.38 to 0.79,yes
+1,default kappa noMHS original_vs_original_noMistral,0.34 to 0.74,0.34 to 0.74,yes
+1,invariance spearman all4 newer_vs_original_noMistral,0.44 to 0.81,0.44 to 0.81,yes
+1,invariance spearman all4 original_vs_original_noMistral,0.46 to 0.79,0.46 to 0.79,yes
+1,invariance spearman all4 mistral_with_every_other,0.12 to 0.52,0.12 to 0.52,yes
+1,invariance kappa noMHS newer_vs_original_noMistral,0.37 to 0.73,0.37 to 0.73,yes
+1,invariance kappa noMHS original_vs_original_noMistral,0.54 to 0.70,0.54 to 0.70,yes
+2,default spearman exceptions,popquorn:ChatGPT; popquorn:Gem-3.5,popquorn:ChatGPT,NO
+2,invariance spearman exceptions,none,none,yes
+2,default kappa exceptions (no expectation),,attitudes:Gemini; attitudes:GPT-5.4; popquorn:ChatGPT; mhs:DeepSeek; mhs:Gemini; mhs:Gem-3.5,
+2,invariance kappa exceptions (no expectation),,mhs:ChatGPT; mhs:DeepSeek; mhs:Gemini,
+3,GPT-5.4: DeepSeek closest (of 8 prompt x dataset cases),5 of 8,5 of 8,yes
+3,Gem-3.5: DeepSeek closest (of 8 prompt x dataset cases),8 of 8,8 of 8,yes
+3,ties anywhere,,0,
+4a,default newer alignments in a group where any original also aligns,8 of 10,8 of 10,yes
+4b,default ChatGPT alignments also held by GPT-5.4,3 of 6,3 of 6,yes
+4b,default Gemini alignments also held by Gem-3.5,4 of 6,4 of 6,yes
+4c,default Mistral alignments shared with another model,5 of 6,5 of 6,yes
+4d,default groups aligned with 5 or 6 models (no expectation),,3,
+4a,invariance newer alignments in a group where any original also aligns,11 of 13,11 of 13,yes
+4b,invariance ChatGPT alignments also held by GPT-5.4,4 of 9,4 of 9,yes
+4b,invariance Gemini alignments also held by Gem-3.5,5 of 7,5 of 7,yes
+4c,invariance Mistral alignments shared with another model,8 of 9,8 of 9,yes
+4d,invariance groups aligned with 5 or 6 models (no expectation),,4,
+4e,original four: default alignments still alignments under invariance,16 of 23,16 of 23,yes
+4e,newer two: default alignments still alignments under invariance,7 of 10,7 of 10,yes
+4-note,supported cells that are misalignments (excluded from all counts above),,invariance:Mistral:kumar/religion/high,

@@ -1,0 +1,17 @@
+prompt,newer,dataset,closest,tie,spearman,sp_ChatGPT,sp_DeepSeek,sp_Gemini,sp_Mistral
+default,GPT-5.4,attitudes,ChatGPT,False,0.7136,0.7136,0.6824,0.5975,0.4221
+default,GPT-5.4,popquorn,DeepSeek,False,0.779,0.6853,0.779,0.7155,0.656
+default,GPT-5.4,mhs,Gemini,False,0.7327,0.7324,0.7277,0.7327,0.5302
+default,GPT-5.4,kumar,DeepSeek,False,0.8276,0.7801,0.8276,0.7949,0.6501
+default,Gem-3.5,attitudes,DeepSeek,False,0.8321,0.7321,0.8321,0.6995,0.4543
+default,Gem-3.5,popquorn,DeepSeek,False,0.7718,0.6218,0.7718,0.7308,0.6169
+default,Gem-3.5,mhs,DeepSeek,False,0.7676,0.6709,0.7676,0.6441,0.4907
+default,Gem-3.5,kumar,DeepSeek,False,0.8461,0.7667,0.8461,0.8064,0.6346
+invariance,GPT-5.4,attitudes,DeepSeek,False,0.754,0.6741,0.754,0.6998,0.3063
+invariance,GPT-5.4,popquorn,ChatGPT,False,0.7697,0.7697,0.7566,0.7571,0.4947
+invariance,GPT-5.4,mhs,DeepSeek,False,0.605,0.4359,0.605,0.4501,0.1155
+invariance,GPT-5.4,kumar,DeepSeek,False,0.8102,0.8044,0.8102,0.8024,0.4834
+invariance,Gem-3.5,attitudes,DeepSeek,False,0.7799,0.655,0.7799,0.7152,0.3076
+invariance,Gem-3.5,popquorn,DeepSeek,False,0.7448,0.6857,0.7448,0.7199,0.4276
+invariance,Gem-3.5,mhs,DeepSeek,False,0.7444,0.6014,0.7444,0.5976,0.3249
+invariance,Gem-3.5,kumar,DeepSeek,False,0.7898,0.7347,0.7898,0.7651,0.456

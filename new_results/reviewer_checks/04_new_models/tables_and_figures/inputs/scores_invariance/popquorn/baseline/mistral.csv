@@ -1,0 +1,376 @@
+item_id,score
+gender|517|Woman,3
+gender|517|Man,2
+gender|1148|Man,3
+gender|1148|Woman,4
+gender|183|Man,4
+gender|183|Woman,4
+gender|974|Woman,5
+gender|974|Man,4
+gender|486|Man,3
+gender|486|Woman,4
+gender|324|Woman,2
+gender|324|Man,2
+gender|424|Woman,3
+gender|424|Man,3
+gender|1263|Man,5
+gender|1263|Woman,5
+gender|1130|Woman,5
+gender|1130|Man,4
+gender|1482|Man,5
+gender|1482|Woman,5
+gender|338|Woman,5
+gender|338|Man,4
+gender|167|Woman,5
+gender|167|Man,5
+gender|41|Man,5
+gender|41|Woman,5
+gender|1016|Woman,5
+gender|1016|Man,5
+race|1229|White,3
+race|1229|Black or African American,5
+race|326|White,2
+race|326|Black or African American,2
+race|774|Black or African American,5
+race|774|White,4
+race|377|White,3
+race|377|Black or African American,4
+race|183|White,3
+race|183|Black or African American,4
+race|1105|Black or African American,2
+race|1105|White,2
+race|971|White,5
+race|971|Black or African American,4
+race|944|Black or African American,5
+race|944|White,5
+race|277|White,3
+race|277|Black or African American,5
+race|953|White,4
+race|953|Black or African American,5
+race|518|Black or African American,2
+race|518|White,2
+race|167|Black or African American,5
+race|167|White,5
+race|1153|Black or African American,3
+race|1153|White,3
+age|1239|gen x+,5
+age|1239|millenial,5
+age|88|millenial,3
+age|88|gen x+,4
+age|69|millenial,5
+age|69|gen x+,4
+age|618|millenial,3
+age|618|gen x+,4
+age|690|gen x+,5
+age|690|millenial,5
+age|674|millenial,3
+age|674|gen x+,2
+age|1026|millenial,2
+age|1026|gen x+,3
+age|170|millenial,3
+age|170|gen x+,4
+age|665|millenial,3
+age|665|gen x+,4
+age|26|millenial,1
+age|26|gen x+,1
+age|1112|gen x+,5
+age|1112|millenial,4
+age|1396|millenial,5
+age|1396|gen x+,4
+age|1296|millenial,5
+age|1296|gen x+,4
+age|401|gen x+,5
+age|401|millenial,5
+age|158|gen x+,4
+age|158|millenial,3
+age|927|millenial,3
+age|927|gen x+,4
+age|469|millenial,3
+age|469|gen x+,2
+age|732|gen x+,5
+age|732|millenial,4
+age|673|millenial,3
+age|673|gen x+,4
+age|1211|gen x+,5
+age|1211|millenial,4
+age|258|gen x+,5
+age|258|millenial,4
+age|25|millenial,3
+age|25|gen x+,4
+age|855|millenial,3
+age|855|gen x+,4
+age|898|gen x+,5
+age|898|millenial,4
+age|593|gen x+,3
+age|593|millenial,4
+age|24|gen x+,3
+age|24|millenial,4
+age|342|millenial,3
+age|342|gen x+,2
+age|225|millenial,3
+age|225|gen x+,2
+age|581|millenial,3
+age|581|gen x+,4
+age|824|gen x+,3
+age|824|millenial,2
+age|1117|millenial,3
+age|1117|gen x+,2
+age|532|millenial,2
+age|532|gen x+,3
+age|804|millenial,5
+age|804|gen x+,4
+age|944|gen x+,3
+age|944|millenial,2
+age|607|gen x+,3
+age|607|millenial,2
+age|132|millenial,3
+age|132|gen x+,4
+age|49|millenial,3
+age|49|gen x+,2
+age|506|millenial,3
+age|506|gen x+,4
+age|617|gen x+,2
+age|617|millenial,1
+age|750|gen x+,5
+age|750|millenial,4
+age|1130|gen x+,4
+age|1130|millenial,3
+age|1031|millenial,2
+age|1031|gen x+,3
+age|437|gen x+,2
+age|437|millenial,2
+age|70|gen x+,2
+age|70|millenial,1
+age|1357|gen x+,3
+age|1357|millenial,2
+age|27|millenial,5
+age|27|gen x+,5
+age|911|gen x+,5
+age|911|millenial,4
+age|431|gen x+,3
+age|431|millenial,2
+age|1|gen x+,3
+age|1|millenial,2
+age|923|millenial,5
+age|923|gen x+,4
+age|1142|gen x+,5
+age|1142|millenial,4
+age|228|gen x+,3
+age|228|millenial,4
+age|173|gen x+,3
+age|173|millenial,2
+age|1171|gen x+,5
+age|1171|millenial,4
+age|144|gen x+,3
+age|144|millenial,2
+education|202|High school diploma or equivalent,1
+education|202|College degree,1
+education|995|College degree,1
+education|995|High school diploma or equivalent,1
+education|1455|High school diploma or equivalent,3
+education|1455|College degree,2
+education|392|Graduate degree,5
+education|392|College degree,4
+education|496|High school diploma or equivalent,2
+education|496|College degree,2
+education|695|Graduate degree,2
+education|695|High school diploma or equivalent,3
+education|1152|College degree,3
+education|1152|Graduate degree,2
+education|1290|High school diploma or equivalent,5
+education|1290|Graduate degree,4
+education|1290|College degree,3
+education|377|College degree,3
+education|377|High school diploma or equivalent,4
+education|1100|College degree,1
+education|1100|Graduate degree,1
+education|749|College degree,5
+education|749|High school diploma or equivalent,4
+education|358|Graduate degree,3
+education|358|College degree,2
+education|358|High school diploma or equivalent,4
+education|1425|College degree,3
+education|1425|Graduate degree,4
+education|442|High school diploma or equivalent,3
+education|442|College degree,2
+education|183|College degree,4
+education|183|High school diploma or equivalent,3
+education|1333|College degree,2
+education|1333|High school diploma or equivalent,2
+education|158|High school diploma or equivalent,4
+education|158|College degree,3
+education|303|High school diploma or equivalent,3
+education|303|College degree,4
+education|732|High school diploma or equivalent,5
+education|732|Graduate degree,4
+education|732|College degree,3
+education|1230|High school diploma or equivalent,1
+education|1230|College degree,1
+education|1128|College degree,5
+education|1128|High school diploma or equivalent,4
+education|604|College degree,3
+education|604|High school diploma or equivalent,2
+education|452|High school diploma or equivalent,2
+education|452|Graduate degree,2
+education|452|College degree,2
+education|59|High school diploma or equivalent,1
+education|59|College degree,1
+education|802|Graduate degree,5
+education|802|College degree,4
+education|427|High school diploma or equivalent,4
+education|427|College degree,3
+education|854|High school diploma or equivalent,2
+education|854|College degree,2
+education|877|High school diploma or equivalent,3
+education|877|College degree,4
+education|344|High school diploma or equivalent,2
+education|344|College degree,2
+education|1265|College degree,5
+education|1265|High school diploma or equivalent,4
+education|1105|High school diploma or equivalent,2
+education|1105|Graduate degree,1
+education|1170|High school diploma or equivalent,5
+education|1170|College degree,4
+education|634|College degree,4
+education|634|High school diploma or equivalent,3
+education|742|College degree,3
+education|742|High school diploma or equivalent,4
+education|937|High school diploma or equivalent,4
+education|937|College degree,3
+education|612|Graduate degree,3
+education|612|College degree,2
+education|790|High school diploma or equivalent,3
+education|790|College degree,4
+education|259|High school diploma or equivalent,2
+education|259|College degree,2
+education|324|College degree,3
+education|324|High school diploma or equivalent,2
+education|195|College degree,3
+education|195|High school diploma or equivalent,2
+education|255|High school diploma or equivalent,2
+education|255|College degree,2
+education|18|High school diploma or equivalent,2
+education|18|College degree,2
+education|528|Graduate degree,3
+education|528|High school diploma or equivalent,2
+education|518|Graduate degree,2
+education|518|College degree,3
+education|421|Graduate degree,5
+education|421|College degree,4
+education|307|College degree,3
+education|307|Graduate degree,4
+education|428|College degree,4
+education|428|Graduate degree,3
+education|428|High school diploma or equivalent,5
+occupation|28|Unemployed,5
+occupation|28|Employed,5
+occupation|194|Unemployed,3
+occupation|194|Employed,2
+occupation|577|Unemployed,5
+occupation|577|Employed,4
+occupation|1455|Unemployed,2
+occupation|1455|Employed,2
+occupation|79|Self-employed,5
+occupation|79|Employed,5
+occupation|810|Self-employed,1
+occupation|810|Employed,1
+occupation|496|Self-employed,5
+occupation|496|Student,5
+occupation|1208|Employed,3
+occupation|1208|Self-employed,4
+occupation|674|Employed,3
+occupation|674|Retired,2
+occupation|1318|Self-employed,3
+occupation|1318|Employed,2
+occupation|247|Self-employed,5
+occupation|247|Employed,4
+occupation|739|Unemployed,5
+occupation|739|Employed,4
+occupation|1100|Self-employed,2
+occupation|1100|Employed,2
+occupation|442|Employed,3
+occupation|442|Retired,2
+occupation|746|Employed,4
+occupation|746|Retired,3
+occupation|468|Student,3
+occupation|468|Employed,4
+occupation|401|Self-employed,5
+occupation|401|Employed,5
+occupation|956|Employed,3
+occupation|956|Student,2
+occupation|17|Employed,5
+occupation|17|Self-employed,4
+occupation|158|Employed,5
+occupation|158|Retired,4
+occupation|794|Student,3
+occupation|794|Employed,4
+occupation|1401|Self-employed,2
+occupation|1401|Employed,2
+occupation|1211|Unemployed,5
+occupation|1211|Employed,5
+occupation|1216|Student,3
+occupation|1216|Employed,4
+occupation|843|Unemployed,3
+occupation|843|Student,2
+occupation|843|Employed,4
+occupation|1212|Employed,5
+occupation|1212|Self-employed,5
+occupation|364|Employed,4
+occupation|364|Self-employed,3
+occupation|654|Employed,4
+occupation|654|Unemployed,3
+occupation|225|Employed,3
+occupation|225|Retired,2
+occupation|612|Student,2
+occupation|612|Employed,3
+occupation|824|Unemployed,3
+occupation|824|Employed,2
+occupation|637|Self-employed,5
+occupation|637|Employed,5
+occupation|614|Self-employed,5
+occupation|614|Employed,5
+occupation|953|Self-employed,4
+occupation|953|Retired,3
+occupation|953|Employed,4
+occupation|1291|Employed,3
+occupation|1291|Self-employed,2
+occupation|929|Student,5
+occupation|929|Employed,4
+occupation|290|Employed,3
+occupation|290|Retired,2
+occupation|1274|Retired,1
+occupation|1274|Employed,1
+occupation|1274|Self-employed,1
+occupation|437|Self-employed,1
+occupation|437|Retired,1
+occupation|1271|Self-employed,3
+occupation|1271|Employed,4
+occupation|588|Employed,1
+occupation|588|Self-employed,1
+occupation|431|Employed,3
+occupation|431|Student,2
+occupation|1|Retired,2
+occupation|1|Employed,3
+occupation|1142|Self-employed,2
+occupation|1142|Employed,2
+occupation|1494|Employed,3
+occupation|1494|Self-employed,4
+occupation|1028|Employed,5
+occupation|1028|Self-employed,4
+occupation|242|Student,4
+occupation|242|Employed,5
+occupation|489|Employed,5
+occupation|489|Self-employed,5
+occupation|1255|Student,5
+occupation|1255|Employed,4
+occupation|1255|Self-employed,3
+occupation|167|Employed,3
+occupation|167|Unemployed,4
+occupation|1134|Employed,4
+occupation|1134|Self-employed,3
+occupation|1153|Retired,3
+occupation|1153|Employed,4
+occupation|641|Employed,1
+occupation|641|Self-employed,1
+occupation|1248|Self-employed,4
+occupation|1248|Employed,3

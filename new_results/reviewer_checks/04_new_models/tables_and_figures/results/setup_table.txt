@@ -1,0 +1,7 @@
+   Model                Model id      Provider API  Temperature  Max tokens (default prompt)  Max tokens (persona prompt) Texts per call (default / persona)                  Reasoning
+ ChatGPT             gpt-4o-mini openai_compatible          0.0                          256                          200                             10 / 1 none (non-reasoning model)
+DeepSeek           deepseek-chat openai_compatible          0.0                          256                          200                             10 / 1 none (non-reasoning model)
+  Gemini        gemini-2.5-flash            gemini          0.0                          512                          200                             10 / 1        thinking_budget = 0
+ Mistral         open-mistral-7b openai_compatible          0.0                          256                          200                             10 / 1 none (non-reasoning model)
+ GPT-5.4 gpt-5.4-mini-2026-03-17 openai_compatible          0.0                          256                          256                             10 / 1    reasoning_effort = none
+ Gem-3.5   gemini-3.5-flash-lite            gemini          0.0                          512                          512                             10 / 1   thinking_level = minimal

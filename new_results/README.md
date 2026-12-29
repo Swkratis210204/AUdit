@@ -49,7 +49,7 @@ The four datasets have the same layout.
 | folder | question |
 |---|---|
 | `min_threshold/` | does the result change if a group needs 5, 15 or 20 polarizers instead of 10? (`summary.md`; `polarizers.csv` and `groups.csv` list the polarizers and group labels used everywhere else) |
-| `reviewer_checks/` | do the supported alignments replicate in two random halves of the texts, and do they survive annotator noise? (`README.md`) |
+| `reviewer_checks/` | do the supported alignments replicate in two random halves of the texts, and do they survive annotator noise? (`README.md`; parts 01 to 03; part 04 holds the two newer models, see its README) |
 
 ## Conventions
 - A **polarizer** is a text x characteristic row (a text under one characteristic such as gender or age) that is polarized and attributed to that characteristic (AU).

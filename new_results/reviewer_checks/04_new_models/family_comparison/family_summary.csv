@@ -1,0 +1,5 @@
+prompt,family,alignments_old,alignments_new,in both,only old,only new
+invariance,ChatGPT vs GPT-5.4,9,5,4,5,1
+invariance,Gemini vs Gem-3.5,7,8,5,2,3
+default,ChatGPT vs GPT-5.4,6,4,3,3,1
+default,Gemini vs Gem-3.5,6,6,4,2,2

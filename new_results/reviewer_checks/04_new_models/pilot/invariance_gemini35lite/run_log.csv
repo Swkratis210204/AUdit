@@ -1,0 +1,2 @@
+time_utc,run,dataset,model,provider,model_id,temperature,max_tokens,prompt_version,item_word,batch_size,texts,batches,batches_resumed,model_calls,seconds,status
+2026-12-28T18:02:36+00:00,pilot_scd,popquorn,gemini35lite,gemini,gemini-3.5-flash-lite,0.0,512,scd_prompt,text,1,20,20,0,20,11.4,complete

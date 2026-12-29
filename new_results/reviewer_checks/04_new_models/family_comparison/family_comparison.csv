@@ -1,0 +1,36 @@
+prompt,family,dataset,characteristic,group,kappa_old,ci_old,kappa_new,ci_new,status,supported_old,supported_new,n_polarizers
+invariance,ChatGPT vs GPT-5.4,popquorn,occupation,Employed,0.2923,"[0.0763, 0.5286]",0.353,"[0.0884, 0.5814]",in both,True,True,52
+invariance,ChatGPT vs GPT-5.4,kumar,age,gen x+,0.3377,"[0.0619, 0.5891]",0.2881,"[0.0249, 0.5704]",in both,True,True,50
+invariance,ChatGPT vs GPT-5.4,kumar,age,gen z,0.3349,"[0.1290, 0.5235]",0.3833,"[0.0841, 0.6298]",in both,True,True,50
+invariance,ChatGPT vs GPT-5.4,kumar,politics,independent,0.3849,"[0.1348, 0.6166]",0.4455,"[0.1738, 0.6809]",in both,True,True,50
+invariance,ChatGPT vs GPT-5.4,kumar,politics,liberal,0.183,"[-0.0476, 0.4264]",0.4328,"[0.1938, 0.6850]",only new,False,True,50
+invariance,ChatGPT vs GPT-5.4,attitudes,race,white,0.3636,"[0.0820, 0.7200]",0.1695,"[0.0000, 0.4717]",only old,True,False,14
+invariance,ChatGPT vs GPT-5.4,popquorn,education,College degree,0.395,"[0.0926, 0.6641]",0.0253,"[-0.2446, 0.3284]",only old,True,False,44
+invariance,ChatGPT vs GPT-5.4,popquorn,gender,Woman,0.5714,"[0.0664, 1.0000]",0.2553,"[-0.2866, 0.7143]",only old,True,False,14
+invariance,ChatGPT vs GPT-5.4,kumar,race,Asian,0.32,"[0.0520, 0.5906]",0.24,"[-0.0381, 0.5168]",only old,True,False,50
+invariance,ChatGPT vs GPT-5.4,kumar,religion,not_high,0.4246,"[0.0947, 0.7033]",0.2056,"[-0.0321, 0.4456]",only old,True,False,50
+invariance,Gemini vs Gem-3.5,popquorn,occupation,Employed,0.4231,"[0.1843, 0.6302]",0.3525,"[0.0480, 0.6465]",in both,True,True,52
+invariance,Gemini vs Gem-3.5,kumar,age,gen z,0.353,"[0.0769, 0.5939]",0.4161,"[0.0929, 0.6917]",in both,True,True,50
+invariance,Gemini vs Gem-3.5,kumar,politics,independent,0.4782,"[0.1918, 0.7217]",0.5223,"[0.1794, 0.7800]",in both,True,True,50
+invariance,Gemini vs Gem-3.5,kumar,politics,liberal,0.4027,"[0.1663, 0.6476]",0.3446,"[0.0541, 0.6176]",in both,True,True,50
+invariance,Gemini vs Gem-3.5,kumar,race,White,0.2424,"[0.0278, 0.4309]",0.2462,"[0.0030, 0.4644]",in both,True,True,84
+invariance,Gemini vs Gem-3.5,attitudes,politics,left,0.5714,"[0.0000, 1.0000]",0.8235,"[0.4000, 1.0000]",only new,False,True,12
+invariance,Gemini vs Gem-3.5,mhs,age,millenial,0.0,"[0.0000, 0.0000]",0.106,"[0.0207, 0.2529]",only new,False,True,30
+invariance,Gemini vs Gem-3.5,kumar,religion,not_high,0.1684,"[-0.0870, 0.4341]",0.3662,"[0.0024, 0.6678]",only new,False,True,50
+invariance,Gemini vs Gem-3.5,popquorn,age,gen x+,0.2805,"[0.0148, 0.5293]",0.2171,"[-0.0333, 0.4845]",only old,True,False,55
+invariance,Gemini vs Gem-3.5,popquorn,education,College degree,0.3592,"[0.0689, 0.6227]",0.1791,"[-0.1144, 0.5433]",only old,True,False,44
+default,ChatGPT vs GPT-5.4,kumar,age,gen x+,0.3377,"[0.0751, 0.6105]",0.4144,"[0.1471, 0.6770]",in both,True,True,50
+default,ChatGPT vs GPT-5.4,kumar,politics,independent,0.28,"[0.0467, 0.5058]",0.4455,"[0.1657, 0.6886]",in both,True,True,50
+default,ChatGPT vs GPT-5.4,kumar,politics,liberal,0.2647,"[0.0464, 0.5128]",0.4643,"[0.2186, 0.7127]",in both,True,True,50
+default,ChatGPT vs GPT-5.4,kumar,race,Asian,0.04,"[-0.2334, 0.3275]",0.32,"[0.0650, 0.5750]",only new,False,True,50
+default,ChatGPT vs GPT-5.4,popquorn,age,millenial,0.189,"[0.0083, 0.3690]",0.025,"[-0.1930, 0.2715]",only old,True,False,55
+default,ChatGPT vs GPT-5.4,popquorn,occupation,Employed,0.2962,"[0.0482, 0.5310]",0.2529,"[-0.0270, 0.5387]",only old,True,False,52
+default,ChatGPT vs GPT-5.4,kumar,race,White,0.2014,"[0.0311, 0.3621]",0.1818,"[-0.0309, 0.3782]",only old,True,False,84
+default,Gemini vs Gem-3.5,popquorn,occupation,Employed,0.4832,"[0.2352, 0.7090]",0.3171,"[0.0293, 0.5897]",in both,True,True,52
+default,Gemini vs Gem-3.5,kumar,age,gen z,0.4425,"[0.2165, 0.6716]",0.4172,"[0.0741, 0.6981]",in both,True,True,50
+default,Gemini vs Gem-3.5,kumar,politics,independent,0.33,"[0.0869, 0.5594]",0.4845,"[0.1809, 0.7416]",in both,True,True,50
+default,Gemini vs Gem-3.5,kumar,politics,liberal,0.4328,"[0.1923, 0.6852]",0.375,"[0.1284, 0.6308]",in both,True,True,50
+default,Gemini vs Gem-3.5,attitudes,race,white,0.2632,"[0.0000, 0.5882]",0.3636,"[0.0820, 0.7200]",only new,False,True,14
+default,Gemini vs Gem-3.5,kumar,gender,Female,0.1297,"[-0.1454, 0.3823]",0.3377,"[0.0628, 0.5862]",only new,False,True,50
+default,Gemini vs Gem-3.5,kumar,age,gen x+,0.3377,"[0.0631, 0.5868]",0.1788,"[-0.0976, 0.4572]",only old,True,False,50
+default,Gemini vs Gem-3.5,kumar,race,Asian,0.32,"[0.0417, 0.5845]",0.16,"[-0.1074, 0.4296]",only old,True,False,50

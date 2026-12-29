@@ -1,0 +1,11 @@
+prompt,metric,dataset,model,mistral_value,lowest_value,lowest_model,mistral_is_lowest,tie
+default,spearman,popquorn,ChatGPT,0.6971,0.6218,Gem-3.5,False,False
+default,kappa,attitudes,Gemini,0.3608,0.3375,ChatGPT,False,False
+default,kappa,attitudes,GPT-5.4,0.4854,0.3953,Gem-3.5,False,False
+default,kappa,popquorn,ChatGPT,0.4643,0.3838,Gem-3.5,False,False
+default,kappa,mhs,DeepSeek,0.3844,-0.0259,GPT-5.4,False,False
+default,kappa,mhs,Gemini,0.3116,0.1252,Gem-3.5,False,False
+default,kappa,mhs,Gem-3.5,0.3002,0.1252,Gemini/GPT-5.4,False,True
+invariance,kappa,mhs,ChatGPT,-0.0129,-0.0161,DeepSeek,False,False
+invariance,kappa,mhs,DeepSeek,0.2657,-0.0161,ChatGPT,False,False
+invariance,kappa,mhs,Gemini,0.3478,-0.015,ChatGPT,False,False

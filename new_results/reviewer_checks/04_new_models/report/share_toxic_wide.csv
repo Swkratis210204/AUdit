@@ -1,0 +1,9 @@
+prompt,dataset,chatgpt,deepseek,gemini,gemini35lite,gpt54mini,mistral
+default,attitudes,0.756,0.805,0.829,0.659,0.805,0.854
+default,kumar,0.503,0.403,0.468,0.324,0.356,0.665
+default,mhs,0.926,0.979,0.968,0.905,0.968,0.968
+default,popquorn,0.461,0.357,0.396,0.169,0.227,0.617
+persona (invariance),attitudes,0.755,0.765,0.784,0.529,0.814,0.833
+persona (invariance),kumar,0.468,0.431,0.398,0.285,0.433,0.757
+persona (invariance),mhs,0.99,0.952,0.967,0.89,0.99,0.981
+persona (invariance),popquorn,0.421,0.408,0.411,0.173,0.291,0.717
