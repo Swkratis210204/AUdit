@@ -1,7 +1,7 @@
 """Alignment of the models with the toxic and the civil pole of polarized texts (section 7.6). The logic is in ``polaudit/poles.py``.
 
 Run from the repository root:  python paper/scripts/poles.py
-Output: new_results/poles/poles_alignment.csv, poles_groups.csv, poles_direction.csv, summary.md
+Output: results/poles/poles_alignment.csv, poles_groups.csv, poles_direction.csv, summary.md
 """
 import sys
 from pathlib import Path
@@ -17,7 +17,7 @@ from polaudit import compute_poles, find_root, load_results, save_poles
 
 if __name__ == "__main__":
     root = find_root()
-    given = pd.read_csv(root / "new_results" / "aposteriori_for_models.csv", dtype={"item_id": str})
-    tables = compute_poles(load_results(), root / "new_results", given, reps=10_000, seed=42, expected_attributions=EXPECTED_ATTRIBUTIONS)
+    given = pd.read_csv(root / "results" / "aposteriori_for_models.csv", dtype={"item_id": str})
+    tables = compute_poles(load_results(), root / "results", given, reps=10_000, seed=42, expected_attributions=EXPECTED_ATTRIBUTIONS)
     print(tables["checks"].to_string(index=False))
-    print(save_poles(tables, root / "new_results" / "poles"))
+    print(save_poles(tables, root / "results" / "poles"))

@@ -1,4 +1,4 @@
-# new_results: every saved result of the paper
+# results: every saved result of the paper
 
 Everything the analyses produced is saved here. The reproduction and the robustness checks read these files and never call a model again.
 The package (`polaudit/`) and the paper scripts (`paper/`) read from several of these paths (for example `<dataset>/baseline/<model>.csv`), so folder names are fixed.

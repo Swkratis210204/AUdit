@@ -1,10 +1,10 @@
 """Shared code of the reviewer checks (split-half replication, annotator noise). No API call, no environment variable is read.
 
 Everything is read from saved results:
-  new_results/min_threshold/polarizers.csv        the polarizers (text x characteristic) and each group's label, at the baseline minimum of 10
-  new_results/<dataset>/baseline/<model>.csv      the saved default-prompt ratings of the four models
-  new_results/aposteriori_for_models.csv          the rows that were given to the models (Kumar: the 342-row sample)
-  new_results/kappa/default/kappa_by_group.csv    the paper's default-prompt kappas (only used to check the reproduction)
+  results/min_threshold/polarizers.csv        the polarizers (text x characteristic) and each group's label, at the baseline minimum of 10
+  results/<dataset>/baseline/<model>.csv      the saved default-prompt ratings of the four models
+  results/aposteriori_for_models.csv          the rows that were given to the models (Kumar: the 342-row sample)
+  results/kappa/default/kappa_by_group.csv    the paper's default-prompt kappas (only used to check the reproduction)
 Kappa, the bootstrap (1,000 resamples of the polarizers of a characteristic, seed 42) and the 'supported' rule are those of polaudit/kappa_groups.py
 (its _kappa and _interval are imported, not copied).
 """
@@ -16,7 +16,7 @@ import numpy as np
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[2]
-RESULTS = ROOT / "new_results"
+RESULTS = ROOT / "results"
 sys.path.insert(0, str(ROOT / "polaudit" / "src"))
 from polaudit.datasets import SPECS                                                       # noqa: E402
 from polaudit.kappa_groups import MODELS, THRESHOLD, _interval, _kappa, _model_labels, _r   # noqa: E402

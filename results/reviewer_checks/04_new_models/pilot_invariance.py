@@ -1,5 +1,5 @@
 """Step 2 pilot of the invariance (persona) prompt: the first 20 POPQUORN (text, characteristic) rows, one call each, per new model.
-Run from the repository root:  py new_results/reviewer_checks/04_new_models/pilot_invariance.py"""
+Run from the repository root:  py results/reviewer_checks/04_new_models/pilot_invariance.py"""
 import json
 import sys
 from pathlib import Path

@@ -193,7 +193,7 @@ def _readme(pooled: pd.DataFrame, by_model: pd.DataFrame, wording: pd.DataFrame,
     return f"""# Prompt-wording ablation (6.2)
 
 **Question.** Does rewording the question change the ratings of the models? The baseline prompt and two rewordings of it (R1 and R2) were run on the same random
-sample of texts of every dataset; this folder compares the answers. The prompts are in `new_results/prompts.md`.
+sample of texts of every dataset; this folder compares the answers. The prompts are in `results/prompts.md`.
 
 ## Design
 
@@ -204,7 +204,7 @@ sample of texts of every dataset; this folder compares the answers. The prompts 
 | Prompts | `baseline` (run `baseline`), R1 (run `prompt_sensitivity`), R2 (run `prompt_sensitivity_2`); ten numbered texts per call |
 | Sample | a random sample per dataset with seed 42, the same texts for every model and prompt: {", ".join(f"{DATASET_LABEL.get(d, d)} {n}" for d, n in sizes.items())} texts (Attitudes has only 41) |
 | Models | ChatGPT `gpt-4o-mini`, DeepSeek `deepseek-chat`, Mistral `open-mistral-7b`, Gemini `gemini-2.5-flash`; all runs on 2026-10-27, the exact snapshot was not recorded |
-| Runs | `new_results/run_log.csv`; the replies are in `new_results/<dataset>/<run>/raw/` |
+| Runs | `results/run_log.csv`; the replies are in `results/<dataset>/<run>/raw/` |
 | Each run once | no repetition of the same prompt, so the differences between R1 and R2 are the closest measure of the normal variation between wordings |
 
 ## Measures

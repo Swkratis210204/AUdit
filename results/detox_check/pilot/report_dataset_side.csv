@@ -1,0 +1,6 @@
+characteristic,comments,group_labels,toxic_label_pct,comments_all_civil,comments_all_civil_pct
+age,3,9,22.2,1,33.3
+education,10,30,40.0,0,0.0
+english_first_language,8,16,37.5,2,25.0
+gender,5,10,50.0,0,0.0
+all characteristics,25,65,38.5,3,12.0

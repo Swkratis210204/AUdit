@@ -1,9 +1,9 @@
 """Part 2-3 of the labelling follow-up: label the missing polarizers (run 'missing') and a drift sample of 50 already-labelled polarizers per dataset (run 'drift')
 with ONE model, with the machinery of the original runs: polaudit.annotate, the baseline_prompt of paper/notebooks/Datasets.ipynb (copied below, unchanged),
 the default model settings of polaudit/models.py (temperature 0, max tokens 256, Gemini 512, no system prompt), 10 texts per call, the word of each dataset.
-Nothing existing is written: output goes to new_results/min_threshold/new_labels/<model>/ (every batch of the raw .jsonl file has its time_utc).
+Nothing existing is written: output goes to results/min_threshold/new_labels/<model>/ (every batch of the raw .jsonl file has its time_utc).
 
-Run from the repository root:  py new_results/min_threshold/labels_step2_run.py <model> [--dry]
+Run from the repository root:  py results/min_threshold/labels_step2_run.py <model> [--dry]
 """
 import sys, time
 from pathlib import Path

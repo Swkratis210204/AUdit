@@ -2,7 +2,7 @@
 
 Colour encodes the characteristic (not the rating): politics green, gender orange, all annotators gray.
 The civil / toxic cut (ratings 1-2 | 3-5) is a dashed line between 2 and 3.
-Writes new_results/au/au_example.pdf and the copy used by the paper, new_draft/ArrAposterioriLLM/images/au_example.pdf.
+Writes results/au/au_example.pdf and the copy used by the paper, new_draft/ArrAposterioriLLM/images/au_example.pdf.
 """
 from pathlib import Path
 
@@ -11,7 +11,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 ROOT = Path(__file__).resolve().parents[2]
-OUT = [ROOT / "new_results" / "au" / "au_example.pdf", ROOT / "new_draft" / "ArrAposterioriLLM" / "images" / "au_example.pdf"]
+OUT = [ROOT / "results" / "au" / "au_example.pdf", ROOT / "new_draft" / "ArrAposterioriLLM" / "images" / "au_example.pdf"]
 
 W, H = 543.63, 350.24                         # figure size in points (as before)
 POLITICS, GENDER, ALL = "#009E73", "#E69F00", "#4D4D4D"

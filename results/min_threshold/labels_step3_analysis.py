@@ -1,6 +1,6 @@
 """Parts 3-5 of the labelling follow-up. Reads the new labels (new_labels/<model>/...), the saved labels (read only), the polarizer sets of step 1.
 Writes only into complete_labels/: new_labels_timestamps.csv, drift_check.csv, merged_labels.csv, completeness.csv, kappa_complete.csv, changes_*.csv, tables, summary.md.
-Persona (prompt invariance) results are out of scope. Run from the repository root:  py new_results/min_threshold/labels_step3_analysis.py"""
+Persona (prompt invariance) results are out of scope. Run from the repository root:  py results/min_threshold/labels_step3_analysis.py"""
 import ast, json, sys
 from pathlib import Path
 import numpy as np
@@ -14,7 +14,7 @@ sys.path.insert(0, str(root / "polaudit" / "src"))
 from polaudit.datasets import SPECS
 from polaudit.kappa_groups import MODELS, THRESHOLD, _tables_of_block
 
-R = root / "new_results"
+R = root / "results"
 DATASETS = ["attitudes", "popquorn", "mhs", "kumar"]
 SETTINGS = [5, 10, 15, 20]
 NAMES = {"attitudes": "Attitudes", "popquorn": "POPQUORN", "mhs": "MHS", "kumar": "Kumar"}

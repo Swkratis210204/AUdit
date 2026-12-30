@@ -1,6 +1,6 @@
 """Exact permutation null for the attribution rates and the demographic / non-demographic gap (section 7.7). The logic is in ``polaudit/shuffling_robustness.py``.
 
-Run from the repository root:  python new_results/shuffling_robustness/shuffling_robustness.py
+Run from the repository root:  python results/shuffling_robustness/shuffling_robustness.py
 Output (next to this script): attribution_null_per_characteristic.csv, attribution_null_gap.csv, per_pair_chance_probability.csv, summary.md
 Every assignment of the raters of a text to its groups, once each, the observed assignment included (no random draws).
 """

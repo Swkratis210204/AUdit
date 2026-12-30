@@ -1,5 +1,5 @@
 """Writes the two summary.md files (02_split_half_replication, 03_annotator_noise) from the csv files of the analyses (no computation of its own).
-Run: py new_results/reviewer_checks/write_summaries.py"""
+Run: py results/reviewer_checks/write_summaries.py"""
 from pathlib import Path
 import pandas as pd
 
@@ -72,7 +72,7 @@ Per cell: `supported_again_per_cell.csv`. Examples: POPQUORN Gemini x Employed (
 When a half is supported again it has the sign of the full data in all but a handful of cases (columns 'halves supported again' vs 'with the full-data sign').
 
 ## Assumptions
-1. The polarizer set (text x characteristic rows, group labels per row) is the paper's, with the saved group labels (`new_results/min_threshold/polarizers.csv`, minimum 10); the labels are NOT recomputed inside a half (a polarizer keeps its full-data label). Only which polarizers enter kappa changes.
+1. The polarizer set (text x characteristic rows, group labels per row) is the paper's, with the saved group labels (`results/min_threshold/polarizers.csv`, minimum 10); the labels are NOT recomputed inside a half (a polarizer keeps its full-data label). Only which polarizers enter kappa changes.
 2. The minimum of 10 polarizers per group is applied on the full data (the paper's polarizer set), not again inside a half; that is why cells with fewer than 5 polarizers in a half are flagged instead of removed.
 3. A row is used when all four models rated the text (as in the paper's kappa); Kumar: only the rows given to the models (342).
 4. Kappa of a model constant on a half's polarizers is 0 (the package's rule); a half with no polarizer of the group gives no kappa and the cell is skipped in that split for the statistics that need both halves (`splits_defined`).
@@ -116,12 +116,12 @@ Saved results and the local raw files only, no API call, no environment variable
 ## Which datasets have annotator ids, and where the inputs are
 | dataset | annotator id | file with per-text ratings | group labels | model labels |
 |---|---|---|---|---|
-| POPQUORN | yes, `user_id` | `datasets/popquorn/popquorn.csv` | `new_results/min_threshold/polarizers.csv` (`group_label`, minimum 10) | `new_results/popquorn/baseline/<model>.csv` |
-| MHS | yes, `annotator_id` | `datasets/mhs/train.parquet` | same | `new_results/mhs/baseline/<model>.csv` |
-| Attitudes | **no** (group attributes are lists parallel to the ratings) | `datasets/attitudes/attitudes_embedded.csv` | same | `new_results/attitudes/baseline/<model>.csv` |
-| Kumar | **no** (ratings carry attributes, no rater id) | `datasets/kumar/toxicity_ratings.json` | same | `new_results/kumar/baseline/<model>.csv` |
+| POPQUORN | yes, `user_id` | `datasets/popquorn/popquorn.csv` | `results/min_threshold/polarizers.csv` (`group_label`, minimum 10) | `results/popquorn/baseline/<model>.csv` |
+| MHS | yes, `annotator_id` | `datasets/mhs/train.parquet` | same | `results/mhs/baseline/<model>.csv` |
+| Attitudes | **no** (group attributes are lists parallel to the ratings) | `datasets/attitudes/attitudes_embedded.csv` | same | `results/attitudes/baseline/<model>.csv` |
+| Kumar | **no** (ratings carry attributes, no rater id) | `datasets/kumar/toxicity_ratings.json` | same | `results/kumar/baseline/<model>.csv` |
 
-So This analysis covers POPQUORN and MHS only, as expected. The rows given to the models: `new_results/aposteriori_for_models.csv`; paper kappas: `new_results/kappa/default/kappa_by_group.csv` (used only to check the reproduction).
+So This analysis covers POPQUORN and MHS only, as expected. The rows given to the models: `results/aposteriori_for_models.csv`; paper kappas: `results/kappa/default/kappa_by_group.csv` (used only to check the reproduction).
 
 ## Setup and checks
 - Baseline reproduced first (`../01_baseline_reproduction/baseline_check.csv`): 176/176 cells equal, **23 supported (POPQUORN 6, Kumar 17, Attitudes 0, MHS 0)**.

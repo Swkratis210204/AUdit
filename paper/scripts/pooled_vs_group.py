@@ -5,7 +5,7 @@ preprocessing) next to the kappa against each group's position, on the attribute
 
 Everything is reused from ``polaudit.kappa_groups`` (attributed rows, model labels, per-characteristic arrays, the vectorised kappa, the
 resampling with seed 42 and 1,000 resamples, as in the kappa tables) and ``Unimodality.label_info`` (the label rule: majority, an exact tie decided by the mean).
-The group kappas are checked against ``new_results/kappa/default/kappa_by_group.csv``; any difference stops the script before anything is written.
+The group kappas are checked against ``results/kappa/default/kappa_by_group.csv``; any difference stops the script before anything is written.
 
 Run from the repository root:  python paper/scripts/pooled_vs_group.py
 Output: results/pooled_vs_group/pooled_vs_group.csv, summary.md
@@ -176,14 +176,14 @@ def summary(table: pd.DataFrame, ties: pd.DataFrame, cases: pd.DataFrame, rows_u
 def main():
     root = find_root()
     results = load_results()
-    given = pd.read_csv(root / "new_results" / "aposteriori_for_models.csv", dtype={"item_id": str})
-    table, ties = compute(results, root / "new_results", given)
-    bad = check_against_paper(table, root / "new_results" / "kappa" / "default" / "kappa_by_group.csv")
+    given = pd.read_csv(root / "results" / "aposteriori_for_models.csv", dtype={"item_id": str})
+    table, ties = compute(results, root / "results", given)
+    bad = check_against_paper(table, root / "results" / "kappa" / "default" / "kappa_by_group.csv")
     if len(bad):
         print("MISMATCH with the paper's tables; nothing written:")
         print(bad.to_string())
         sys.exit(1)
-    print(f"group rows identical to new_results/kappa/default/kappa_by_group.csv ({int((table['row_type'] == 'group').sum())} rows)")
+    print(f"group rows identical to results/kappa/default/kappa_by_group.csv ({int((table['row_type'] == 'group').sum())} rows)")
     cases = counts(table)
     rows_used = []
     for dataset in _ordered(results):
@@ -197,7 +197,7 @@ def main():
     columns = ["dataset", "characteristic", "model", "row_type", "group", "n_texts", "kappa", "se", "ci_low", "ci_high", "constant_flag", "share_pooled_equals_group"]
     table[columns].to_csv(out / "pooled_vs_group.csv", index=False, encoding="utf-8")
     text = summary(table, ties, cases, pd.DataFrame(rows_used))
-    text = text.replace("- Match with the paper: see the line below.", "- Match with the paper: all group rows (kappa, n, SE, interval, constant flag) are identical to `new_results/kappa/default/kappa_by_group.csv` (Tables 4, 16-18).")
+    text = text.replace("- Match with the paper: see the line below.", "- Match with the paper: all group rows (kappa, n, SE, interval, constant flag) are identical to `results/kappa/default/kappa_by_group.csv` (Tables 4, 16-18).")
     (out / "summary.md").write_text(text, encoding="utf-8")
     print(f"written to {out}")
 

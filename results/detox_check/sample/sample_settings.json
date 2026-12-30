@@ -1,0 +1,7 @@
+{
+  "seed": 0,
+  "k_polarizers_per_group": 50,
+  "method": "polaudit.sampling.minimal_cover per characteristic",
+  "source": "detox_check/table4_labels_per_polarizer_*.csv",
+  "text_cleaning": "NEWLINE_TOKEN and TAB_TOKEN -> space, backtick -> double quote, nothing truncated"
+}

@@ -1,0 +1,113 @@
+
+== table1a_dataset_statistics
+                              statistic      value
+          comments in the comments file  159686.00
+      comments with at least one rating  159686.00
+                   annotators who rated    4301.00
+                  ... with demographics    3591.00
+               ... without demographics     710.00
+                                ratings 1598289.00
+ratings by annotators with demographics 1346955.00
+               ratings per comment: min       8.00
+            ratings per comment: median      10.00
+               ratings per comment: max      21.00
+       comments with at least 4 ratings  159686.00
+  toxic ratings (toxicity_score < 0), %      14.52
+
+== table1b_rating_shares
+ rating  toxicity_score  share of ratings %  ratings
+      1               2                1.38    22029
+      2               1               34.88   557510
+      3               0               49.22   786695
+      4              -1               11.89   190069
+      5              -2                2.63    41986
+
+== table1c_groups
+        characteristic                                              group  annotators  ratings  toxic ratings %
+                gender                                             female        1263   457346            15.71
+                gender                                               male        2327   889251            13.99
+                gender (excluded: other/none/some/Under 18/missing value)           1      358              NaN
+                gender                 (excluded: no demographics at all)         710   251334              NaN
+                   age                                              18-30        1862   708182            14.12
+                   age                                              30-45        1247   468455            14.94
+                   age                                                45+         326   112844            16.54
+                   age (excluded: other/none/some/Under 18/missing value)         156    57474              NaN
+                   age                 (excluded: no demographics at all)         710   251334              NaN
+             education                                     college degree        1441   540213            14.94
+             education                                    graduate degree        1028   388464            14.49
+             education                                        high school        1026   381511            14.25
+             education (excluded: other/none/some/Under 18/missing value)          96    36767              NaN
+             education                 (excluded: no demographics at all)         710   251334              NaN
+english_first_language                                                 no        2925  1113162            14.44
+english_first_language                                                yes         666   233793            15.22
+english_first_language (excluded: other/none/some/Under 18/missing value)           0        0              NaN
+english_first_language                 (excluded: no demographics at all)         710   251334              NaN
+
+== table1d_comments_by_ns_sample
+     ns  sample  comments
+article blocked     32053
+article  random     32647
+   user blocked     46891
+   user  random     48095
+
+== table2_detection
+                       statistic    value
+comments with at least 4 ratings 159686.0
+             triggers (nDFU > 0)   6076.0
+             share of triggers %      3.8
+[13s detection done]
+[93s gender done]
+[188s age done]
+[290s education done]
+[374s english_first_language done]
+
+== table3a_attribution
+        characteristic  comments_in_analysis  ratings_in_analysis  triggers  testable_triggers  polarizers  share_pct groups_removed  testable_after_removal  polarizers_after_removal  share_after_removal_pct
+                gender                159686              1346597      6855               5653         350       6.19              -                    5653                       350                     6.19
+                   age                159686              1289481      6895               5648         538       9.53              -                    5648                       538                     9.53
+             education                159686              1310188      6912               6428         663      10.31              -                    6428                       663                    10.31
+english_first_language                159686              1346955      6855               3254         196       6.02              -                    3254                       196                     6.02
+
+== table3b_polarizers_per_group
+        characteristic           group  polarizers_before_removal  polarizers_after_removal  removed  meets_min_10
+                gender          female                        350                       350    False          True
+                gender            male                        350                       350    False          True
+                   age           18-30                        524                       524    False          True
+                   age           30-45                        509                       509    False          True
+                   age             45+                         92                        92    False          True
+             education  college degree                        584                       584    False          True
+             education graduate degree                        483                       483    False          True
+             education     high school                        425                       425    False          True
+english_first_language              no                        196                       196    False          True
+english_first_language             yes                        196                       196    False          True
+
+== table3c_removal_rounds
+        characteristic  round group_removed_before_round  polarizers                                                           per_group
+                gender      0                       None         350                                        {'female': 350, 'male': 350}
+                   age      0                       None         538                             {'18-30': 524, '30-45': 509, '45+': 92}
+             education      0                       None         663 {'college degree': 584, 'graduate degree': 483, 'high school': 425}
+english_first_language      0                       None         196                                             {'no': 196, 'yes': 196}
+
+== table4a_label_difference
+        characteristic  polarizers  groups_hold_different_labels  share_different_pct  polarizers_with_a_mean_decided_label
+                gender         350                           271                77.43                                    53
+                   age         538                           289                53.72                                   117
+             education         663                           334                50.38                                   122
+english_first_language         196                           134                68.37                                    39
+
+== table4b_labels_per_group
+        characteristic         characteristic           group  AU texts  toxic  civil
+                gender                 gender          female       350    195    155
+                gender                 gender            male       350     76    274
+                   age                    age           18-30       524    156    368
+                   age                    age           30-45       509    173    336
+                   age                    age             45+        92     45     47
+             education              education  college degree       584    189    395
+             education              education graduate degree       483    173    310
+             education              education     high school       425    148    277
+english_first_language english_first_language              no       196     38    158
+english_first_language english_first_language             yes       196     96    100
+total 374s
+
+== permutation test: SKIPPED, the code raised IndexError('index -1 is out of bounds for axis 0 with size 0')
+total 378s

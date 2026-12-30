@@ -14,7 +14,7 @@ import pandas as pd
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[3]
-RESULTS = ROOT / "new_results"
+RESULTS = ROOT / "results"
 NEW_LABELS = RESULTS / "reviewer_checks" / "04_new_models" / "labels"
 sys.path.insert(0, str(ROOT / "polaudit" / "src"))
 sys.path.insert(0, str(ROOT))

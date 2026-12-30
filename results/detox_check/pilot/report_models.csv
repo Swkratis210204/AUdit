@@ -1,0 +1,5 @@
+model,comments_scored,toxic_pct,score_1,score_2,score_3,score_4,score_5,unreadable_replies,retries,api_errors,calls
+chatgpt,25,60.0,2,8,4,8,3,0,0,0,3
+deepseek,25,76.0,3,3,6,8,5,0,0,0,3
+gemini,25,52.0,5,7,4,4,5,0,0,0,3
+mistral,25,72.0,0,7,2,4,12,0,0,2,5

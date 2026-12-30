@@ -1,0 +1,5 @@
+model,cells,mean_change,up,down,unchanged,supported_changes,supported_up,supported_down
+chatgpt,10,-0.0266,5,5,0,0,0,0
+deepseek,10,-0.0083,2,5,3,2,1,1
+gemini,10,0.0083,3,5,2,1,1,0
+all models,30,-0.0088,10,15,5,3,2,1

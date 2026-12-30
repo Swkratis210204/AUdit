@@ -1,0 +1,6 @@
+model,characteristic,group,n_texts,kappa_default,kappa_invariance,change,ci_low,ci_high,se,supported_change,bootstrap_resamples,bootstrap_seed
+mistral,gender,male,50,0.1722,0.0854,-0.0868,-0.1855,-0.0197,0.0419,True,1000,42
+deepseek,age,45+,50,0.0725,0.2411,0.1686,0.0381,0.3451,0.0801,True,1000,42
+gemini,age,30-45,50,0.04,0.3151,0.2751,0.0767,0.4865,0.1018,True,1000,42
+mistral,age,18-30,51,0.0653,-0.0453,-0.1106,-0.2549,-0.0143,0.0621,True,1000,42
+deepseek,education,graduate degree,50,0.04,-0.12,-0.16,-0.3131,-0.0362,0.0711,True,1000,42

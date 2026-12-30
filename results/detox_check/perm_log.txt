@@ -1,0 +1,10 @@
+[gender: 5653 testable, 350 observed, 2s permutation]
+[age: 5648 testable, 538 observed, 2s permutation]
+[education: 6428 testable, 663 observed, 3s permutation]
+[english_first_language: 3254 testable, 196 observed, 2s permutation]
+        characteristic  n_groups  testable  observed_attributed  observed_pct  chance_mean_pct  chance_ci_low_pct  chance_ci_high_pct  excess_pct  ratio        p  max_assignments_log10  brute_force_cases_checked  seconds_permutation_only
+                gender         2      5653                  350          6.19             5.39               4.86                5.94        0.80  1.148 0.002370                    4.4                         30                       1.9
+                   age         3      5648                  538          9.53             9.40               8.69               10.11        0.12  1.013 0.374494                    6.1                         30                       2.2
+             education         3      6428                  663         10.31             9.89               9.21               10.58        0.42  1.043 0.119849                    7.2                         30                       3.0
+english_first_language         2      3254                  196          6.02             5.21               4.52                5.93        0.81  1.156 0.014419                    2.8                         30                       1.8
+finished: True

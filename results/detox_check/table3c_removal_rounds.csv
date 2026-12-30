@@ -1,0 +1,5 @@
+characteristic,round,group_removed_before_round,polarizers,per_group
+gender,0,,350,"{'female': 350, 'male': 350}"
+age,0,,538,"{'18-30': 524, '30-45': 509, '45+': 92}"
+education,0,,663,"{'college degree': 584, 'graduate degree': 483, 'high school': 425}"
+english_first_language,0,,196,"{'no': 196, 'yes': 196}"

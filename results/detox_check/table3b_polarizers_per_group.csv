@@ -1,0 +1,11 @@
+characteristic,group,polarizers_before_removal,polarizers_after_removal,removed,meets_min_10
+gender,female,350,350,False,True
+gender,male,350,350,False,True
+age,18-30,524,524,False,True
+age,30-45,509,509,False,True
+age,45+,92,92,False,True
+education,college degree,584,584,False,True
+education,graduate degree,483,483,False,True
+education,high school,425,425,False,True
+english_first_language,no,196,196,False,True
+english_first_language,yes,196,196,False,True

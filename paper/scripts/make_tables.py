@@ -1,8 +1,8 @@
-"""Write the tabular bodies of the paper's kappa tables from new_results/kappa (no numbers typed by hand).
+"""Write the tabular bodies of the paper's kappa tables from results/kappa (no numbers typed by hand).
 
 Run from anywhere:  python paper/scripts/make_tables.py [output folder]
 Default output: new_draft/ArrAposterioriLLM/tables (kappa_default_<dataset>.tex, kappa_pit_<dataset>.tex, delta_kumar.tex).
-Rerun it whenever new_results/kappa changes; the paper reads the files with \\input.
+Rerun it whenever results/kappa changes; the paper reads the files with \\input.
 """
 import sys
 from pathlib import Path
@@ -91,7 +91,7 @@ def tabular(d, dataset, chars, toxic=None):
 
 
 def kappa_tables(prompt):
-    d = pd.read_csv(ROOT / "new_results" / "kappa" / prompt / "kappa_by_group.csv")
+    d = pd.read_csv(ROOT / "results" / "kappa" / prompt / "kappa_by_group.csv")
     out = {}
     for dataset, splits in SPLIT.items():
         part = d[d.dataset == dataset]
@@ -104,7 +104,7 @@ def kappa_tables(prompt):
 
 
 def delta_kumar():
-    c = pd.read_csv(ROOT / "new_results" / "kappa" / "scd" / "kappa_prompt_change.csv").query("dataset == 'kumar'")
+    c = pd.read_csv(ROOT / "results" / "kappa" / "scd" / "kappa_prompt_change.csv").query("dataset == 'kumar'")
     order = [("gender", "Gender (D)"), ("race", "Race (D)"), ("age", "Age (D)"), ("politics", "Politics (N)"), ("religion", "Religion (N)")]
     lines = [r"\begin{tabular}{@{}l*{4}{rrr}@{}}", r"\toprule",
              r"& \multicolumn{3}{c}{GPT} & \multicolumn{3}{c}{DS} & \multicolumn{3}{c}{Gem} & \multicolumn{3}{c}{Mis} \\",
@@ -130,7 +130,7 @@ def delta_kumar():
 
 def kappa_default_pivot():
     """One tabular: a row per (dataset, characteristic, group), a column per model, default prompt. Colors only when the cell is supported."""
-    d = pd.read_csv(ROOT / "new_results" / "kappa" / "default" / "kappa_by_group.csv")
+    d = pd.read_csv(ROOT / "results" / "kappa" / "default" / "kappa_by_group.csv")
     names = {"attitudes": "Attitudes", "popquorn": "POPQUORN", "mhs": "MHS", "kumar": "Kumar"}
     lines = [r"\begin{tabular}{@{}lllrcccc@{}}", r"\toprule",
              r"Dataset & Characteristic & Group & $n$ & " + " & ".join(short for _, short in MODELS) + r" \\", r"\midrule"]
@@ -163,7 +163,7 @@ def kappa_default_pivot():
 
 def kappa_ranges(dataset="popquorn", characteristic="occupation", prompt="default"):
     """kappa [ci_low, ci_high] per group and model from kappa_intervals_for_paper.csv; $^\\ast$ marks a supported cell (strict 95% rule), no colors."""
-    d = pd.read_csv(ROOT / "new_results" / "kappa" / "kappa_intervals_for_paper.csv")
+    d = pd.read_csv(ROOT / "results" / "kappa" / "kappa_intervals_for_paper.csv")
     d = d[(d.dataset == dataset) & (d.characteristic == characteristic) & (d.prompt == prompt)]
     lines = [r"\begin{tabular}{@{}lrcccc@{}}", r"\toprule",
              r"Group & $n$ & " + " & ".join(short for _, short in MODELS) + r" \\", r"\midrule"]
@@ -179,7 +179,7 @@ def kappa_ranges(dataset="popquorn", characteristic="occupation", prompt="defaul
 
 def kappa_ranges_colored(prompt="default"):
     """One row per colored cell of the main tables (supported, or displayed |kappa| >= 0.4, not 0), POPQUORN occupation excluded (it has its own table)."""
-    d = pd.read_csv(ROOT / "new_results" / "kappa" / "kappa_intervals_for_paper.csv")
+    d = pd.read_csv(ROOT / "results" / "kappa" / "kappa_intervals_for_paper.csv")
     d = d[d.prompt == prompt]
     d = d[~((d.dataset == "popquorn") & (d.characteristic == "occupation"))]
     shown = d.kappa.round(2)
@@ -205,7 +205,7 @@ def kappa_ranges_colored(prompt="default"):
 
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
-    NOTE = "% generated from new_results/kappa by paper/scripts/make_tables.py; do not edit by hand\n"
+    NOTE = "% generated from results/kappa by paper/scripts/make_tables.py; do not edit by hand\n"
     for prompt, tag in (("default", "default"), ("scd", "pit")):
         t = kappa_tables(prompt)
         for dataset in SPLIT:

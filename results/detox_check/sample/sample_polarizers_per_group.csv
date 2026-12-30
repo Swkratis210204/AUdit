@@ -1,0 +1,11 @@
+characteristic,group,polarizers_in_sample,polarizers_available
+gender,female,50,350
+gender,male,50,350
+age,18-30,51,524
+age,30-45,50,509
+age,45+,50,92
+education,college degree,50,584
+education,graduate degree,50,483
+education,high school,50,425
+english_first_language,no,50,196
+english_first_language,yes,50,196

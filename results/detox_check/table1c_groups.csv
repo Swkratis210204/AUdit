@@ -1,0 +1,19 @@
+characteristic,group,annotators,ratings,toxic ratings %
+gender,female,1263,457346,15.71
+gender,male,2327,889251,13.99
+gender,(excluded: value not in the groups),1,358,
+gender,(excluded: no demographics at all),710,251334,
+age,18-30,1862,708182,14.12
+age,30-45,1247,468455,14.94
+age,45+,326,112844,16.54
+age,(excluded: value not in the groups),156,57474,
+age,(excluded: no demographics at all),710,251334,
+education,college degree,1441,540213,14.94
+education,graduate degree,1028,388464,14.49
+education,high school,1026,381511,14.25
+education,(excluded: value not in the groups),96,36767,
+education,(excluded: no demographics at all),710,251334,
+english_first_language,no,2925,1113162,14.44
+english_first_language,yes,666,233793,15.22
+english_first_language,(excluded: value not in the groups),0,0,
+english_first_language,(excluded: no demographics at all),710,251334,

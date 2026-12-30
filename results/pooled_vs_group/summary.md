@@ -246,4 +246,4 @@ Per characteristic:
 - Cases where the pooled label is the same for every attributed text of the characteristic (pooled kappa is then 0 by construction): mhs/age, mhs/ideology.
 - Datasets where most pooled labels are decided by the mean (exact tie between toxic and civil ratings): mhs (91 of 95 texts). There the pooled label is mostly a mean-threshold decision.
 - Share of texts where the pooled label equals the group position: column `share_pooled_equals_group` of the csv.
-- Match with the paper: all group rows (kappa, n, SE, interval, constant flag) are identical to `new_results/kappa/default/kappa_by_group.csv` (Tables 4, 16-18).
+- Match with the paper: all group rows (kappa, n, SE, interval, constant flag) are identical to `results/kappa/default/kappa_by_group.csv` (Tables 4, 16-18).

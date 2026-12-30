@@ -1,0 +1,5 @@
+model,status
+chatgpt,complete
+deepseek,complete
+gemini,complete
+mistral,"stopped: 1,100-call cap reached"

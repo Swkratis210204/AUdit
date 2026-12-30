@@ -171,7 +171,7 @@ def persona_long(table: pd.DataFrame) -> pd.DataFrame:
 def collect_persona_runs(out_dir: Path, run: str = "scd") -> pd.DataFrame:
     """All saved answers of a run in the long form: one row per dataset, model, text, dimension and group."""
     tables = [pd.read_csv(f, dtype={"item_id": str}) for f in sorted(Path(out_dir).glob(f"*/{run}/*.csv"))]
-    tables = [t for t in tables if "personas" in t.columns]               # other results can sit in a folder of the same name (new_results/kappa/scd holds kappa tables)
+    tables = [t for t in tables if "personas" in t.columns]               # other results can sit in a folder of the same name (results/kappa/scd holds kappa tables)
     if not tables:
         return pd.DataFrame(columns=LONG_COLUMNS)
     return persona_long(pd.concat(tables, ignore_index=True))

@@ -1,7 +1,7 @@
 # Dataset notes
 
 Facts about the four datasets for a reader, to sit next to the figures and tables in this folder. They describe all the texts after the preprocessing
-(the cleaned ratings), with no AU and no DFU statistics. The file a number comes from is given in brackets (`eda/` is `new_results/<dataset>/eda/`).
+(the cleaned ratings), with no AU and no DFU statistics. The file a number comes from is given in brackets (`eda/` is `results/<dataset>/eda/`).
 
 ## At a glance
 

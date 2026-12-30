@@ -1,5 +1,5 @@
 """Step 1 of the reviewer checks: reproduce the paper's baseline (23 supported default alignments). Stops with an error when it does not match.
-Run from the repository root:  py new_results/reviewer_checks/01_baseline_reproduction/reproduce_baseline.py"""
+Run from the repository root:  py results/reviewer_checks/01_baseline_reproduction/reproduce_baseline.py"""
 import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))

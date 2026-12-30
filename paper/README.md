@@ -1,7 +1,7 @@
 # paper: reproducing the tables and figures of the paper
 
 This folder is **not** part of the `polaudit` package. It holds the code that rebuilds the tables and figures of
-*Polarization Auditing Framework for LLMs: a Toxicity Detection Study* (current version of the manuscript) from the results saved in `new_results/`.
+*Polarization Auditing Framework for LLMs: a Toxicity Detection Study* (current version of the manuscript) from the results saved in `results/`.
 It imports the package, so install that first (`pip install -e polaudit`).
 
 | file | what it builds |

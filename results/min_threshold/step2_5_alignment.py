@@ -1,7 +1,7 @@
 """Steps 2-5: label coverage, kappa per model and group, comparison with minimum 10, n and width of the ranges. No API call.
 
-Run from the repository root after step1_polarizers.py:  py new_results/min_threshold/step2_5_alignment.py
-Only saved labels are read (new_results/<dataset>/baseline/<model>.csv and .../scd/). A polarizer without saved labels is left out (the result is then partial).
+Run from the repository root after step1_polarizers.py:  py results/min_threshold/step2_5_alignment.py
+Only saved labels are read (results/<dataset>/baseline/<model>.csv and .../scd/). A polarizer without saved labels is left out (the result is then partial).
 Kappa, bootstrap (1,000 resamples of the usable polarizers of a characteristic, seed 42), group labels and the 'supported' rule are those of
 polaudit/kappa_groups.py (its functions are imported, not copied).
 """
@@ -18,7 +18,7 @@ from polaudit.datasets import SPECS
 from polaudit.kappa_groups import MODELS, THRESHOLD, _model_labels, _tables_of_block
 from polaudit.persona_annotation import collect_persona_runs
 
-RESULTS = root / "new_results"
+RESULTS = root / "results"
 SETTINGS = [5, 10, 15, 20]
 DATASETS = ["attitudes", "popquorn", "mhs", "kumar"]
 REPS, SEED = 1_000, 42

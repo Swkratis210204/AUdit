@@ -1,7 +1,7 @@
 """Step 3: label the paper's polarizer texts with a new model, default prompt and then the invariance (persona) prompt, all four datasets.
 Run from the repository root, one process per model (they can run side by side):
-    py new_results/reviewer_checks/04_new_models/run_full.py gpt54mini
-    py new_results/reviewer_checks/04_new_models/run_full.py gemini35lite
+    py results/reviewer_checks/04_new_models/run_full.py gpt54mini
+    py results/reviewer_checks/04_new_models/run_full.py gemini35lite
     add --dry to check everything without any API call.
 Output (nothing existing is touched): labels/<dataset>/baseline/<model>.csv (+ raw/) for the default prompt, labels/<dataset>/scd/<model>.csv (+ raw/) for the persona prompt,
 labels/<model>_calls.jsonl (one line per API call: finish reason, tokens, errors, reply; no key), labels/run_log.csv, labels/settings.json.

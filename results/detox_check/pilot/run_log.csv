@@ -1,0 +1,5 @@
+time_utc,run,dataset,model,provider,model_id,temperature,max_tokens,prompt_version,item_word,batch_size,texts,batches,batches_resumed,model_calls,seconds,status
+2026-12-29T17:52:20+00:00,baseline,detox,chatgpt,openai_compatible,gpt-4o-mini,0.0,256,baseline_prompt,comment,10,25,3,0,3,8.1,complete
+2026-12-29T17:52:21+00:00,baseline,detox,deepseek,openai_compatible,deepseek-chat,0.0,256,baseline_prompt,comment,10,25,3,0,3,1.9,complete
+2026-12-29T17:52:24+00:00,baseline,detox,gemini,gemini,gemini-2.5-flash,0.0,512,baseline_prompt,comment,10,25,3,0,3,1.8,complete
+2026-12-29T17:52:59+00:00,baseline,detox,mistral,openai_compatible,open-mistral-7b,0.0,256,baseline_prompt,comment,10,25,3,0,3,34.9,complete

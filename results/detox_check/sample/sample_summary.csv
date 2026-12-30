@@ -1,0 +1,6 @@
+characteristic,polarizers_available,sample_size,seed,k
+gender,350.0,50,0,50
+age,538.0,51,0,50
+education,663.0,50,0,50
+english_first_language,196.0,50,0,50
+all (distinct comments),,195,0,50

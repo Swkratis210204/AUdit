@@ -1,0 +1,11 @@
+characteristic,group,n_texts
+gender,female,50
+gender,male,50
+age,18-30,51
+age,30-45,50
+age,45+,50
+education,college degree,50
+education,graduate degree,50
+education,high school,50
+english_first_language,no,50
+english_first_language,yes,50

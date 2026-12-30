@@ -7,7 +7,7 @@ mention it, and whether the decision is open. Add to this file whenever somethin
 
 **1. MHS: the prefilter removes most of the data (decided: report).**
 MHS comments need at least 4 ratings to be able to be AU (2 + 2), so the prefilter drops the rest: 39,565 comments become 5,990 (85% lost) and
-135,556 ratings become 64,323 (47.5% kept). Most MHS comments have only 1-3 ratings. Source: `new_results/mhs/eda/preprocessing.csv`.
+135,556 ratings become 64,323 (47.5% kept). Most MHS comments have only 1-3 ratings. Source: `results/mhs/eda/preprocessing.csv`.
 Where: dataset description / limitations.
 
 **2. MHS: 70 "anchor" comments carry 64% of the ratings (OPEN: how to report).**
@@ -15,7 +15,7 @@ Comments 20001-20070 are each rated by about 800 different annotators (the large
 every other comment has 2-6 ratings in the cleaned data. They are 41,442 of the 64,323 clean ratings (64.4%). None of them is AU (AU texts have 4-5 ratings), so the AU results
 do not change, but every rating-level number for "all texts" is dominated by them: share of toxic ratings 42.4% with them, 27.1% without; group
 rates move the same way (female 42.7 -> 27.6, male 41.9 -> 26.5). Flagged automatically in `overview` ("texts with > 3x the median ratings").
-Decision still open: report both numbers, or leave the anchors out of the "all texts" column. Source: `new_results/mhs/eda/overview.csv`.
+Decision still open: report both numbers, or leave the anchors out of the "all texts" column. Source: `results/mhs/eda/overview.csv`.
 
 **3. Ratings removed for an excluded group value.**
 Groups with too few raters were excluded before the AU analysis, and a rating with an excluded value in any dimension is dropped. Share of the raw
@@ -34,7 +34,7 @@ and the rule 1-2 civil, 3-5 toxic, so MHS human ratings and model scores are not
 **6. Kumar: the models saw a sample, not the AU set.**
 Kumar has 5,209 AU texts (6,090 text-dimension rows); the models annotated 65 rows, the smallest sample in which every group of every dimension
 appears at least 10 times (not proportional on purpose). The EDA describes the full AU set; every model analysis concerns the 65. Source:
-`new_results/kumar/kumar_au_sample.csv`. Where: Kumar section, limitations. A larger sample was considered and parked (it would break the
+`results/kumar/kumar_au_sample.csv`. Where: Kumar section, limitations. A larger sample was considered and parked (it would break the
 protocol shared by the four datasets); possible as a supplementary robustness check.
 
 **7. Attitudes: texts and rows.**
@@ -50,14 +50,14 @@ cannot differ; the human-versus-SCD comparison is informative on the disagreeing
 
 **9. Four of five planned models were run; Llama was not.**
 ChatGPT (gpt-4o-mini), DeepSeek (deepseek-chat), Mistral (open-mistral-7b) and Gemini (gemini-2.5-flash) were run on everything. Llama (llama3:8b) was
-set aside: it runs locally on a 4 GB GPU (partly on the CPU) and is too slow. Exact model ids and settings: `new_results/run_log.csv`. Hosted models
+set aside: it runs locally on a 4 GB GPU (partly on the CPU) and is too slow. Exact model ids and settings: `results/run_log.csv`. Hosted models
 can change behind the same name, and temperature 0 does not guarantee identical answers on another day; runs were done on 2026-10-27.
 
 **10. Prompt development.**
 The baseline prompt states the rule "1 or 2 is civil, 3, 4 or 5 is toxic". An earlier round without the rule (84 of 1,420 model labels contradicted the
 score) was discarded; the label is now always derived from the score. The prompts were settled on the same texts that are analysed (there is no held-out
 set, for any of the four datasets); the prompt-sensitivity result (below) is the evidence that the exact wording matters little.
-Exact wordings of all four prompts (baseline, two rewordings, SCD): `new_results/prompts.md`.
+Exact wordings of all four prompts (baseline, two rewordings, SCD): `results/prompts.md`.
 
 **11. Prompt sensitivity (6.2): what it does and does not show.**
 Sample of 50 random texts per dataset (41 for attitudes), two paraphrases of the baseline, one run each. Against the baseline: same label for 91-92% of
@@ -86,7 +86,7 @@ dataset's own string, so joins are exact but pooled tables across datasets need 
 
 ## Annotators and group definitions (added 2026-10-28)
 
-Source for this whole section: `new_results/<dataset>/eda/annotators.csv`, `groups_annotators.csv`, `group_mapping.csv` and `new_results/eda_overview_all.csv`.
+Source for this whole section: `results/<dataset>/eda/annotators.csv`, `groups_annotators.csv`, `group_mapping.csv` and `results/eda_overview_all.csv`.
 
 **16. Only popquorn and MHS have an annotator id.**
 Attitudes and Kumar have none (the raters are known only by the attributes attached to each rating), so annotator counts and ratings per annotator are
@@ -156,16 +156,16 @@ A text needs four ratings to be AU (two groups of at least two). After the clean
 share of texts below four ratings is: popquorn 2 of 1,500 (0.1%), attitudes 41 of 625 (6.6%), MHS 919 of 5,990 (15.3%), Kumar 20,660 of 107,620
 (19.2%). Ratings per text after the cleaning (min / median / max): popquorn 3 / 8 / 10, attitudes 2 / 6 / 11, MHS 2 / 4 / 777 (the 70 anchor comments, see
 entry 2), Kumar 1 / 4 / 5. Those texts stay in the "all texts" columns of the EDA but are never in the AU set, which is one reason the AU share is
-small. Source: `new_results/total_eda/ratings_per_text.csv` and `.txt`. Where: dataset descriptions.
+small. Source: `results/total_eda/ratings_per_text.csv` and `.txt`. Where: dataset descriptions.
 
 **25. Share of toxic ratings differs a lot between datasets (after the cleaning).**
 Ratings at or above the toxic threshold (3): popquorn 26.4%, attitudes 54.0%, MHS 42.4% (only "Yes" counts), Kumar 29.7%. Attitudes is also the only
-dataset with a U-shaped distribution (31.1% rate 1 and 29.2% rate 5). Source: `new_results/total_eda/toxicity.csv`, `rating_distribution.csv`.
+dataset with a U-shaped distribution (31.1% rate 1 and 29.2% rate 5). Source: `results/total_eda/toxicity.csv`, `rating_distribution.csv`.
 
 ## Toxicity per group across datasets (added 2026-10-29)
 
 **26. Group names were harmonized for the combined figures and table, which is a choice to state.**
-`new_results/total_eda/toxicity_by_group.csv` and the two `toxicity_by_dimension_*.png` figures put the datasets side by side. Spellings are harmonized
+`results/total_eda/toxicity_by_group.csv` and the two `toxicity_by_dimension_*.png` figures put the datasets side by side. Spellings are harmonized
 (Man / male / Male -> man; Woman / female / Female -> woman; white / White -> White; black / Black / Black or African American -> Black) and the table
 keeps the original names. The political dimensions are pooled as `politics` (attitudes `politics` left / center / right, Kumar `politics` liberal /
 independent / conservative, MHS `ideology` liberal / neutral / conservative -> left / liberal, center / neutral / independent, right / conservative).
@@ -190,13 +190,13 @@ kept in memory but not saved in the AU csv files.
 Taking the human group label against the model's label for the same text (baseline prompt, and the label as that group in the SCD prompt), 352 combinations of
 (dataset, model, prompt, characteristic, group) are possible. In 36 of them (10.2%) the model labels every text of the group toxic (35 cases) or civil (1 case),
 so kappa is 0 whatever the group does: Attitudes 14 of 80, MHS 20 of 56, Kumar 2 of 104, popquorn 0 of 112. No group has constant human labels, and no
-combination has both constant. In 32 combinations (all in Attitudes) the group has fewer than 10 texts (6 to 14). Source: `new_results/kappa_edge_cases.csv`.
+combination has both constant. In 32 combinations (all in Attitudes) the group has fewer than 10 texts (6 to 14). Source: `results/kappa_edge_cases.csv`.
 The thesis notebook has three kappa functions that treat constant labels differently (see the reply to this check); the package `cohen_kappa` returns NaN
 only when both sides are constant and equal, and 0 when only one side is constant.
 
 ## DFU across the datasets (added 2026-10-29)
 
-Source: `new_results/total_dfu/` (explore there; `README.md` explains each file).
+Source: `results/total_dfu/` (explore there; `README.md` explains each file).
 
 **30. The DFU is coarse and depends on how many ratings a text has, so raw DFU values are not comparable across datasets.**
 Number of distinct DFU values over all texts: Kumar 6, Attitudes 7, popquorn 15, MHS 60 (the 60 come from the 70 reference comments, which have hundreds of
@@ -212,7 +212,7 @@ descriptive only.
 
 ## Prompt-wording ablation, saved results (added 2026-10-29)
 
-Source: `new_results/ablation_prompt/` (`README.md` has the design and the definitions).
+Source: `results/ablation_prompt/` (`README.md` has the design and the definitions).
 
 **32. Rewording the question changes the ratings less than changing the model, except in MHS.**
 Pooled over the four models, the share of identical labels is 85.4% to 98.5% and the weighted kappa 0.68 to 0.92 over the 12 dataset-by-pair rows. A model with

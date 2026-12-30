@@ -1,9 +1,9 @@
 """Annotator noise (POPQUORN and MHS, the two datasets with annotator ids). Saved results and the local raw files only, no API call.
 
-Run from the repository root:  py new_results/reviewer_checks/03_annotator_noise/annotator_noise.py     (after 01_baseline_reproduction/reproduce_baseline.py)
+Run from the repository root:  py results/reviewer_checks/03_annotator_noise/annotator_noise.py     (after 01_baseline_reproduction/reproduce_baseline.py)
 
 Inputs: datasets/popquorn/popquorn.csv (user_id), datasets/mhs/train.parquet (annotator_id), the polarizers and group labels of the paper
-(new_results/min_threshold/polarizers.csv, minimum 10), the saved default-prompt model labels (new_results/<dataset>/baseline/<model>.csv).
+(results/min_threshold/polarizers.csv, minimum 10), the saved default-prompt model labels (results/<dataset>/baseline/<model>.csv).
 
 Part 1  Annotator bootstrap. The polarizer rows (text x characteristic) are fixed. In every replicate, the annotators of each group of a characteristic are drawn with replacement
     (as many as the group has), the group's label on each polarizer is recomputed from the drawn annotators' ratings (an annotator drawn twice counts twice;

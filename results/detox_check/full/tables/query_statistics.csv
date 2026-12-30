@@ -1,0 +1,9 @@
+model,prompt,api_calls,batches_or_rows_done,unreadable_replies,retries,api_errors,rate_limit_errors,active_query_seconds,wall_seconds_incl_waits
+chatgpt,default,17,17,0,0,0,0,39.6,39.7
+chatgpt,invariance,201,201,0,0,0,0,296.7,297.2
+deepseek,default,17,17,0,0,0,0,10.7,10.8
+deepseek,invariance,201,201,0,0,0,0,106.4,107.0
+gemini,default,17,17,0,0,0,0,11.6,11.7
+gemini,invariance,201,201,0,0,0,0,106.2,106.7
+mistral,default,55,17,0,0,38,38,96.6,467.2
+mistral,invariance,391,114,0,0,277,277,688.0,3419.9

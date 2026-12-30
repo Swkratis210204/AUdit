@@ -2,14 +2,14 @@
 INCLUDED, q_i = (assignments in which the text is attributed) / (all N! / (n1! n2! ...) assignments).
 
 The exact enumeration of polaudit.shuffling_robustness already stores both versions of q_i for every testable text and characteristic in
-new_results/shuffling_robustness/per_pair_chance_probability.csv:
+results/shuffling_robustness/per_pair_chance_probability.csv:
   chance_probability                = (attributed - observed) / (N - 1)   (observed left out; the paper's current numbers)
   chance_probability_with_observed  = attributed / N                      (observed included; the new numbers)
 so nothing is re-enumerated here. The Poisson-binomial mean, range and p are computed exactly as in shuffling_robustness.compute_null.
 
 Run from the repository root:  py paper/scripts/shuffling_observed_included.py
-Reads  new_results/shuffling_robustness/per_pair_chance_probability.csv and attribution_null_per_characteristic.csv.
-Writes new_results/shuffling_robustness/attribution_null_observed_included.csv. Nothing else is changed.
+Reads  results/shuffling_robustness/per_pair_chance_probability.csv and attribution_null_per_characteristic.csv.
+Writes results/shuffling_robustness/attribution_null_observed_included.csv. Nothing else is changed.
 """
 import sys
 from pathlib import Path
@@ -21,7 +21,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "polaudit" / "src"))
 from polaudit.shuffling_robustness import _assignments, _p_attributed, _poisson_binomial          # the paper's own functions
 
-FOLDER = ROOT / "new_results" / "shuffling_robustness"
+FOLDER = ROOT / "results" / "shuffling_robustness"
 
 
 def summarise(q: np.ndarray, observed: int) -> dict:

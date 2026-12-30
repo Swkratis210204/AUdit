@@ -72,7 +72,7 @@ Per cell: `supported_again_per_cell.csv`. Examples: POPQUORN Gemini x Employed (
 When a half is supported again it has the sign of the full data in all but a handful of cases (columns 'halves supported again' vs 'with the full-data sign').
 
 ## Assumptions
-1. The polarizer set (text x characteristic rows, group labels per row) is the paper's, with the saved group labels (`new_results/min_threshold/polarizers.csv`, minimum 10); the labels are NOT recomputed inside a half (a polarizer keeps its full-data label). Only which polarizers enter kappa changes.
+1. The polarizer set (text x characteristic rows, group labels per row) is the paper's, with the saved group labels (`results/min_threshold/polarizers.csv`, minimum 10); the labels are NOT recomputed inside a half (a polarizer keeps its full-data label). Only which polarizers enter kappa changes.
 2. The minimum of 10 polarizers per group is applied on the full data (the paper's polarizer set), not again inside a half; that is why cells with fewer than 5 polarizers in a half are flagged instead of removed.
 3. A row is used when all four models rated the text (as in the paper's kappa); Kumar: only the rows given to the models (342).
 4. Kappa of a model constant on a half's polarizers is 0 (the package's rule); a half with no polarizer of the group gives no kappa and the cell is skipped in that split for the statistics that need both halves (`splits_defined`).

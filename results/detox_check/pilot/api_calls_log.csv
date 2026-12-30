@@ -1,0 +1,15 @@
+call,model,max_tokens,temperature,prompt_chars,status,reply_chars,error
+1,chatgpt,256,0.0,4214,ok,258.0,
+2,chatgpt,256,0.0,5738,ok,258.0,
+3,chatgpt,256,0.0,4993,ok,127.0,
+4,deepseek,256,0.0,4214,ok,209.0,
+5,deepseek,256,0.0,5738,ok,209.0,
+6,deepseek,256,0.0,4993,ok,104.0,
+7,gemini,512,0.0,4214,ok,209.0,
+8,gemini,512,0.0,5738,ok,240.0,
+9,gemini,512,0.0,4993,ok,104.0,
+10,mistral,256,0.0,4214,ok,240.0,
+11,mistral,256,0.0,5738,ok,209.0,
+12,mistral,256,0.0,4993,error,,RateLimitError: Error code: 429 - Rate limit exceeded
+13,mistral,256,0.0,4993,error,,RateLimitError: Error code: 429 - Rate limit exceeded
+14,mistral,256,0.0,4993,ok,104.0,

@@ -9,7 +9,7 @@ root = here.parents[1]
 sys.path.insert(0, str(root / "polaudit" / "src"))
 from polaudit.kappa_groups import MODELS
 
-RESULTS = root / "new_results"
+RESULTS = root / "results"
 cache = Path(tempfile.gettempdir()) / "polaudit_cache"
 pol = pd.read_csv(here / "polarizers.csv", dtype={"item_id": str})
 given = pd.read_csv(RESULTS / "aposteriori_for_models.csv", dtype={"item_id": str})

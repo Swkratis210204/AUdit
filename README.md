@@ -306,7 +306,7 @@ Also: [parameters](polaudit/docs/parameters.md) (every rule is an argument), [re
 |---|---|
 | [`polaudit/`](polaudit) | the package (PyPI) |
 | [`paper/`](paper) | code that rebuilds the paper's tables and figures ([README](paper/README.md)). Its notebook has `RUN_MODELS=True`, which calls paid APIs: set it to `False` to read saved runs |
-| `new_results/` | saved results (AU tables, model runs, kappas, figures) |
+| `results/` | saved results (AU tables, model runs, kappas, figures) |
 | `datasets/` | raw data, kept local ([where to get it](polaudit/docs/reference.md#data)) |
 
 ```bash

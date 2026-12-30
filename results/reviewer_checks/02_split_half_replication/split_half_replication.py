@@ -1,6 +1,6 @@
 """Split-half replication of the default-prompt alignments. Saved results only, no API call.
 
-Run from the repository root:  py new_results/reviewer_checks/02_split_half_replication/split_half_replication.py     (after 01_baseline_reproduction/reproduce_baseline.py)
+Run from the repository root:  py results/reviewer_checks/02_split_half_replication/split_half_replication.py     (after 01_baseline_reproduction/reproduce_baseline.py)
 
 Design
 - Split by TEXT (item_id): the distinct texts of a dataset are shuffled and cut into two halves of equal size (an odd text is left out of that split), so a text never appears in both

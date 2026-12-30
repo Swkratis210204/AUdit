@@ -303,7 +303,7 @@ group is below 10 or only two groups are left (then nothing is removed). All num
 - **Kumar:** the AU set has 6,090 rows; the models were given a 342-row sample (every group at least 50 times, not proportional). `au_models_input.csv`
   and `au_kumar_sample.png` show how the sample differs.
 - **Group labels** are the majority of the group's binarized ratings; an exact tie is decided by the group's mean rating (`decided by the mean`).
-- **AU depends on the number of ratings:** a text needs at least four ratings, and with few ratings DFU takes few values (see `new_results/total_dfu/`).
+- **AU depends on the number of ratings:** a text needs at least four ratings, and with few ratings DFU takes few values (see `results/total_dfu/`).
 """
 
 

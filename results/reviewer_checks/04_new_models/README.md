@@ -14,5 +14,5 @@ Only the labelling (folder root) used an API; everything in the subfolders reads
 | `family_comparison/` | every supported alignment of the six models, and the comparison ChatGPT vs GPT-5.4 and Gemini vs Gem-3.5 (in both / only old / only new) |
 | `newer_tables_tex/` | `newer_default.tex` and `newer_invariance.tex`: the tabulars for the two new models in the paper's layout, with the `\aln` / `\mis` macros |
 
-Run from the repository root (labelling only once; it calls the APIs): `py new_results/reviewer_checks/04_new_models/run_full.py <gpt54mini|gemini35lite>`.
+Run from the repository root (labelling only once; it calls the APIs): `py results/reviewer_checks/04_new_models/run_full.py <gpt54mini|gemini35lite>`.
 Then, with no API: `py -I .../tables_and_figures/step1_verify.py`, `build.py`, `pivot_pit.py`; `py -I .../family_comparison/family_comparison.py`; `py -I .../newer_tables_tex/build_newer.py`.

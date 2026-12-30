@@ -1,5 +1,5 @@
 """Labelling the paper's polarizer texts with two new models. Reuses the package's annotate(), Model, Env and the paper's baseline prompt (copied unchanged from
-new_results/min_threshold/labels_step2_run.py = paper/notebooks/Datasets.ipynb). Nothing existing is written. Keys are read by polaudit.env.Env exactly as in the original
+results/min_threshold/labels_step2_run.py = paper/notebooks/Datasets.ipynb). Nothing existing is written. Keys are read by polaudit.env.Env exactly as in the original
 runs and are never printed or saved: every text that goes to a log is scrubbed of the key values first.
 
 The only addition to the original machinery: the two providers below record, for every API call, the finish reason (truncation, refusal) and the token usage, and
@@ -21,7 +21,7 @@ from polaudit.env import Env                                              # noqa
 from polaudit.models import Model, ModelConfig, Provider                  # noqa: E402
 
 DATASETS = ["attitudes", "popquorn", "mhs", "kumar"]
-RESULTS = ROOT / "new_results"
+RESULTS = ROOT / "results"
 ORIGINAL = ["chatgpt", "deepseek", "gemini", "mistral"]
 
 CONFIGS = {

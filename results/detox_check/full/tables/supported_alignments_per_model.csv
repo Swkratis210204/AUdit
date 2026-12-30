@@ -1,0 +1,8 @@
+prompt,model,cells,alignment,misalignment
+default,chatgpt,10,1,0
+default,deepseek,10,0,0
+default,gemini,10,2,0
+default,mistral,10,1,0
+invariance,chatgpt,10,0,0
+invariance,deepseek,10,1,0
+invariance,gemini,10,2,0

@@ -1,0 +1,42 @@
+rows in the sample 201 | saved Mistral rows reused 114 (settings, prompt, group order seed 0, first max tokens 200 identical) | rows missing 87
+key found: True
+round 1: 87 rows missing, attempts so far 0
+  failure after 4 rows done; waiting 30s
+  failure after 6 rows done; waiting 30s
+  failure after 8 rows done; waiting 30s
+  failure after 10 rows done; waiting 30s
+  failure after 14 rows done; waiting 30s
+  failure after 16 rows done; waiting 30s
+  failure after 18 rows done; waiting 30s
+  failure after 20 rows done; waiting 30s
+  failure after 22 rows done; waiting 30s
+  failure after 24 rows done; waiting 30s
+  failure after 26 rows done; waiting 30s
+  failure after 30 rows done; waiting 30s
+  failure after 32 rows done; waiting 30s
+  failure after 34 rows done; waiting 30s
+  failure after 36 rows done; waiting 30s
+  failure after 38 rows done; waiting 30s
+  failure after 40 rows done; waiting 30s
+  failure after 42 rows done; waiting 30s
+  failure after 44 rows done; waiting 30s
+  failure after 48 rows done; waiting 30s
+  failure after 50 rows done; waiting 30s
+  failure after 52 rows done; waiting 30s
+  failure after 54 rows done; waiting 30s
+  failure after 56 rows done; waiting 30s
+  failure after 58 rows done; waiting 30s
+  failure after 60 rows done; waiting 30s
+  failure after 62 rows done; waiting 30s
+  failure after 64 rows done; waiting 30s
+  failure after 68 rows done; waiting 30s
+  failure after 70 rows done; waiting 30s
+  failure after 72 rows done; waiting 30s
+  failure after 74 rows done; waiting 30s
+  failure after 76 rows done; waiting 30s
+  failure after 78 rows done; waiting 30s
+  failure after 80 rows done; waiting 30s
+  failure after 82 rows done; waiting 30s
+  failure after 86 rows done; waiting 30s
+round 1 ended: 0 rows missing, attempts so far 210
+FINAL missing rows: 0 | total attempts: 210 | wall 2552s

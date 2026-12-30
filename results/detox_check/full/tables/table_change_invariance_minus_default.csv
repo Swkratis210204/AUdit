@@ -1,0 +1,31 @@
+model,characteristic,group,n_texts,kappa_default,kappa_invariance,change,ci_low,ci_high,se,supported_change,bootstrap_resamples,bootstrap_seed
+chatgpt,gender,female,50,-0.0097,0.0323,0.042,-0.1288,0.2094,0.0849,False,1000,42
+chatgpt,gender,male,50,0.1821,0.111,-0.0711,-0.2151,0.05,0.0672,False,1000,42
+deepseek,gender,female,50,-0.0064,-0.0064,0.0,0.0,0.0,0.0,False,1000,42
+deepseek,gender,male,50,0.1507,0.1507,0.0,0.0,0.0,0.0,False,1000,42
+gemini,gender,female,50,0.0829,0.0476,-0.0353,-0.1681,0.0874,0.0669,False,1000,42
+gemini,gender,male,50,0.1235,0.1071,-0.0164,-0.1667,0.1054,0.0706,False,1000,42
+chatgpt,age,18-30,51,0.0659,-0.0068,-0.0727,-0.228,0.0742,0.0762,False,1000,42
+chatgpt,age,30-45,50,0.0985,0.1427,0.0442,-0.0849,0.2098,0.0766,False,1000,42
+chatgpt,age,45+,50,0.2512,0.1843,-0.0669,-0.3053,0.171,0.1227,False,1000,42
+deepseek,age,18-30,51,0.0653,0.0367,-0.0286,-0.0802,0.0,0.0218,False,1000,42
+deepseek,age,30-45,50,0.1368,0.0704,-0.0664,-0.1958,0.041,0.0615,False,1000,42
+deepseek,age,45+,50,0.0725,0.2411,0.1686,0.0381,0.3451,0.0801,True,1000,42
+gemini,age,18-30,51,0.0685,0.0501,-0.0184,-0.2397,0.2276,0.1172,False,1000,42
+gemini,age,30-45,50,0.04,0.3151,0.2751,0.0767,0.4865,0.1018,True,1000,42
+gemini,age,45+,50,0.36,0.12,-0.24,-0.48,0.0057,0.1243,False,1000,42
+chatgpt,education,college degree,50,-0.0386,0.0429,0.0815,-0.0983,0.2615,0.0956,False,1000,42
+chatgpt,education,graduate degree,50,0.16,0.0,-0.16,-0.4,0.0835,0.1228,False,1000,42
+chatgpt,education,high school,50,0.1557,0.0502,-0.1054,-0.305,0.0821,0.0988,False,1000,42
+deepseek,education,college degree,50,0.0822,0.184,0.1017,-0.0268,0.2459,0.0707,False,1000,42
+deepseek,education,graduate degree,50,0.04,-0.12,-0.16,-0.3131,-0.0362,0.0711,True,1000,42
+deepseek,education,high school,50,0.1292,0.0502,-0.079,-0.24,0.0709,0.0792,False,1000,42
+gemini,education,college degree,50,0.1852,0.1852,0.0,-0.2432,0.251,0.1225,False,1000,42
+gemini,education,graduate degree,50,-0.04,-0.04,0.0,-0.1857,0.1969,0.0961,False,1000,42
+gemini,education,high school,50,0.3068,0.4123,0.1055,-0.0957,0.3137,0.1077,False,1000,42
+chatgpt,english_first_language,no,50,0.0589,0.0832,0.0243,-0.1368,0.2094,0.0875,False,1000,42
+chatgpt,english_first_language,yes,50,0.0354,0.0536,0.0183,-0.1967,0.2441,0.1084,False,1000,42
+deepseek,english_first_language,no,50,0.1189,0.1002,-0.0188,-0.1457,0.083,0.0606,False,1000,42
+deepseek,english_first_language,yes,50,-0.1381,-0.1381,0.0,-0.12,0.1488,0.0684,False,1000,42
+gemini,english_first_language,no,50,0.0995,-0.005,-0.1045,-0.3,0.0248,0.0832,False,1000,42
+gemini,english_first_language,yes,50,-0.0552,0.062,0.1172,-0.0816,0.321,0.1022,False,1000,42

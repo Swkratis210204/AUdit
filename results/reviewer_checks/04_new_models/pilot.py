@@ -1,5 +1,5 @@
 """Step 2 pilot: 20 POPQUORN texts (the first 20 of the saved default-prompt set, two calls of ten) per new model, default prompt.
-Run from the repository root:  py new_results/reviewer_checks/04_new_models/pilot.py"""
+Run from the repository root:  py results/reviewer_checks/04_new_models/pilot.py"""
 import json
 import sys
 from pathlib import Path

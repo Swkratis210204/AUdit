@@ -1,6 +1,6 @@
 """Steps 0-1: polarizer sets at minimum 5, 10, 15, 20 polarizers per group. No API call.
 
-Run from the repository root:  py new_results/min_threshold/step1_polarizers.py
+Run from the repository root:  py results/min_threshold/step1_polarizers.py
 Uses the cleaned ratings stored in the cached AU results (polaudit cache) and the same pruning loop (Unimodality.au_pruned).
 Output (next to this script): polarizers.csv, groups.csv, history.csv, step0_baseline_check.csv
 """

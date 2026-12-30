@@ -1,0 +1,8 @@
+prompt,model,characteristic,type,group,n_texts,kappa,se,ci_low,ci_high,supported,sign,constant_model,pct_toxic_model,pct_toxic_group
+default,mistral,gender,demographic,male,50,0.1722,0.082,0.0076,0.3478,True,alignment,False,70.0,24.0
+default,chatgpt,age,demographic,45+,50,0.2512,0.1276,0.0107,0.5023,True,alignment,False,74.0,54.0
+default,gemini,age,demographic,45+,50,0.36,0.137,0.0928,0.6071,True,alignment,False,50.0,54.0
+invariance,gemini,age,demographic,30-45,50,0.3151,0.1167,0.0892,0.5366,True,alignment,False,58.0,34.0
+invariance,deepseek,age,demographic,45+,50,0.2411,0.1101,0.0377,0.4709,True,alignment,False,82.0,54.0
+default,gemini,education,non-demographic,high school,50,0.3068,0.1373,0.0157,0.5576,True,alignment,False,38.0,34.0
+invariance,gemini,education,non-demographic,high school,50,0.4123,0.1364,0.1265,0.6534,True,alignment,False,32.0,34.0

@@ -1,0 +1,11 @@
+characteristic,characteristic.1,group,AU texts,toxic,civil
+gender,gender,female,350,195,155
+gender,gender,male,350,76,274
+age,age,18-30,524,156,368
+age,age,30-45,509,173,336
+age,age,45+,92,45,47
+education,education,college degree,584,189,395
+education,education,graduate degree,483,173,310
+education,education,high school,425,148,277
+english_first_language,english_first_language,no,196,38,158
+english_first_language,english_first_language,yes,196,96,100

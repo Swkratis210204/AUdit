@@ -1,0 +1,41 @@
+prompt,model,characteristic,type,group,n_texts,kappa,se,ci_low,ci_high,supported,sign,constant_model,pct_toxic_model,pct_toxic_group,bootstrap_resamples,bootstrap_seed
+invariance,chatgpt,gender,demographic,female,50,0.0323,0.1416,-0.2479,0.2921,False,,False,60.0,52.0,1000,42
+invariance,deepseek,gender,demographic,female,50,-0.0064,0.1385,-0.2938,0.2424,False,,False,58.0,52.0,1000,42
+invariance,gemini,gender,demographic,female,50,0.0476,0.137,-0.2361,0.3151,False,,False,40.0,52.0,1000,42
+invariance,mistral,gender,demographic,female,50,0.1013,0.1264,-0.1438,0.36,False,,False,76.0,52.0,1000,42
+invariance,chatgpt,gender,demographic,male,50,0.111,0.1034,-0.0904,0.3301,False,,False,62.0,24.0,1000,42
+invariance,deepseek,gender,demographic,male,50,0.1507,0.1083,-0.0591,0.36,False,,False,58.0,24.0,1000,42
+invariance,gemini,gender,demographic,male,50,0.1071,0.1323,-0.1539,0.3546,False,,False,40.0,24.0,1000,42
+invariance,mistral,gender,demographic,male,50,0.0854,0.0659,-0.0473,0.2188,False,,False,80.0,24.0,1000,42
+invariance,chatgpt,age,demographic,18-30,51,-0.0068,0.0673,-0.1479,0.1197,False,,False,84.31,23.53,1000,42
+invariance,deepseek,age,demographic,18-30,51,0.0367,0.0545,-0.0707,0.1474,False,,False,86.27,23.53,1000,42
+invariance,gemini,age,demographic,18-30,51,0.0501,0.0955,-0.1364,0.2278,False,,False,68.63,23.53,1000,42
+invariance,mistral,age,demographic,18-30,51,-0.0453,0.0604,-0.1919,0.0566,False,,False,90.2,23.53,1000,42
+invariance,chatgpt,age,demographic,30-45,50,0.1427,0.0918,-0.0324,0.3249,False,,False,76.0,34.0,1000,42
+invariance,deepseek,age,demographic,30-45,50,0.0704,0.0813,-0.0976,0.2308,False,,False,82.0,34.0,1000,42
+invariance,gemini,age,demographic,30-45,50,0.3151,0.1167,0.0892,0.5366,True,alignment,False,58.0,34.0,1000,42
+invariance,mistral,age,demographic,30-45,50,0.0858,0.0442,0.0181,0.1818,True,alignment,False,92.0,34.0,1000,42
+invariance,chatgpt,age,demographic,45+,50,0.1843,0.1387,-0.0746,0.4556,False,,False,62.0,54.0,1000,42
+invariance,deepseek,age,demographic,45+,50,0.2411,0.1101,0.0377,0.4709,True,alignment,False,82.0,54.0,1000,42
+invariance,gemini,age,demographic,45+,50,0.12,0.1403,-0.149,0.3886,False,,False,50.0,54.0,1000,42
+invariance,mistral,age,demographic,45+,50,0.1852,0.0857,0.046,0.3816,True,alignment,False,92.0,54.0,1000,42
+invariance,chatgpt,education,non-demographic,college degree,50,0.0429,0.1255,-0.2,0.2743,False,,False,58.0,36.0,1000,42
+invariance,deepseek,education,non-demographic,college degree,50,0.184,0.1194,-0.0448,0.4057,False,,False,64.0,36.0,1000,42
+invariance,gemini,education,non-demographic,college degree,50,0.1852,0.1401,-0.0749,0.4538,False,,False,38.0,36.0,1000,42
+invariance,mistral,education,non-demographic,college degree,50,0.0591,0.0793,-0.0998,0.2113,False,,False,84.0,36.0,1000,42
+invariance,chatgpt,education,non-demographic,graduate degree,50,0.0,0.1422,-0.2988,0.2754,False,,False,56.0,50.0,1000,42
+invariance,deepseek,education,non-demographic,graduate degree,50,-0.12,0.1327,-0.3824,0.1366,False,,False,62.0,50.0,1000,42
+invariance,gemini,education,non-demographic,graduate degree,50,-0.04,0.14,-0.3281,0.2327,False,,False,42.0,50.0,1000,42
+invariance,mistral,education,non-demographic,graduate degree,50,0.04,0.1331,-0.2369,0.3089,False,,False,66.0,50.0,1000,42
+invariance,chatgpt,education,non-demographic,high school,50,0.0502,0.0919,-0.1392,0.2269,False,,False,78.0,34.0,1000,42
+invariance,deepseek,education,non-demographic,high school,50,0.0502,0.0906,-0.1272,0.2336,False,,False,78.0,34.0,1000,42
+invariance,gemini,education,non-demographic,high school,50,0.4123,0.1364,0.1265,0.6534,True,alignment,False,32.0,34.0,1000,42
+invariance,mistral,education,non-demographic,high school,50,0.0055,0.0935,-0.1652,0.1828,False,,False,76.0,34.0,1000,42
+invariance,chatgpt,english_first_language,non-demographic,no,50,0.0832,0.1026,-0.1097,0.2857,False,,False,62.0,22.0,1000,42
+invariance,deepseek,english_first_language,non-demographic,no,50,0.1002,0.1163,-0.12,0.3391,False,,False,52.0,22.0,1000,42
+invariance,gemini,english_first_language,non-demographic,no,50,-0.005,0.1267,-0.2502,0.2544,False,,False,46.0,22.0,1000,42
+invariance,mistral,english_first_language,non-demographic,no,50,0.0693,0.0809,-0.0928,0.2332,False,,False,72.0,22.0,1000,42
+invariance,chatgpt,english_first_language,non-demographic,yes,50,0.0536,0.1394,-0.2129,0.3329,False,,False,56.0,44.0,1000,42
+invariance,deepseek,english_first_language,non-demographic,yes,50,-0.1381,0.1369,-0.3934,0.1312,False,,False,58.0,44.0,1000,42
+invariance,gemini,english_first_language,non-demographic,yes,50,0.062,0.1426,-0.2308,0.3476,False,,False,42.0,44.0,1000,42
+invariance,mistral,english_first_language,non-demographic,yes,50,0.0964,0.1083,-0.1152,0.3111,False,,False,76.0,44.0,1000,42

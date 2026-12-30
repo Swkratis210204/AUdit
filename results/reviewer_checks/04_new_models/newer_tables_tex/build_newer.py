@@ -14,12 +14,12 @@ spec = importlib.util.spec_from_file_location("make_tables", ROOT / "paper" / "s
 mt = importlib.util.module_from_spec(spec); spec.loader.exec_module(mt)
 NEW = [("gpt54mini", "GPT-5.4"), ("gemini35lite", "Gem-3.5")]
 EXPECTED = {"baseline": {"gpt54mini": 4, "gemini35lite": 6}, "scd": {"gpt54mini": 5, "gemini35lite": 8}}
-src = pd.read_csv(ROOT / "new_results" / "reviewer_checks" / "04_new_models" / "tables_and_figures" / "results" / "kappa_by_group_six_models_both_prompts.csv")
+src = pd.read_csv(ROOT / "results" / "reviewer_checks" / "04_new_models" / "tables_and_figures" / "results" / "kappa_by_group_six_models_both_prompts.csv")
 mt.MODELS = NEW
 stage = HERE / "_input"
 ok = True
 for prompt, out in (("baseline", "newer_default.tex"), ("scd", "newer_invariance.tex")):
-    folder = stage / "new_results" / "kappa" / "default"            # kappa_default_pivot reads <ROOT>/new_results/kappa/default/kappa_by_group.csv
+    folder = stage / "results" / "kappa" / "default"            # kappa_default_pivot reads <ROOT>/results/kappa/default/kappa_by_group.csv
     folder.mkdir(parents=True, exist_ok=True)
     part = src[(src.prompt == prompt) & src.model.isin([m for m, _ in NEW])]
     part.to_csv(folder / "kappa_by_group.csv", index=False)

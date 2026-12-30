@@ -11,7 +11,7 @@ sys.path.insert(0, str(ROOT / "polaudit" / "src"))
 import pandas as pd
 from polaudit.kappa_groups import _excludes_zero
 
-SRC = ROOT / "new_results" / "reviewer_checks" / "04_new_models" / "tables_and_figures" / "results" / "kappa_by_group_six_models_both_prompts.csv"
+SRC = ROOT / "results" / "reviewer_checks" / "04_new_models" / "tables_and_figures" / "results" / "kappa_by_group_six_models_both_prompts.csv"
 MODELS = ["chatgpt", "deepseek", "gemini", "mistral", "gpt54mini", "gemini35lite"]
 NAME = {"chatgpt": "ChatGPT", "deepseek": "DeepSeek", "gemini": "Gemini", "mistral": "Mistral", "gpt54mini": "GPT-5.4", "gemini35lite": "Gem-3.5"}
 PROMPT = {"baseline": "default", "scd": "invariance"}

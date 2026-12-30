@@ -1,0 +1,5 @@
+model,status,failures
+chatgpt,complete,0
+deepseek,complete,0
+gemini,complete,0
+mistral,complete,0

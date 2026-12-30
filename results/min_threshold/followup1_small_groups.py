@@ -42,7 +42,7 @@ sm.to_csv(here / "followup1_small_groups_best_bound.csv", index=False)
 pol = pd.read_csv(here / "polarizers.csv", dtype={"item_id": str})
 out, counts = [], []
 for name, m in [("popquorn", 20), ("attitudes", 5), ("attitudes", 20)]:
-    scd = collect_persona_runs(RESULTS := root / "new_results", "scd")
+    scd = collect_persona_runs(RESULTS := root / "results", "scd")
     labels = _model_labels(RESULTS, name, MODELS, scd, need_scd=True)
     base_items = set.intersection(*(set(labels["baseline"][mm].index) for mm in MODELS))
     persona = set.intersection(*(set(labels["scd"][mm].index) for mm in MODELS))

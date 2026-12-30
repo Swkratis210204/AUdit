@@ -1,0 +1,8 @@
+prompt,model,toxic_pct_mean_over_groups
+default,chatgpt,63.45
+default,deepseek,67.64
+default,gemini,44.5
+default,mistral,73.24
+invariance,chatgpt,65.43
+invariance,deepseek,68.03
+invariance,gemini,45.66

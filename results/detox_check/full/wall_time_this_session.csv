@@ -1,0 +1,9 @@
+model,prompt,wall_seconds_this_session
+chatgpt,default,39.7
+chatgpt,invariance,297.2
+deepseek,default,10.8
+deepseek,invariance,107.0
+gemini,default,11.7
+gemini,invariance,106.7
+mistral,default,467.2
+mistral,invariance,3420.6

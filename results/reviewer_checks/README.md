@@ -20,10 +20,10 @@ For Kumar only the 342-polarizer sample that was given to the models is used.
 
 ## Reproduce (from the repository root, about 1 minute in total)
 ```
-py new_results/reviewer_checks/01_baseline_reproduction/reproduce_baseline.py
-py new_results/reviewer_checks/02_split_half_replication/split_half_replication.py
-py new_results/reviewer_checks/03_annotator_noise/annotator_noise.py
-py new_results/reviewer_checks/write_summaries.py
+py results/reviewer_checks/01_baseline_reproduction/reproduce_baseline.py
+py results/reviewer_checks/02_split_half_replication/split_half_replication.py
+py results/reviewer_checks/03_annotator_noise/annotator_noise.py
+py results/reviewer_checks/write_summaries.py
 ```
 Seeds are fixed and written in each `summary.md` and in `results/settings.csv`.
 

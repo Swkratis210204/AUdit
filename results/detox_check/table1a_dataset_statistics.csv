@@ -1,0 +1,13 @@
+statistic,value
+comments in the comments file,159686.0
+comments with at least one rating,159686.0
+annotators who rated,4301.0
+... with demographics,3591.0
+... without demographics,710.0
+ratings,1598289.0
+ratings by annotators with demographics,1346955.0
+ratings per comment: min,8.0
+ratings per comment: median,10.0
+ratings per comment: max,21.0
+comments with at least 4 ratings,159686.0
+"toxic ratings (toxicity_score < 0), %",14.52

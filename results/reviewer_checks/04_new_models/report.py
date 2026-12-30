@@ -1,5 +1,5 @@
 """Final report of the new-model labelling (no API call): texts and calls, parse failures, truncation, refusals, share toxic next to the four original models.
-Run: py new_results/reviewer_checks/04_new_models/report.py      Writes results tables to report/ and report/report.md"""
+Run: py results/reviewer_checks/04_new_models/report.py      Writes results tables to report/ and report/report.md"""
 import json
 import sys
 from pathlib import Path

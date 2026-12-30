@@ -1,0 +1,5 @@
+characteristic,n_groups,testable,observed_attributed,observed_pct,chance_mean_pct,chance_ci_low_pct,chance_ci_high_pct,excess_pct,ratio,p,max_assignments_log10,brute_force_cases_checked,seconds_permutation_only
+gender,2,5653,350,6.19,5.39,4.86,5.94,0.8,1.148,0.0023704037685719666,4.4,30,1.9
+age,3,5648,538,9.53,9.4,8.69,10.11,0.12,1.013,0.37449413583047836,6.1,30,2.2
+education,3,6428,663,10.31,9.89,9.21,10.58,0.42,1.043,0.1198487756214231,7.2,30,3.0
+english_first_language,2,3254,196,6.02,5.21,4.52,5.93,0.81,1.156,0.014419003136163797,2.8,30,1.8

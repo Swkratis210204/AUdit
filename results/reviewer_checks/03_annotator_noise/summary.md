@@ -5,12 +5,12 @@ Saved results and the local raw files only, no API call, no environment variable
 ## Which datasets have annotator ids, and where the inputs are
 | dataset | annotator id | file with per-text ratings | group labels | model labels |
 |---|---|---|---|---|
-| POPQUORN | yes, `user_id` | `datasets/popquorn/popquorn.csv` | `new_results/min_threshold/polarizers.csv` (`group_label`, minimum 10) | `new_results/popquorn/baseline/<model>.csv` |
-| MHS | yes, `annotator_id` | `datasets/mhs/train.parquet` | same | `new_results/mhs/baseline/<model>.csv` |
-| Attitudes | **no** (group attributes are lists parallel to the ratings) | `datasets/attitudes/attitudes_embedded.csv` | same | `new_results/attitudes/baseline/<model>.csv` |
-| Kumar | **no** (ratings carry attributes, no rater id) | `datasets/kumar/toxicity_ratings.json` | same | `new_results/kumar/baseline/<model>.csv` |
+| POPQUORN | yes, `user_id` | `datasets/popquorn/popquorn.csv` | `results/min_threshold/polarizers.csv` (`group_label`, minimum 10) | `results/popquorn/baseline/<model>.csv` |
+| MHS | yes, `annotator_id` | `datasets/mhs/train.parquet` | same | `results/mhs/baseline/<model>.csv` |
+| Attitudes | **no** (group attributes are lists parallel to the ratings) | `datasets/attitudes/attitudes_embedded.csv` | same | `results/attitudes/baseline/<model>.csv` |
+| Kumar | **no** (ratings carry attributes, no rater id) | `datasets/kumar/toxicity_ratings.json` | same | `results/kumar/baseline/<model>.csv` |
 
-So This analysis covers POPQUORN and MHS only, as expected. The rows given to the models: `new_results/aposteriori_for_models.csv`; paper kappas: `new_results/kappa/default/kappa_by_group.csv` (used only to check the reproduction).
+So This analysis covers POPQUORN and MHS only, as expected. The rows given to the models: `results/aposteriori_for_models.csv`; paper kappas: `results/kappa/default/kappa_by_group.csv` (used only to check the reproduction).
 
 ## Setup and checks
 - Baseline reproduced first (`../01_baseline_reproduction/baseline_check.csv`): 176/176 cells equal, **23 supported (POPQUORN 6, Kumar 17, Attitudes 0, MHS 0)**.

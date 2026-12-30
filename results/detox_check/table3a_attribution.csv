@@ -1,0 +1,5 @@
+characteristic,comments_in_analysis,ratings_in_analysis,triggers,testable_triggers,polarizers,share_pct,groups_removed,testable_after_removal,polarizers_after_removal,share_after_removal_pct
+gender,159686,1346597,6855,5653,350,6.19,-,5653,350,6.19
+age,159686,1289481,6895,5648,538,9.53,-,5648,538,9.53
+education,159686,1310188,6912,6428,663,10.31,-,6428,663,10.31
+english_first_language,159686,1346955,6855,3254,196,6.02,-,3254,196,6.02
